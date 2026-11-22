@@ -1,0 +1,532 @@
+{
+  "meta": {
+    "brand": "SolarKit Central",
+    "domain": "https://solarkitcentral.com",
+    "rateCents": 18.3,
+    "productionPerKw": 1400,
+    "currency": "USD",
+    "lastReviewed": "November 2026"
+  },
+  "kits": [
+    {
+      "slug": "3kw-starter",
+      "name": "3kW Starter Solar Kit",
+      "shortName": "3kW Starter",
+      "category": "Starter system",
+      "badge": "Grid-tied",
+      "price": 8999,
+      "systemKw": 3,
+      "image": "img/photos/kit-3kw-starter.jpg",
+      "imageAlt": "3kW solar panel system on residential roof",
+      "summary": "A compact grid-tied kit for small homes, condos and apartments. Jinko panels and Enphase microinverters. Cuts a typical electric bill by roughly 40%.",
+      "description": "The 3kW Starter is the simplest way to begin producing your own power. Six 500W Jinko Solar Tiger Neo panels pair with Enphase IQ8 microinverters, Unirac racking and a wiring package that a licensed electrician can install in a day. It is sized for essential loads: lighting, refrigeration, internet and a few appliances. If you want to expand later, the microinverter architecture accepts additional panels without replacing the inverter.",
+      "bestFor": [
+        "Small homes under 1,200 sq ft",
+        "Condos and townhomes with HOA approval",
+        "Lowering a bill by roughly 40%",
+        "A first solar project with room to expand"
+      ],
+      "includes": [
+        "6 × Jinko Solar Tiger Neo 500W panels",
+        "6 × Enphase IQ8M microinverters",
+        "Unirac SRP4 roof-mount rails and clamps",
+        "Stäubli MC4 connectors and DC wiring",
+        "Square D DC and AC disconnects",
+        "Enphase Envoy-S Wi-Fi production monitoring",
+        "Step-by-step installation guide",
+        "Permit and interconnection document pack"
+      ],
+      "specs": {
+        "Rated output": "3,000 W DC",
+        "Panel count": "6 × Jinko 500W Tiger Neo",
+        "Inverter": "6 × Enphase IQ8M microinverters",
+        "Estimated production": "4,200 kWh per year",
+        "Roof space": "≈180 sq ft",
+        "Mounting": "Pitched roof or ground mount",
+        "Battery": "Not included (microinverter-ready)",
+        "Monitoring": "Enphase App, per-panel data",
+        "Panel warranty": "25-year linear (Jinko)",
+        "Inverter warranty": "10-year (extendable to 25, Enphase)"
+      },
+      "faqs": [
+        {
+          "q": "Can I add panels to this kit later?",
+          "a": "Yes. Enphase microinverters are panel-level, so you can add more panels and microinverters without replacing anything. The Envoy-S gateway supports up to 60 microinverters."
+        },
+        {
+          "q": "Does the kit include installation?",
+          "a": "No. SolarKit sells complete equipment kits. We include a detailed guide and can refer you to a licensed local electrician; installation and permits are arranged separately."
+        },
+        {
+          "q": "What brands are in this kit?",
+          "a": "Panels: Jinko Solar Tiger Neo (Tier-1, UL 1703). Microinverters: Enphase IQ8M (UL 1741 SA). Racking: Unirac SRP4 (UL 2703). Disconnects: Square D (UL 489). Connectors: Stäubli MC4 (IP68)."
+        }
+      ]
+    },
+    {
+      "slug": "5kw-basic",
+      "name": "5kW Basic Home Solar",
+      "shortName": "5kW Basic",
+      "category": "Basic system",
+      "badge": "Grid-tied",
+      "price": 12499,
+      "systemKw": 5,
+      "image": "img/photos/kit-5kw-basic.jpg",
+      "imageAlt": "5kW grid-tied solar panel system on residential roof",
+      "summary": "A mid-size grid-tied system for the average household. Jinko panels, Enphase microinverters. Covers lighting, refrigeration, HVAC and most everyday appliances.",
+      "description": "The 5kW Basic is our entry point for a typical three-bedroom home. Ten 500W Jinko Tiger Neo panels and Enphase IQ8 microinverters produce around 7,000 kWh a year in a moderately sunny climate — enough to offset half to two-thirds of a normal bill. The kit uses Unirac racking and Square D disconnects, so it can grow with your usage.",
+      "bestFor": [
+        "Homes of 1,200–2,000 sq ft",
+        "Households using 600–900 kWh per month",
+        "Offsetting 50–65% of an electric bill",
+        "Homeowners who want a proven, simple layout"
+      ],
+      "includes": [
+        "10 × Jinko Solar Tiger Neo 500W panels",
+        "10 × Enphase IQ8M microinverters",
+        "Unirac SRP4 roof-mount rails and clamps",
+        "Stäubli MC4 connectors and DC wiring",
+        "Square D DC and AC disconnects",
+        "Enphase Envoy-S Wi-Fi production monitoring",
+        "Step-by-step installation guide",
+        "Permit and interconnection document pack"
+      ],
+      "specs": {
+        "Rated output": "5,000 W DC",
+        "Panel count": "10 × Jinko 500W Tiger Neo",
+        "Inverter": "10 × Enphase IQ8M microinverters",
+        "Estimated production": "7,000 kWh per year",
+        "Roof space": "≈300 sq ft",
+        "Mounting": "Pitched roof or ground mount",
+        "Battery": "Not included (microinverter-ready)",
+        "Monitoring": "Enphase App, per-panel data",
+        "Panel warranty": "25-year linear (Jinko)",
+        "Inverter warranty": "10-year (extendable to 25, Enphase)"
+      },
+      "faqs": [
+        {
+          "q": "Will this cover my whole bill?",
+          "a": "Usually not on its own. A 5kW system offsets roughly half to two-thirds of an average household bill. Send us three months of usage and we will size the array to your actual consumption."
+        },
+        {
+          "q": "What roof do I need?",
+          "a": "About 300 square feet of unshaded roof facing south, east or west. The Unirac rails suit asphalt shingle, standing seam metal and tile with the appropriate clamps."
+        }
+      ]
+    },
+    {
+      "slug": "7kw-standard",
+      "name": "7kW Standard Home Solar",
+      "shortName": "7kW Standard",
+      "category": "Standard system",
+      "badge": "Grid-tied",
+      "price": 15999,
+      "systemKw": 7,
+      "image": "img/photos/kit-7kw-standard.jpg",
+      "imageAlt": "7kW solar panel system with energy storage on residential roof",
+      "summary": "A 7kW system for a home with central air, a water heater and an EV charger. Jinko panels with Enphase microinverters for panel-level optimization.",
+      "description": "The 7kW Standard is the kit most homeowners land on after looking at their real usage. Fourteen 500W Jinko Tiger Neo panels with Enphase IQ8M microinverters produce around 9,800 kWh a year and keep working panel-by-panel if one is shaded. It is the smallest kit we recommend for a home with central air and an electric vehicle.",
+      "bestFor": [
+        "Homes of 1,800–2,500 sq ft",
+        "Households using 800–1,100 kWh per month",
+        "Central air, electric water heating or an EV",
+        "Homeowners who want panel-level monitoring"
+      ],
+      "includes": [
+        "14 × Jinko Solar Tiger Neo 500W panels",
+        "14 × Enphase IQ8M microinverters",
+        "Unirac SRP4 roof-mount rails and clamps",
+        "Stäubli MC4 connectors and AC trunk cabling",
+        "Square D AC combiner and disconnects",
+        "Enphase Envoy-S with per-panel monitoring",
+        "Step-by-step installation guide",
+        "Permit and interconnection document pack"
+      ],
+      "specs": {
+        "Rated output": "7,000 W DC",
+        "Panel count": "14 × Jinko 500W Tiger Neo",
+        "Inverter": "14 × Enphase IQ8M microinverters",
+        "Estimated production": "9,800 kWh per year",
+        "Roof space": "≈420 sq ft",
+        "Mounting": "Pitched roof",
+        "Battery": "Not included (Enphase IQ Battery compatible)",
+        "Monitoring": "Enphase App, per-panel data",
+        "Panel warranty": "25-year linear (Jinko)",
+        "Inverter warranty": "10-year (extendable to 25, Enphase)"
+      },
+      "faqs": [
+        {
+          "q": "Why microinverters instead of a string inverter?",
+          "a": "Microinverters cost a little more but remove the single point of failure, allow per-panel monitoring and handle partial shade better. Each panel operates independently."
+        },
+        {
+          "q": "Can I add a battery?",
+          "a": "Yes. Enphase IQ Battery can be added later and works with IQ8 microinverters for whole-home backup. We can quote storage separately."
+        }
+      ]
+    },
+    {
+      "slug": "8kw-complete",
+      "name": "8kW Complete Home Solar — Hybrid",
+      "shortName": "8kW Complete",
+      "category": "Complete system",
+      "badge": "Hybrid",
+      "price": 18499,
+      "systemKw": 8,
+      "image": "img/photos/kit-8kw-complete.jpg",
+      "imageAlt": "8kW hybrid solar system with battery-ready inverter",
+      "summary": "A comprehensive 8kW hybrid kit with Sunsynk inverter, ready for Pylontech battery storage. Surplus energy fed back to the grid under net metering.",
+      "description": "The 8kW Complete is our best-selling hybrid kit. Sixteen 500W Jinko Tiger Neo panels pair with a Sunsynk 8kW hybrid inverter that accepts Pylontech batteries now or years later — no inverter replacement needed. It produces around 11,200 kWh a year, enough for most large homes, with surplus exported under your utility's net-metering or net-billing rules. This is the kit we recommend when you want solar today and battery backup down the road.",
+      "bestFor": [
+        "Homes of 2,200–3,000 sq ft",
+        "Households using 900–1,200 kWh per month",
+        "Plans to add Pylontech battery backup later",
+        "Homeowners who want one integrated system"
+      ],
+      "includes": [
+        "16 × Jinko Solar Tiger Neo 500W panels",
+        "Sunsynk 8kW hybrid inverter with battery terminals",
+        "Unirac SRP4 roof-mount rails and clamps",
+        "Stäubli MC4 connectors and DC wiring",
+        "Square D DC and AC disconnects",
+        "Sunsynk Wi-Fi energy monitoring with export tracking",
+        "Step-by-step installation guide",
+        "Permit and interconnection document pack"
+      ],
+      "specs": {
+        "Rated output": "8,000 W DC",
+        "Panel count": "16 × Jinko 500W Tiger Neo",
+        "Inverter": "Sunsynk 8kW hybrid (battery-ready)",
+        "Estimated production": "11,200 kWh per year",
+        "Roof space": "≈480 sq ft",
+        "Mounting": "Pitched roof",
+        "Battery": "Battery-ready — Pylontech US3000C or US5000",
+        "Monitoring": "Sunsynk app, whole-home data",
+        "Panel warranty": "25-year linear (Jinko)",
+        "Inverter warranty": "5-year (extendable to 10, Sunsynk)"
+      },
+      "faqs": [
+        {
+          "q": "What does a hybrid inverter change?",
+          "a": "It can charge a Pylontech battery directly from solar and keep selected circuits live during an outage. A grid-tied-only inverter cannot do that without additional equipment."
+        },
+        {
+          "q": "Which battery do you recommend adding later?",
+          "a": "The Pylontech US5000 (5kWh) is the most popular starting point at $2,499. It pairs natively with the Sunsynk 8kW hybrid. You can stack up to 8 modules for 40kWh."
+        },
+        {
+          "q": "Is export allowed in my area?",
+          "a": "It depends on your utility. We include the interconnection paperwork and a checklist, but approval and export rates are set locally. Most Texas utilities offer net metering for systems under 10kW."
+        },
+        {
+          "q": "How much roof space does 8kW need?",
+          "a": "About 480 square feet of unshaded roof. That's roughly 16 panels at 30 sq ft each. If your roof is smaller, a ground mount or the 600W Jinko 7RC panels (fewer panels for the same output) may work better."
+        }
+      ]
+    },
+    {
+      "slug": "10kw-premium",
+      "name": "10kW Premium Home Solar — Hybrid",
+      "shortName": "10kW Premium",
+      "category": "Premium system",
+      "badge": "Hybrid",
+      "price": 22999,
+      "systemKw": 10,
+      "image": "img/photos/kit-10kw-premium.jpg",
+      "imageAlt": "10kW hybrid solar system for large residential home",
+      "summary": "A high-output 10kW hybrid kit for large homes and heavy energy users. Jinko panels, Sunsynk hybrid inverter, Pylontech battery-ready.",
+      "description": "Twenty 500W Jinko Tiger Neo panels and a Sunsynk 10kW hybrid inverter produce roughly 14,000 kWh a year. This is the kit for a large home with central air, a pool pump or two electric vehicles. Production is high enough that many customers shift laundry, dishwashing and charging into daylight hours to use the power directly. The hybrid inverter accepts Pylontech batteries for evening and outage coverage.",
+      "bestFor": [
+        "Homes over 2,800 sq ft",
+        "Households using 1,100–1,500 kWh per month",
+        "Pools, hot tubs or multiple EVs",
+        "Near-zero annual electric bills"
+      ],
+      "includes": [
+        "20 × Jinko Solar Tiger Neo 500W panels",
+        "Sunsynk 10kW hybrid inverter with battery terminals",
+        "Unirac SRP4 roof-mount rails and clamps",
+        "Stäubli MC4 connectors and DC wiring",
+        "Square D DC and AC disconnects",
+        "Whole-home energy monitoring with export tracking",
+        "Step-by-step installation guide",
+        "Permit and interconnection document pack"
+      ],
+      "specs": {
+        "Rated output": "10,000 W DC",
+        "Panel count": "20 × Jinko 500W Tiger Neo",
+        "Inverter": "Sunsynk 10kW hybrid (battery-ready)",
+        "Estimated production": "14,000 kWh per year",
+        "Roof space": "≈600 sq ft",
+        "Mounting": "Pitched roof or ground mount",
+        "Battery": "Battery-ready — Pylontech US3000C or US5000",
+        "Monitoring": "Sunsynk app, whole-home data",
+        "Panel warranty": "25-year linear (Jinko)",
+        "Inverter warranty": "5-year (extendable to 10, Sunsynk)"
+      },
+      "faqs": [
+        {
+          "q": "Will I still have a utility bill?",
+          "a": "Almost always a small one. Fixed connection charges and any usage after sunset remain. Export credits depend on your utility's current rules."
+        },
+        {
+          "q": "Can this power an EV?",
+          "a": "Yes. A typical EV needs 3,000–4,500 kWh a year; a 10kW array usually covers that alongside normal household use, provided you charge in daylight or store the surplus in a Pylontech battery."
+        }
+      ]
+    },
+    {
+      "slug": "12kw-whole-home",
+      "name": "12kW Whole Home Solar — Hybrid",
+      "shortName": "12kW Whole Home",
+      "category": "Whole home",
+      "badge": "Hybrid",
+      "price": 26999,
+      "systemKw": 12,
+      "image": "img/photos/kit-12kw-whole-home.jpg",
+      "imageAlt": "12kW whole-home hybrid solar system on residential roof",
+      "summary": "Maximum residential output for big homes, pools and multiple EVs. 24 Jinko panels, Sunsynk 12kW hybrid inverter, Pylontech battery-ready.",
+      "description": "The 12kW Whole Home is built for properties that use a lot of power and want to generate most of it. Twenty-four 500W Jinko Tiger Neo panels and a Sunsynk 12kW hybrid inverter produce around 16,800 kWh a year. A generous array also means more self-consumption on cloudy days and more export on clear ones. The hybrid inverter accepts Pylontech batteries for whole-home backup.",
+      "bestFor": [
+        "Homes over 3,000 sq ft",
+        "Households using 1,300–1,800 kWh per month",
+        "Pools, spas and two or more EVs",
+        "Maximising self-consumption and export"
+      ],
+      "includes": [
+        "24 × Jinko Solar Tiger Neo 500W panels",
+        "Sunsynk 12kW hybrid inverter with battery terminals",
+        "Unirac SRP4 roof-mount rails and clamps",
+        "Stäubli MC4 connectors and DC wiring",
+        "Square D DC and AC disconnects",
+        "Whole-home energy monitoring with export tracking",
+        "Step-by-step installation guide",
+        "Permit and interconnection document pack"
+      ],
+      "specs": {
+        "Rated output": "12,000 W DC",
+        "Panel count": "24 × Jinko 500W Tiger Neo",
+        "Inverter": "Sunsynk 12kW hybrid (battery-ready)",
+        "Estimated production": "16,800 kWh per year",
+        "Roof space": "≈720 sq ft",
+        "Mounting": "Pitched roof or ground mount",
+        "Battery": "Battery-ready — Pylontech US3000C or US5000",
+        "Monitoring": "Sunsynk app, whole-home data",
+        "Panel warranty": "25-year linear (Jinko)",
+        "Inverter warranty": "5-year (extendable to 10, Sunsynk)"
+      },
+      "faqs": [
+        {
+          "q": "Do I need a service panel upgrade?",
+          "a": "Possibly. Arrays above 10kW often require a 200A service or a line-side tap. A licensed electrician can confirm during the site assessment."
+        },
+        {
+          "q": "Is 12kW too large for my roof?",
+          "a": "It needs roughly 720 square feet of usable roof. If that is not available, a ground mount or the 600W Jinko 7RC panels (fewer panels for the same output) may be the better answer."
+        }
+      ]
+    },
+    {
+      "slug": "10kw-off-grid",
+      "name": "10kW Off-Grid Solar + Battery",
+      "shortName": "10kW Off-Grid",
+      "category": "Off-grid system",
+      "badge": "Off-grid",
+      "price": 29999,
+      "systemKw": 10,
+      "image": "img/photos/kit-10kw-off-grid.jpg",
+      "imageAlt": "10kW off-grid solar system with battery storage for rural property",
+      "summary": "Complete energy independence: 20 Jinko panels, Sunsynk off-grid inverter, and 13.5kWh Pylontech battery for homes beyond the meter.",
+      "description": "The off-grid kit is designed for cabins, rural properties and anyone who cannot rely on the utility. Twenty 500W Jinko Tiger Neo panels charge a 13.5kWh Pylontech US3000C battery bank through a Sunsynk 10kW off-grid inverter that supplies a standard 120/240V panel. It is a working system, not a backup add-on, so sizing is based on your daily kWh use rather than your bill.",
+      "bestFor": [
+        "Cabins and rural properties",
+        "Sites where grid connection is costly or unavailable",
+        "Daily use of 8–14 kWh",
+        "Homeowners who want outage-proof power"
+      ],
+      "includes": [
+        "20 × Jinko Solar Tiger Neo 500W panels",
+        "Sunsynk 10kW off-grid inverter/charger",
+        "3 × Pylontech US3000C batteries (13.5kWh total)",
+        "Unirac ground-mount rails and clamps",
+        "Stäubli MC4 connectors and battery cabling",
+        "Square D DC and AC disconnects",
+        "System monitoring and battery shunt",
+        "Off-grid commissioning guide"
+      ],
+      "specs": {
+        "Rated output": "10,000 W DC",
+        "Panel count": "20 × Jinko 500W Tiger Neo",
+        "Inverter": "Sunsynk 10kW off-grid inverter/charger",
+        "Battery": "13.5 kWh Pylontech US3000C (3 modules, included)",
+        "Estimated production": "14,000 kWh per year",
+        "Roof space": "≈600 sq ft (or ground mount)",
+        "Backup": "Whole-home, battery supplied",
+        "Monitoring": "Battery and production monitoring",
+        "Panel warranty": "25-year linear (Jinko)",
+        "Battery warranty": "5-year / 6,000 cycles (Pylontech)"
+      },
+      "faqs": [
+        {
+          "q": "Will it run air conditioning overnight?",
+          "a": "A 13.5kWh battery will run an efficient mini-split for several hours, but continuous central air overnight usually needs a second battery bank. We size storage from your evening load."
+        },
+        {
+          "q": "Can I connect it to the grid later?",
+          "a": "The Sunsynk off-grid inverter can accept a generator or grid input, but converting a system to grid-tied requires a different inverter and utility approval. Tell us your plan before ordering."
+        }
+      ]
+    },
+    {
+      "slug": "15kw-luxury",
+      "name": "15kW Luxury Solar + 2 Batteries",
+      "shortName": "15kW Luxury",
+      "category": "Luxury package",
+      "badge": "With batteries",
+      "price": 38999,
+      "systemKw": 15,
+      "image": "img/photos/kit-15kw-luxury.jpg",
+      "imageAlt": "15kW luxury solar system with dual battery storage",
+      "summary": "The flagship residential package: 30 Jinko panels, Sunsynk 15kW hybrid inverter, and 27kWh Pylontech storage for large homes with pools and multiple EVs.",
+      "description": "The 15kW Luxury pairs thirty 500W Jinko Tiger Neo panels with dual 13.5kWh Pylontech batteries (27kWh total) and a Sunsynk 15kW premium hybrid inverter. It produces around 21,000 kWh a year and keeps the house running through an outage. This is the package for a large, all-electric home that wants both low bills and genuine resilience.",
+      "bestFor": [
+        "Homes over 3,500 sq ft",
+        "Households using 1,600–2,200 kWh per month",
+        "Pools, spas, smart-home systems and two EVs",
+        "Whole-home backup during outages"
+      ],
+      "includes": [
+        "30 × Jinko Solar Tiger Neo 500W panels",
+        "Sunsynk 15kW premium hybrid inverter",
+        "6 × Pylontech US3000C batteries (27kWh total)",
+        "Unirac SRP4 roof-mount rails and clamps",
+        "Stäubli MC4 connectors and DC wiring",
+        "Square D whole-home transfer switch and disconnects",
+        "Energy monitoring with backup controls",
+        "Installation and commissioning guide"
+      ],
+      "specs": {
+        "Rated output": "15,000 W DC",
+        "Panel count": "30 × Jinko 500W Tiger Neo",
+        "Inverter": "Sunsynk 15kW hybrid",
+        "Battery": "27 kWh Pylontech US3000C (6 modules)",
+        "Estimated production": "21,000 kWh per year",
+        "Roof space": "≈900 sq ft",
+        "Backup": "Whole-home",
+        "Monitoring": "Whole-home, mobile app",
+        "Panel warranty": "25-year linear (Jinko)",
+        "Battery warranty": "5-year / 6,000 cycles (Pylontech)"
+      },
+      "faqs": [
+        {
+          "q": "How long will 27kWh last in an outage?",
+          "a": "An efficient home using 25–30kWh a day can run essential and most normal loads for a day, longer if you avoid heavy appliances and the sun returns each morning to recharge."
+        },
+        {
+          "q": "Do the Pylontech batteries need a heated space?",
+          "a": "Pylontech US3000C modules are rated for -4°F to 113°F (-20°C to 45°C). In cold climates an insulated garage or conditioned space is preferable for maximum cycle life."
+        }
+      ]
+    },
+    {
+      "slug": "20kw-commercial",
+      "name": "20kW Commercial Solar",
+      "shortName": "20kW Commercial",
+      "category": "Commercial system",
+      "badge": "Commercial",
+      "price": 42999,
+      "systemKw": 20,
+      "image": "img/photos/kit-20kw-commercial.jpg",
+      "imageAlt": "20kW commercial solar system on flat commercial roof",
+      "summary": "Commercial-grade generation for small businesses, offices and large estates. 40 Jinko panels, Sunsynk three-phase inverter, Unirac commercial racking.",
+      "description": "The 20kW Commercial kit is specified for small commercial sites: offices, workshops, farms and large residences with three-phase service. Forty 500W Jinko Tiger Neo panels feed a Sunsynk 12kW three-phase inverter with string-level monitoring, so a fault is identified without a site visit. Larger arrays can be quoted as a custom design.",
+      "bestFor": [
+        "Small businesses and offices",
+        "Farms and workshops",
+        "Large estates with three-phase power",
+        "Sites with high daytime consumption"
+      ],
+      "includes": [
+        "40 × Jinko Solar Tiger Neo 500W panels",
+        "Sunsynk 12kW three-phase commercial inverter",
+        "Unirac SSR ballasted or penetrative commercial racking",
+        "Stäubli MC4 connectors and DC wiring",
+        "Square D AC combiners and disconnects",
+        "String-level monitoring gateway",
+        "Engineering and permit document pack",
+        "Commissioning checklist"
+      ],
+      "specs": {
+        "Rated output": "20,000 W DC",
+        "Panel count": "40 × Jinko 500W Tiger Neo",
+        "Inverter": "Sunsynk 12kW three-phase commercial",
+        "Estimated production": "28,000 kWh per year",
+        "Roof space": "≈1,200 sq ft",
+        "Mounting": "Flat roof, pitched roof or ground",
+        "Battery": "Optional — Pylontech, quoted separately",
+        "Monitoring": "String-level, web dashboard",
+        "Panel warranty": "25-year linear (Jinko)",
+        "Inverter warranty": "5-year (extendable to 10, Sunsynk)"
+      },
+      "faqs": [
+        {
+          "q": "Can this offset our demand charges?",
+          "a": "Solar reduces energy charges; demand charges depend on your peak load. Pairing with Pylontech storage or load control is usually needed to move demand charges. Ask us for a load review."
+        },
+        {
+          "q": "Do you provide stamped drawings?",
+          "a": "The kit includes an engineering document pack. Stamped structural and electrical drawings are produced by a licensed local engineer as part of permitting."
+        }
+      ]
+    },
+    {
+      "slug": "custom-system",
+      "name": "Custom Solar System",
+      "shortName": "Custom system",
+      "category": "Tailored solution",
+      "badge": "Custom",
+      "price": null,
+      "systemKw": null,
+      "image": "img/photos/kit-custom-system.jpg",
+      "imageAlt": "Custom-designed solar system tailored to specific property requirements",
+      "summary": "A system designed around your exact usage, roof layout and budget — from a small cabin array to a 100kW commercial roof. Jinko, Enphase, Sunsynk, Pylontech and more.",
+      "description": "Not every roof fits a catalogue kit. Our designers review your utility bills, roof measurements and shading to build a system from the panel, inverter and racking options that suit the site. You receive an itemised bill of materials, a single-line diagram and a production estimate before anything is ordered. We source from Jinko, Canadian Solar, Enphase, Sunsynk, Pylontech, Unirac and other Tier-1 manufacturers.",
+      "bestFor": [
+        "Unusual roofs, orientations or shading",
+        "Systems below 3kW or above 20kW",
+        "Three-phase, off-grid or hybrid requirements",
+        "Owners who want a specific equipment brand"
+      ],
+      "includes": [
+        "Usage and roof review by a designer",
+        "Itemised bill of materials",
+        "Single-line electrical diagram",
+        "Production and savings estimate",
+        "Equipment selection from vetted brands",
+        "Racking layout drawings",
+        "Permit document support",
+        "Delivery scheduling"
+      ],
+      "specs": {
+        "Rated output": "Custom",
+        "Panel count": "Custom",
+        "Inverter": "Selected to suit the site",
+        "Estimated production": "Modelled per address",
+        "Roof space": "Assessed from measurements",
+        "Mounting": "Roof, ground or carport",
+        "Battery": "Optional — Pylontech or Enphase",
+        "Monitoring": "Selected with equipment"
+      },
+      "faqs": [
+        {
+          "q": "What do you need from me?",
+          "a": "Twelve months of electric bills, a few photos of the roof and service panel, and your address. Design work starts once those are in."
+        },
+        {
+          "q": "How long does a custom design take?",
+          "a": "Most designs are ready in 3–5 business days. Complex commercial or off-grid projects can take longer."
+        }
+      ]
+    }
+  ]
+}

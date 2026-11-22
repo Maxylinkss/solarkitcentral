@@ -1,0 +1,2126 @@
+{
+  "_readme": [
+    "THIS FILE FILLS THE SHOP, COMPARE, GALLERY, BRANDS AND SERVICE-AREA PAGES.",
+    "1. Edit the values below.",
+    "2. Run:  node tools/update-site.js",
+    "3. Run:  node tools/check-placeholders.js  to see what is still sample data.",
+    "Prices are in whole US dollars. stock must be one of: in-stock, low-stock, backorder, special-order."
+  ],
+  "stats": {
+    "homesPowered": 1247,
+    "systemsInstalled": 1247,
+    "mwInstalled": 14.2,
+    "statesServed": 42,
+    "reviewCount": 386,
+    "avgRating": 4.8,
+    "yearsInBusiness": 7,
+    "teamSize": 18,
+    "responseHours": 2
+  },
+  "financing": {
+    "aprPercent": 6.99,
+    "termMonths": 120,
+    "minAmount": 2500,
+    "lender": "GreenSky Solar Loans",
+    "disclaimer": "Monthly figures are estimates based on 6.99% APR over 120 months and are not a credit offer. Approval, rate and term are set by GreenSky. Subject to creditworthiness."
+  },
+  "components": [
+    {
+      "category": "Panels",
+      "name": "500W Monocrystalline Panel",
+      "brand": "Jinko Solar Tiger Neo",
+      "sku": "PN-500M-JNK",
+      "price": 289,
+      "unit": "each",
+      "stock": "in-stock",
+      "warranty": "25-year performance",
+      "specs": [
+        "500 W",
+        "22.5% efficiency",
+        "N-type TOPCon half-cut"
+      ],
+      "blurb": "Jinko Tiger Neo 500W panel with N-type TOPCon cells. UL 1703, IEC 61215 certified. 25-year linear performance warranty (97.5% year 1, 85.4% year 25).",
+      "photo": "shop-panel-500"
+    },
+    {
+      "category": "Panels",
+      "name": "450W All-Black Panel",
+      "brand": "Canadian Solar HiKu5",
+      "sku": "PN-450AB-CS",
+      "price": 249,
+      "unit": "each",
+      "stock": "in-stock",
+      "warranty": "25-year performance",
+      "specs": [
+        "450 W",
+        "21.0% efficiency",
+        "All-black frame"
+      ],
+      "blurb": "Canadian Solar HiKu5 all-black module for aesthetic roofs. Tier-1 manufacturer, UL 1703 listed.",
+      "photo": "shop-panel-450-black"
+    },
+    {
+      "category": "Panels",
+      "name": "550W Bifacial Panel",
+      "brand": "Trina Solar Vertex S+",
+      "sku": "PN-550BF-TRN",
+      "price": 329,
+      "unit": "each",
+      "stock": "low-stock",
+      "warranty": "25-year performance",
+      "specs": [
+        "550 W",
+        "Dual-glass",
+        "Up to 10% rear gain"
+      ],
+      "blurb": "Trina Vertex S+ dual-glass bifacial module. Ideal for ground mounts and white roofs where albedo gain matters.",
+      "photo": "shop-panel-550-bifacial"
+    },
+    {
+      "category": "Panels",
+      "name": "400W Compact Panel",
+      "brand": "Jinko Solar",
+      "sku": "PN-400C-JNK",
+      "price": 219,
+      "unit": "each",
+      "stock": "in-stock",
+      "warranty": "25-year performance",
+      "specs": [
+        "400 W",
+        "20.1% efficiency",
+        "Compact 60-cell format"
+      ],
+      "blurb": "Smaller-footprint panel for tight roof planes, sheds and cabins. Jinko Tier-1 quality.",
+      "photo": "shop-panel-400-compact"
+    },
+    {
+      "category": "Panels",
+      "name": "600W TOPCon Panel",
+      "brand": "Jinko Solar Tiger Neo 7RC",
+      "sku": "PN-600T-JNK",
+      "price": 379,
+      "unit": "each",
+      "stock": "backorder",
+      "warranty": "30-year performance",
+      "specs": [
+        "600 W",
+        "22.8% efficiency",
+        "N-type TOPCon cells"
+      ],
+      "blurb": "Highest output per square foot when roof space is the constraint. 30-year linear warranty from Jinko.",
+      "photo": "shop-panel-600-topcon"
+    },
+    {
+      "category": "Inverters",
+      "name": "3kW String Inverter",
+      "brand": "Deye SUN-3K-G03",
+      "sku": "IN-3K-DYE",
+      "price": 899,
+      "unit": "each",
+      "stock": "in-stock",
+      "warranty": "10-year product (extendable to 25)",
+      "specs": [
+        "3 kW AC",
+        "Single-phase 240V",
+        "1 MPPT, 2 strings"
+      ],
+      "blurb": "Deye 3kW single-phase grid-tied string inverter with one MPPT and a front LCD. The smallest unit in the range that still reports per-string data.",
+      "photo": "shop-inverter-3kw"
+    },
+    {
+      "category": "Inverters",
+      "name": "5kW Hybrid Inverter",
+      "brand": "Sunsynk 5kW Hybrid",
+      "sku": "IN-5KH-SNK",
+      "price": 1799,
+      "unit": "each",
+      "stock": "in-stock",
+      "warranty": "5-year product (extendable to 10)",
+      "specs": [
+        "5 kW AC",
+        "Battery terminals",
+        "Generator input"
+      ],
+      "blurb": "Sunsynk 5kW hybrid inverter with battery terminals and generator input. Compatible with Pylontech batteries.",
+      "photo": "shop-inverter-5kw-hybrid"
+    },
+    {
+      "category": "Inverters",
+      "name": "8kW Hybrid Inverter",
+      "brand": "Sunsynk 8kW Hybrid",
+      "sku": "IN-8KH-SNK",
+      "price": 2649,
+      "unit": "each",
+      "stock": "in-stock",
+      "warranty": "5-year product (extendable to 10)",
+      "specs": [
+        "8 kW AC",
+        "Dual battery input",
+        "Whole-home backup ready"
+      ],
+      "blurb": "The hybrid used in our 8kW and 10kW kits. Dual battery inputs, backup circuits, and ShadeFix MPPT.",
+      "photo": "shop-inverter-8kw"
+    },
+    {
+      "category": "Inverters",
+      "name": "10kW Hybrid Inverter",
+      "brand": "Sunsynk 10kW Hybrid",
+      "sku": "IN-10KH-SNK",
+      "price": 3199,
+      "unit": "each",
+      "stock": "low-stock",
+      "warranty": "5-year product (extendable to 10)",
+      "specs": [
+        "10 kW AC",
+        "200A pass-through",
+        "Three MPPT"
+      ],
+      "blurb": "For large homes adding storage. 200A transfer path and three independent MPPT trackers.",
+      "photo": "shop-inverter-10kw"
+    },
+    {
+      "category": "Inverters",
+      "name": "12kW Three-Phase Inverter",
+      "brand": "Sunsynk 12kW 3-Phase",
+      "sku": "IN-12K3P-SNK",
+      "price": 4499,
+      "unit": "each",
+      "stock": "special-order",
+      "warranty": "5-year product (extendable to 10)",
+      "specs": [
+        "12 kW AC",
+        "208/480V three-phase",
+        "Commercial monitoring"
+      ],
+      "blurb": "Commercial-grade three-phase inverter for workshops, farms and small offices.",
+      "photo": "shop-inverter-12kw"
+    },
+    {
+      "category": "Batteries",
+      "name": "5kWh LFP Battery",
+      "brand": "Pylontech US5000",
+      "sku": "BT-5LFP-PYT",
+      "price": 2499,
+      "unit": "each",
+      "stock": "in-stock",
+      "warranty": "5-year product / 6,000 cycles",
+      "specs": [
+        "5 kWh usable",
+        "LiFePO4",
+        "Wall mount"
+      ],
+      "blurb": "Pylontech US5000 — the industry-standard 5kWh wall-mounted battery. 6,000 cycles at 90% DoD, expandable to 40kWh.",
+      "photo": "shop-battery-5"
+    },
+    {
+      "category": "Batteries",
+      "name": "13.5kWh LFP Battery",
+      "brand": "Pylontech US3000C (3-pack)",
+      "sku": "BT-135LFP-PYT",
+      "price": 5999,
+      "unit": "each",
+      "stock": "in-stock",
+      "warranty": "5-year product / 6,000 cycles",
+      "specs": [
+        "13.5 kWh usable",
+        "LiFePO4",
+        "Indoor or outdoor rated"
+      ],
+      "blurb": "Three Pylontech US3000C modules for 13.5kWh. The standard battery in our off-grid and luxury kits.",
+      "photo": "shop-battery-13"
+    },
+    {
+      "category": "Batteries",
+      "name": "20kWh LFP Battery",
+      "brand": "Pylontech US2000C (4-pack)",
+      "sku": "BT-20LFP-PYT",
+      "price": 8499,
+      "unit": "each",
+      "stock": "low-stock",
+      "warranty": "5-year product / 6,000 cycles",
+      "specs": [
+        "20 kWh usable",
+        "LiFePO4",
+        "Stackable"
+      ],
+      "blurb": "Four Pylontech US2000C modules for 20kWh. For homes with heat pumps or EVs that need full evening coverage.",
+      "photo": "shop-battery-20"
+    },
+    {
+      "category": "Batteries",
+      "name": "27kWh Battery Rack",
+      "brand": "Pylontech US3000C (6-pack)",
+      "sku": "BT-27RACK-PYT",
+      "price": 10999,
+      "unit": "each",
+      "stock": "special-order",
+      "warranty": "5-year product / 6,000 cycles",
+      "specs": [
+        "27 kWh usable",
+        "Rack-mounted",
+        "Expandable to 40kWh"
+      ],
+      "blurb": "Six Pylontech US3000C modules in a rack cabinet. Expandable as your loads grow.",
+      "photo": "shop-battery-27"
+    },
+    {
+      "category": "Racking",
+      "name": "Pitched Roof Rail Kit",
+      "brand": "Unirac SRP4",
+      "sku": "RK-PITCH10-URN",
+      "price": 549,
+      "unit": "10-panel kit",
+      "stock": "in-stock",
+      "warranty": "20-year structural",
+      "specs": [
+        "10 panels",
+        "Anodized aluminium",
+        "Asphalt shingle"
+      ],
+      "blurb": "Unirac SRP4 rails, clamps and flashings for ten panels on a pitched shingle roof. AW 1743 tested.",
+      "photo": "shop-rack-pitched"
+    },
+    {
+      "category": "Racking",
+      "name": "Ground Mount Kit",
+      "brand": "Unirac Ground Mount",
+      "sku": "RK-GROUND10-URN",
+      "price": 1299,
+      "unit": "10-panel kit",
+      "stock": "in-stock",
+      "warranty": "20-year structural",
+      "specs": [
+        "10 panels",
+        "Galvanized steel posts",
+        "Fixed 25° tilt"
+      ],
+      "blurb": "Unirac fixed-tilt ground mount. Galvanized steel posts, concrete or ground-screw foundations.",
+      "photo": "shop-rack-ground"
+    },
+    {
+      "category": "Racking",
+      "name": "Flat Roof Ballasted Kit",
+      "brand": "Unirac SSR Ballasted",
+      "sku": "RK-FLAT8-URN",
+      "price": 1899,
+      "unit": "8-panel kit",
+      "stock": "backorder",
+      "warranty": "20-year structural",
+      "specs": [
+        "8 panels",
+        "No roof penetrations",
+        "5–15° tilt"
+      ],
+      "blurb": "Unirac ballasted mounting for flat commercial roofs. No penetrations, adjustable tilt.",
+      "photo": "shop-rack-flat"
+    },
+    {
+      "category": "Racking",
+      "name": "Tile Roof Hook Kit",
+      "brand": "Unirac Tile Hooks",
+      "sku": "RK-TILE10-URN",
+      "price": 649,
+      "unit": "10-panel kit",
+      "stock": "in-stock",
+      "warranty": "20-year structural",
+      "specs": [
+        "10 panels",
+        "Stainless hooks",
+        "Spanish and flat tile"
+      ],
+      "blurb": "Stainless hooks and flashing for tile roofs. Sized for ten panels.",
+      "photo": "shop-rack-tile"
+    },
+    {
+      "category": "Monitoring",
+      "name": "Wi-Fi Production Monitor",
+      "brand": "Enphase Envoy-S",
+      "sku": "MO-WIFI-ENP",
+      "price": 249,
+      "unit": "each",
+      "stock": "in-stock",
+      "warranty": "5-year product",
+      "specs": [
+        "Wi-Fi",
+        "Mobile app",
+        "Per-panel data"
+      ],
+      "blurb": "Enphase Envoy-S communicates with IQ microinverters. Tracks per-panel production and alerts on drops.",
+      "photo": "shop-monitor-wifi"
+    },
+    {
+      "category": "Monitoring",
+      "name": "CT Energy Meter",
+      "brand": "Tigo EnergyDial",
+      "sku": "MO-CT-TGO",
+      "price": 329,
+      "unit": "each",
+      "stock": "in-stock",
+      "warranty": "5-year product",
+      "specs": [
+        "Whole-home",
+        "Import and export",
+        "200A CTs"
+      ],
+      "blurb": "Tigo EnergyDial measures the whole service. See consumption and export alongside production in the Tigo app.",
+      "photo": "shop-meter-ct"
+    },
+    {
+      "category": "Monitoring",
+      "name": "Cellular Gateway",
+      "brand": "Deye Cellular Dongle",
+      "sku": "MO-CELL-DYE",
+      "price": 449,
+      "unit": "each",
+      "stock": "low-stock",
+      "warranty": "5-year product",
+      "specs": [
+        "4G LTE",
+        "No Wi-Fi needed",
+        "SIM included (1 yr)"
+      ],
+      "blurb": "For outbuildings and rural sites without reliable Wi-Fi. One-year SIM data included.",
+      "photo": "shop-gateway"
+    },
+    {
+      "category": "Accessories",
+      "name": "MC4 Connector Pack",
+      "brand": "Stäubli MC4",
+      "sku": "AC-MC4-STB",
+      "price": 49,
+      "unit": "10 pairs",
+      "stock": "in-stock",
+      "warranty": "1-year",
+      "specs": [
+        "10 pairs",
+        "IP68",
+        "30A rated"
+      ],
+      "blurb": "Genuine Stäubli MC4 connectors. IP68 rated, 30A. The industry standard for PV connections.",
+      "photo": "shop-mc4"
+    },
+    {
+      "category": "Accessories",
+      "name": "DC Disconnect Switch",
+      "brand": "Square D QO DC Disconnect",
+      "sku": "AC-DCD-SD",
+      "price": 129,
+      "unit": "each",
+      "stock": "in-stock",
+      "warranty": "10-year",
+      "specs": [
+        "1000V DC",
+        "32A",
+        "Lockable"
+      ],
+      "blurb": "Square D lockable DC isolator for safe servicing. UL 489 listed.",
+      "photo": "shop-disconnect"
+    },
+    {
+      "category": "Accessories",
+      "name": "Rapid Shutdown Kit",
+      "brand": "Tigo TS4-BD-Opt",
+      "sku": "AC-RSD-TGO",
+      "price": 399,
+      "unit": "per array",
+      "stock": "in-stock",
+      "warranty": "12-year product",
+      "specs": [
+        "Module-level",
+        "NEC 690.12 compliant",
+        "Roof or ground"
+      ],
+      "blurb": "Tigo TS4 optical power optimizers with module-level rapid shutdown. NEC 690.12 compliant.",
+      "photo": "shop-rapid-shutdown"
+    },
+    {
+      "category": "Panels",
+      "name": "370W Mono PERC Panel",
+      "brand": "Longi HiMO 7",
+      "sku": "PN-370M-LGI",
+      "price": 189,
+      "unit": "each",
+      "stock": "in-stock",
+      "warranty": "25-year performance",
+      "specs": [
+        "370 W",
+        "21.4% efficiency",
+        "Mono PERC"
+      ],
+      "blurb": "Longi HiMO 7 370W panel at an accessible price point. Ideal for budget-conscious installs and small arrays.",
+      "photo": "shop-panel-370"
+    },
+    {
+      "category": "Panels",
+      "name": "430W All-Black Bifacial",
+      "brand": "Canadian Solar HiKu5",
+      "sku": "PN-430BB-CS",
+      "price": 279,
+      "unit": "each",
+      "stock": "in-stock",
+      "warranty": "25-year performance",
+      "specs": [
+        "430 W",
+        "Bifacial all-black",
+        "Dual-glass"
+      ],
+      "blurb": "Canadian Solar bifacial all-black module. Aesthetic and high-performing for residential and light commercial.",
+      "photo": "shop-panel-430bb"
+    },
+    {
+      "category": "Panels",
+      "name": "580W Commercial Panel",
+      "brand": "Jinko Solar Tiger Neo 7G",
+      "sku": "PN-580C-JNK",
+      "price": 359,
+      "unit": "each",
+      "stock": "low-stock",
+      "warranty": "30-year performance",
+      "specs": [
+        "580 W",
+        "23.1% efficiency",
+        "7-busbar"
+      ],
+      "blurb": "High-wattage commercial module for large arrays. Fewer panels, less racking, faster installs.",
+      "photo": "shop-panel-580"
+    },
+    {
+      "category": "Panels",
+      "name": "350W Flexible Panel",
+      "brand": "Renogy Flex",
+      "sku": "PN-350F-RNY",
+      "price": 249,
+      "unit": "each",
+      "stock": "in-stock",
+      "warranty": "10-year performance",
+      "specs": [
+        "350 W",
+        "Flexible",
+        "Lightweight 12 lbs"
+      ],
+      "blurb": "Flexible panel for boats, RVs, curved roofs and campers. Semi-flexible design bends up to 30 degrees.",
+      "photo": "shop-panel-350-flex"
+    },
+    {
+      "category": "Panels",
+      "name": "220W Portable Panel",
+      "brand": "Renogy Eclipse",
+      "sku": "PN-220P-RNY",
+      "price": 179,
+      "unit": "each",
+      "stock": "in-stock",
+      "warranty": "10-year performance",
+      "specs": [
+        "220 W",
+        "Foldable",
+        "Anodized aluminium frame"
+      ],
+      "blurb": "Foldable portable panel for camping, overlanding and emergency backup. Weighs under 20 lbs.",
+      "photo": "shop-panel-220-portable"
+    },
+    {
+      "category": "Panels",
+      "name": "200W Panel for RV / Boat",
+      "brand": "Renogy",
+      "sku": "PN-200RV-RNY",
+      "price": 149,
+      "unit": "each",
+      "stock": "in-stock",
+      "warranty": "10-year performance",
+      "specs": [
+        "200 W",
+        "Mono PERC",
+        "Pre-wired 9 ft"
+      ],
+      "blurb": "Compact 200W panel designed for RV and marine use. Pre-wired with MC4 connectors.",
+      "photo": "shop-panel-200rv"
+    },
+    {
+      "category": "Inverters",
+      "name": "3.6kW Microinverter (each)",
+      "brand": "Enphase IQ8M",
+      "sku": "IN-MIQ8-ENP",
+      "price": 89,
+      "unit": "each",
+      "stock": "in-stock",
+      "warranty": "10-year product (extendable to 25)",
+      "specs": [
+        "360W per panel",
+        "Grid-forming",
+        "Per-panel optimization"
+      ],
+      "blurb": "Individual Enphase IQ8M microinverter. One per panel. UL 1741 SA, backup-ready.",
+      "photo": "shop-microinverter"
+    },
+    {
+      "category": "Inverters",
+      "name": "6kW String Inverter",
+      "brand": "SMA Sunny Boy 5000",
+      "sku": "IN-6KS-SMA",
+      "price": 2199,
+      "unit": "each",
+      "stock": "in-stock",
+      "warranty": "10-year product",
+      "specs": [
+        "6 kW AC",
+        "Single-phase",
+        "Two MPPT"
+      ],
+      "blurb": "SMA Sunny Boy — German-engineered string inverter. High efficiency, web-based monitoring included.",
+      "photo": "shop-inverter-6kw-string"
+    },
+    {
+      "category": "Inverters",
+      "name": "9.6kW String Inverter",
+      "brand": "SMA Sunny Boy 7000",
+      "sku": "IN-96KS-SMA",
+      "price": 2899,
+      "unit": "each",
+      "stock": "low-stock",
+      "warranty": "10-year product",
+      "specs": [
+        "9.6 kW AC",
+        "Single-phase",
+        "Three MPPT"
+      ],
+      "blurb": "Larger SMA string inverter for medium-sized arrays. Three independent MPPT trackers for complex roofs.",
+      "photo": "shop-inverter-96kw-string"
+    },
+    {
+      "category": "Inverters",
+      "name": "5kW Off-Grid Inverter",
+      "brand": "Deye SUN-5K-SG04LP3",
+      "sku": "IN-5KOG-DYE",
+      "price": 1599,
+      "unit": "each",
+      "stock": "in-stock",
+      "warranty": "5-year product",
+      "specs": [
+        "5 kW AC",
+        "Off-grid / hybrid",
+        "Generator input"
+      ],
+      "blurb": "Deye 5kW off-grid inverter for cabins, workshops and remote sites. Accepts lithium or AGM batteries.",
+      "photo": "shop-inverter-5kw-offgrid"
+    },
+    {
+      "category": "Inverters",
+      "name": "3kW Off-Grid Inverter",
+      "brand": "Deye SUN-3K-SG04LP1",
+      "sku": "IN-3KOG-DYE",
+      "price": 1199,
+      "unit": "each",
+      "stock": "in-stock",
+      "warranty": "5-year product",
+      "specs": [
+        "3 kW AC",
+        "Off-grid / hybrid",
+        "Single-phase"
+      ],
+      "blurb": "Compact Deye 3kW off-grid inverter for small cabins, sheds and workshops.",
+      "photo": "shop-inverter-3kw-offgrid"
+    },
+    {
+      "category": "Inverters",
+      "name": "15kW Hybrid Inverter",
+      "brand": "Sunsynk 15kW Hybrid",
+      "sku": "IN-15KH-SNK",
+      "price": 4299,
+      "unit": "each",
+      "stock": "special-order",
+      "warranty": "5-year product (extendable to 10)",
+      "specs": [
+        "15 kW AC",
+        "Dual battery input",
+        "Whole-home backup"
+      ],
+      "blurb": "Sunsynk 15kW hybrid for luxury residential. Powers large homes and charges multiple battery banks.",
+      "photo": "shop-inverter-15kw"
+    },
+    {
+      "category": "Inverters",
+      "name": "Solar Microinverter for Shed",
+      "brand": "Deye SUN-1K-SG04LP1",
+      "sku": "IN-1KOG-DYE",
+      "price": 699,
+      "unit": "each",
+      "stock": "in-stock",
+      "warranty": "5-year product",
+      "specs": [
+        "1 kW AC",
+        "Off-grid / hybrid",
+        "Compact"
+      ],
+      "blurb": "Ultra-compact 1kW inverter for sheds, garages and small outbuildings. Pairs with 2-4 panels and one battery.",
+      "photo": "shop-inverter-1kw"
+    },
+    {
+      "category": "Batteries",
+      "name": "2.4kWh Portable Battery",
+      "brand": "Pylontech US2000",
+      "sku": "BT-24LFP-PYT",
+      "price": 1299,
+      "unit": "each",
+      "stock": "in-stock",
+      "warranty": "5-year product / 6,000 cycles",
+      "specs": [
+        "2.4 kWh usable",
+        "LiFePO4",
+        "Compact wall mount"
+      ],
+      "blurb": "Smallest Pylontech battery for sheds, cabins and small off-grid systems. Stackable to 9.6kWh.",
+      "photo": "shop-battery-24"
+    },
+    {
+      "category": "Batteries",
+      "name": "10kWh LFP Battery",
+      "brand": "Pylontech US5000 (2-pack)",
+      "sku": "BT-10LFP-PYT",
+      "price": 4499,
+      "unit": "each",
+      "stock": "in-stock",
+      "warranty": "5-year product / 6,000 cycles",
+      "specs": [
+        "10 kWh usable",
+        "LiFePO4",
+        "Wall mount"
+      ],
+      "blurb": "Two Pylontech US5000 modules for 10kWh. Popular for homes adding backup to an existing array.",
+      "photo": "shop-battery-10"
+    },
+    {
+      "category": "Batteries",
+      "name": "40kWh Battery Bank",
+      "brand": "Pylontech US5000 (8-pack)",
+      "sku": "BT-40LFP-PYT",
+      "price": 16999,
+      "unit": "each",
+      "stock": "special-order",
+      "warranty": "5-year product / 6,000 cycles",
+      "specs": [
+        "40 kWh usable",
+        "LiFePO4",
+        "Rack-mounted"
+      ],
+      "blurb": "Maximum Pylontech residential bank. Powers a large home through a multi-day outage.",
+      "photo": "shop-battery-40"
+    },
+    {
+      "category": "Batteries",
+      "name": "5kWh Lithium Battery",
+      "brand": "Dyness LFP-5.1K",
+      "sku": "BT-5LFP-DYN",
+      "price": 2199,
+      "unit": "each",
+      "stock": "in-stock",
+      "warranty": "5-year product / 6,000 cycles",
+      "specs": [
+        "5.1 kWh usable",
+        "LiFePO4",
+        "Wall mount"
+      ],
+      "blurb": "Dyness 5.1kWh battery — Pylontech-compatible at a lower price. Compatible with Sunsynk and Deye inverters.",
+      "photo": "shop-battery-dyness-5"
+    },
+    {
+      "category": "Batteries",
+      "name": "10kWh Lithium Battery",
+      "brand": "Dyness LFP-10K",
+      "sku": "BT-10LFP-DYN",
+      "price": 3999,
+      "unit": "each",
+      "stock": "in-stock",
+      "warranty": "5-year product / 6,000 cycles",
+      "specs": [
+        "10 kWh usable",
+        "LiFePO4",
+        "Wall mount"
+      ],
+      "blurb": "Dyness 10kWh single-module battery. All-in-one form factor, no stacking needed.",
+      "photo": "shop-battery-dyness-10"
+    },
+    {
+      "category": "Batteries",
+      "name": "100Ah 12V Deep Cycle Battery",
+      "brand": "Battle Born BB100",
+      "sku": "BT-12100-BB",
+      "price": 549,
+      "unit": "each",
+      "stock": "in-stock",
+      "warranty": "3-year product / 2,000 cycles",
+      "specs": [
+        "1.2 kWh",
+        "LiFePO4",
+        "12V 100Ah"
+      ],
+      "blurb": "12V deep cycle battery for RVs, boats, campers and small off-grid setups. Drop-in replacement for flooded lead-acid.",
+      "photo": "shop-battery-12v"
+    },
+    {
+      "category": "Batteries",
+      "name": "200Ah 12V Deep Cycle Battery",
+      "brand": "Battle Born BB270",
+      "sku": "BT-12200-BB",
+      "price": 899,
+      "unit": "each",
+      "stock": "in-stock",
+      "warranty": "3-year product / 4,000 cycles",
+      "specs": [
+        "2.4 kWh",
+        "LiFePO4",
+        "12V 200Ah"
+      ],
+      "blurb": "High-capacity 12V battery for extended off-grid use. Two in parallel for 4.8kWh.",
+      "photo": "shop-battery-12v-200"
+    },
+    {
+      "category": "Batteries",
+      "name": "100Ah 48V Deep Cycle Battery",
+      "brand": "Battle Born",
+      "sku": "BT-48100-BB",
+      "price": 1199,
+      "unit": "each",
+      "stock": "low-stock",
+      "warranty": "3-year product / 4,000 cycles",
+      "specs": [
+        "4.8 kWh",
+        "LiFePO4",
+        "48V 100Ah"
+      ],
+      "blurb": "48V battery for hybrid inverter systems. Four in parallel for 19.2kWh.",
+      "photo": "shop-battery-48v"
+    },
+    {
+      "category": "Charge Controllers",
+      "name": "60A MPPT Charge Controller",
+      "brand": "Victron SmartSolar",
+      "sku": "CC-60MPPT-VIC",
+      "price": 349,
+      "unit": "each",
+      "stock": "in-stock",
+      "warranty": "3-year product",
+      "specs": [
+        "60A max",
+        "MPPT",
+        "Bluetooth"
+      ],
+      "blurb": "Victron SmartSolar 60A MPPT controller. Manages up to 1,500W of panels charging a 12/24V battery. Bluetooth monitoring.",
+      "photo": "shop-cc-60a"
+    },
+    {
+      "category": "Charge Controllers",
+      "name": "100A MPPT Charge Controller",
+      "brand": "Victron SmartSolar",
+      "sku": "CC-100MPPT-VIC",
+      "price": 549,
+      "unit": "each",
+      "stock": "in-stock",
+      "warranty": "3-year product",
+      "specs": [
+        "100A max",
+        "MPPT",
+        "Bluetooth"
+      ],
+      "blurb": "Victron 100A MPPT for larger arrays. Handles up to 2,500W of panels on a 24V system.",
+      "photo": "shop-cc-100a"
+    },
+    {
+      "category": "Charge Controllers",
+      "name": "30A MPPT Charge Controller",
+      "brand": "Renogy",
+      "sku": "CC-30MPPT-RNY",
+      "price": 129,
+      "unit": "each",
+      "stock": "in-stock",
+      "warranty": "3-year product",
+      "specs": [
+        "30A max",
+        "MPPT",
+        "LCD display"
+      ],
+      "blurb": "Affordable 30A MPPT controller for small off-grid systems. LCD display, 10/20/30A auto-switching.",
+      "photo": "shop-cc-30a"
+    },
+    {
+      "category": "Charge Controllers",
+      "name": "20A PWM Charge Controller",
+      "brand": "Renogy",
+      "sku": "CC-20PWM-RNY",
+      "price": 49,
+      "unit": "each",
+      "stock": "in-stock",
+      "warranty": "2-year product",
+      "specs": [
+        "20A max",
+        "PWM",
+        "LED indicators"
+      ],
+      "blurb": "Budget PWM controller for basic setups. Good for small cabin and shed systems under 400W.",
+      "photo": "shop-cc-20a-pwm"
+    },
+    {
+      "category": "Charge Controllers",
+      "name": "150A MPPT Charge Controller",
+      "brand": "Victron SmartSolar",
+      "sku": "CC-150MPPT-VIC",
+      "price": 799,
+      "unit": "each",
+      "stock": "low-stock",
+      "warranty": "3-year product",
+      "specs": [
+        "150A max",
+        "MPPT",
+        "Bluetooth"
+      ],
+      "blurb": "High-current Victron MPPT for commercial and large off-grid arrays. Up to 4,000W on 24V.",
+      "photo": "shop-cc-150a"
+    },
+    {
+      "category": "Charge Controllers",
+      "name": "Bluetooth Smart Sensor for Victron",
+      "brand": "Victron Cerbo GX",
+      "sku": "CC-BT-VIC",
+      "price": 89,
+      "unit": "each",
+      "stock": "in-stock",
+      "warranty": "3-year product",
+      "specs": [
+        "Bluetooth Smart",
+        "Plug-in",
+        "VRM portal"
+      ],
+      "blurb": "Adds Bluetooth and VRM remote monitoring to Victron charge controllers and inverters.",
+      "photo": "shop-cc-bt"
+    },
+    {
+      "category": "Cables & Wiring",
+      "name": "10AWG PV Wire (100 ft)",
+      "brand": "Stäubli",
+      "sku": "CW-10PV-100",
+      "price": 89,
+      "unit": "100 ft spool",
+      "stock": "in-stock",
+      "warranty": "25-year",
+      "specs": [
+        "10 AWG",
+        "UL 4703",
+        "Cross-linked polyolefin"
+      ],
+      "blurb": "Premium 10AWG PV wire rated for 1500V DC. Cross-linked for heat and UV resistance.",
+      "photo": "shop-cable-10awg"
+    },
+    {
+      "category": "Cables & Wiring",
+      "name": "12AWG PV Wire (100 ft)",
+      "brand": "Stäubli",
+      "sku": "CW-12PV-100",
+      "price": 79,
+      "unit": "100 ft spool",
+      "stock": "in-stock",
+      "warranty": "25-year",
+      "specs": [
+        "12 AWG",
+        "UL 4703",
+        "Cross-linked polyolefin"
+      ],
+      "blurb": "12AWG PV wire for residential arrays. Suits most panel strings under 15A.",
+      "photo": "shop-cable-12awg"
+    },
+    {
+      "category": "Cables & Wiring",
+      "name": "8AWG PV Wire (100 ft)",
+      "brand": "Stäubli",
+      "sku": "CW-08PV-100",
+      "price": 119,
+      "unit": "100 ft spool",
+      "stock": "in-stock",
+      "warranty": "25-year",
+      "specs": [
+        "8 AWG",
+        "UL 4703",
+        "Cross-linked polyolefin"
+      ],
+      "blurb": "Heavy-duty 8AWG PV wire for long runs and high-current commercial arrays.",
+      "photo": "shop-cable-8awg"
+    },
+    {
+      "category": "Cables & Wiring",
+      "name": "MC4 Extension Cable (25 ft)",
+      "brand": "Stäubli",
+      "sku": "CW-MC4EXT-25",
+      "price": 39,
+      "unit": "each",
+      "stock": "in-stock",
+      "warranty": "25-year",
+      "specs": [
+        "4 AWG",
+        "MC4 both ends",
+        "IP68"
+      ],
+      "blurb": "Heavy-duty 25 ft MC4 extension cable. 4AWG for minimal voltage drop.",
+      "photo": "shop-cable-mc4ext"
+    },
+    {
+      "category": "Cables & Wiring",
+      "name": "Solar Cable Crimping Tool",
+      "brand": "Stäubli MC4",
+      "sku": "CW-CRIMP-STB",
+      "price": 69,
+      "unit": "each",
+      "stock": "in-stock",
+      "warranty": "2-year",
+      "specs": [
+        "Ratchet action",
+        "MC4 compatible",
+        "Steel"
+      ],
+      "blurb": "Professional MC4 crimping tool. Ratchet action ensures every crimp is complete.",
+      "photo": "shop-cable-crimp"
+    },
+    {
+      "category": "Cables & Wiring",
+      "name": "4AWG Battery Cable (25 ft pair)",
+      "brand": "Southwire",
+      "sku": "CW-4BAT-25",
+      "price": 79,
+      "unit": "25 ft pair",
+      "stock": "in-stock",
+      "warranty": "10-year",
+      "specs": [
+        "4 AWG",
+        "Stranded copper",
+        "THHN/THWN"
+      ],
+      "blurb": "Red and black 4AWG battery cables for inverter-to-battery connections. 25 ft each.",
+      "photo": "shop-cable-battery"
+    },
+    {
+      "category": "Combiner Boxes",
+      "name": "6-String Combiner Box",
+      "brand": "Square D",
+      "sku": "CB-6STR-SD",
+      "price": 249,
+      "unit": "each",
+      "stock": "in-stock",
+      "warranty": "10-year",
+      "specs": [
+        "6 strings",
+        "15A breakers",
+        "Surge protection"
+      ],
+      "blurb": "6-string combiner with individual breakers and DC surge protection. Indoor or outdoor rated.",
+      "photo": "shop-combiner-6"
+    },
+    {
+      "category": "Combiner Boxes",
+      "name": "10-String Combiner Box",
+      "brand": "Square D",
+      "sku": "CB-10STR-SD",
+      "price": 399,
+      "unit": "each",
+      "stock": "in-stock",
+      "warranty": "10-year",
+      "specs": [
+        "10 strings",
+        "20A breakers",
+        "Surge protection"
+      ],
+      "blurb": "10-string combiner for larger arrays. 20A breakers per string, integrated SPD.",
+      "photo": "shop-combiner-10"
+    },
+    {
+      "category": "Combiner Boxes",
+      "name": "4-String Combiner Box",
+      "brand": "MidNite Solar",
+      "sku": "CB-4STR-MNS",
+      "price": 179,
+      "unit": "each",
+      "stock": "in-stock",
+      "warranty": "5-year",
+      "specs": [
+        "4 strings",
+        "15A breakers",
+        "Compact"
+      ],
+      "blurb": "Compact 4-string combiner from MidNite. Ideal for small residential and cabin systems.",
+      "photo": "shop-combiner-4"
+    },
+    {
+      "category": "Combiner Boxes",
+      "name": "8-String Combiner Box with SPD",
+      "brand": "MidNite Solar",
+      "sku": "CB-8STR-MNS",
+      "price": 329,
+      "unit": "each",
+      "stock": "low-stock",
+      "warranty": "5-year",
+      "specs": [
+        "8 strings",
+        "20A breakers",
+        "Integrated SPD"
+      ],
+      "blurb": "MidNite 8-string combiner with built-in surge protection. Weatherproof NEMA 4X enclosure.",
+      "photo": "shop-combiner-8"
+    },
+    {
+      "category": "EV Chargers",
+      "name": "Level 2 EV Charger (40A)",
+      "brand": "Tesla Wall Connector",
+      "sku": "EV-40A-TSL",
+      "price": 549,
+      "unit": "each",
+      "stock": "in-stock",
+      "warranty": "4-year product",
+      "specs": [
+        "40A max",
+        "240V",
+        "Wi-Fi"
+      ],
+      "blurb": "Tesla Wall Connector — works with any EV. 40A charging, Wi-Fi enabled, solar-aware mode.",
+      "photo": "shop-ev-tesla"
+    },
+    {
+      "category": "EV Chargers",
+      "name": "Level 2 EV Charger (50A)",
+      "brand": "ChargePoint Home Flex",
+      "sku": "EV-50A-CP",
+      "price": 629,
+      "unit": "each",
+      "stock": "in-stock",
+      "warranty": "4-year product",
+      "specs": [
+        "50A max",
+        "240V",
+        "Wi-Fi"
+      ],
+      "blurb": "ChargePoint Home Flex — adjustable 6-50A. Works with every EV. Smart scheduling via app.",
+      "photo": "shop-ev-chargepoint"
+    },
+    {
+      "category": "EV Chargers",
+      "name": "Level 2 EV Charger (32A)",
+      "brand": "Emporia Vue Smart",
+      "sku": "EV-32A-EMP",
+      "price": 249,
+      "unit": "each",
+      "stock": "in-stock",
+      "warranty": "3-year product",
+      "specs": [
+        "32A max",
+        "240V",
+        "Wi-Fi"
+      ],
+      "blurb": "Budget-friendly smart EV charger. Solar-aware charging pairs with Emporia energy monitor.",
+      "photo": "shop-ev-emporia"
+    },
+    {
+      "category": "EV Chargers",
+      "name": "Portable Level 2 EV Charger (48A)",
+      "brand": "Grizzl-E",
+      "sku": "EV-48A-GRZ",
+      "price": 399,
+      "unit": "each",
+      "stock": "in-stock",
+      "warranty": "3-year product",
+      "specs": [
+        "48A max",
+        "240V",
+        "Weatherproof"
+      ],
+      "blurb": "Portable 48A EV charger from Canada. Steel construction, weatherproof for garage or driveway.",
+      "photo": "shop-ev-grizzl"
+    },
+    {
+      "category": "EV Chargers",
+      "name": "Solar-Aware EV Charger (40A)",
+      "brand": "Emporia Warp",
+      "sku": "EV-SOLAR-EMP",
+      "price": 349,
+      "unit": "each",
+      "stock": "in-stock",
+      "warranty": "3-year product",
+      "specs": [
+        "40A max",
+        "Solar-aware",
+        "Wi-Fi"
+      ],
+      "blurb": "Charges your EV with excess solar. CT clamp monitors production and adjusts charging in real time.",
+      "photo": "shop-ev-solar"
+    },
+    {
+      "category": "Surge Protection",
+      "name": "DC Surge Protector",
+      "brand": "General Electric",
+      "sku": "SP-DC-GE",
+      "price": 89,
+      "unit": "each",
+      "stock": "in-stock",
+      "warranty": "5-year",
+      "specs": [
+        "1000V DC",
+        "40kA",
+        "Type 2 SPD"
+      ],
+      "blurb": "DC-side surge protection for residential arrays. Type 2 SPD, UL 1449 listed.",
+      "photo": "shop-surge-dc"
+    },
+    {
+      "category": "Surge Protection",
+      "name": "AC Surge Protector",
+      "brand": "General Electric",
+      "sku": "SP-AC-GE",
+      "price": 79,
+      "unit": "each",
+      "stock": "in-stock",
+      "warranty": "5-year",
+      "specs": [
+        "480V AC",
+        "40kA",
+        "Type 2 SPD"
+      ],
+      "blurb": "AC-side surge protection for the inverter output. Protects your inverter from grid transients.",
+      "photo": "shop-surge-ac"
+    },
+    {
+      "category": "Surge Protection",
+      "name": "Whole-Home Surge Protector",
+      "brand": "Square D HOM",
+      "sku": "SP-WH-SD",
+      "price": 149,
+      "unit": "each",
+      "stock": "in-stock",
+      "warranty": "10-year",
+      "specs": [
+        "200A service",
+        "Type 2",
+        "Panel-mount"
+      ],
+      "blurb": "Panel-mounted whole-home surge protector. Installs in your main service panel.",
+      "photo": "shop-surge-whole"
+    },
+    {
+      "category": "Surge Protection",
+      "name": "Combined DC/AC Surge Kit",
+      "brand": "General Electric",
+      "sku": "SP-KIT-GE",
+      "price": 159,
+      "unit": "kit",
+      "stock": "in-stock",
+      "warranty": "5-year",
+      "specs": [
+        "DC + AC",
+        "40kA each",
+        "Type 2 SPD"
+      ],
+      "blurb": "Both DC and AC surge protectors in one kit. Everything you need for full array protection.",
+      "photo": "shop-surge-kit"
+    },
+    {
+      "category": "Solar Generators",
+      "name": "Portable Solar Generator (768Wh)",
+      "brand": "Jackery Explorer 745",
+      "sku": "SG-768-JKY",
+      "price": 699,
+      "unit": "each",
+      "stock": "in-stock",
+      "warranty": "2-year product",
+      "specs": [
+        "768Wh",
+        "1000W AC",
+        "Li-ion"
+      ],
+      "blurb": "All-in-one portable power station. Charges from solar panels, wall outlet or car. Powers laptops, CPAP, mini-fridge.",
+      "photo": "shop-gen-768"
+    },
+    {
+      "category": "Solar Generators",
+      "name": "Portable Solar Generator (1024Wh)",
+      "brand": "Bluetti AC200P",
+      "sku": "SG-1024-BLT",
+      "price": 999,
+      "unit": "each",
+      "stock": "in-stock",
+      "warranty": "3-year product",
+      "specs": [
+        "1024Wh",
+        "2000W AC",
+        "LiFePO4"
+      ],
+      "blurb": "Bluetti 1024Wh generator with pure sine wave. Solar input up to 700W. Expandable with external battery.",
+      "photo": "shop-gen-1024"
+    },
+    {
+      "category": "Solar Generators",
+      "name": "Portable Solar Generator (2048Wh)",
+      "brand": "Bluetti AC200MAX",
+      "sku": "SG-2048-BLT",
+      "price": 1599,
+      "unit": "each",
+      "stock": "low-stock",
+      "warranty": "3-year product",
+      "specs": [
+        "2048Wh",
+        "2200W AC",
+        "LiFePO4"
+      ],
+      "blurb": "High-capacity portable generator for extended outages. Expandable to 4096Wh with external battery.",
+      "photo": "shop-gen-2048"
+    },
+    {
+      "category": "Solar Generators",
+      "name": "Portable Solar Generator (3072Wh)",
+      "brand": "EcoFlow DELTA Pro",
+      "sku": "SG-3072-ECF",
+      "price": 2099,
+      "unit": "each",
+      "stock": "low-stock",
+      "warranty": "5-year product",
+      "specs": [
+        "3072Wh",
+        "3600W AC",
+        "LiFePO4"
+      ],
+      "blurb": "EcoFlow DELTA Pro — the most powerful portable generator. Whole-home backup for essential circuits.",
+      "photo": "shop-gen-3072"
+    },
+    {
+      "category": "Solar Generators",
+      "name": "Portable Solar Generator (288Wh)",
+      "brand": "Jackery Explorer 240",
+      "sku": "SG-288-JKY",
+      "price": 199,
+      "unit": "each",
+      "stock": "in-stock",
+      "warranty": "2-year product",
+      "specs": [
+        "288Wh",
+        "200W AC",
+        "Li-ion"
+      ],
+      "blurb": "Compact 288Wh generator for camping and emergencies. Weighs 13.3 lbs. Powers phones, tablets and LED lights.",
+      "photo": "shop-gen-288"
+    },
+    {
+      "category": "Water Heaters",
+      "name": "Solar Water Heater Kit (40 gal)",
+      "brand": "HaiStar",
+      "sku": "WH-40-HST",
+      "price": 1899,
+      "unit": "kit",
+      "stock": "special-order",
+      "warranty": "5-year product",
+      "specs": [
+        "40 gal tank",
+        "Thermosiphon",
+        "2 collectors"
+      ],
+      "blurb": "Thermosiphon solar water heater with two flat-plate collectors. Pre-heats water before your electric or gas heater.",
+      "photo": "shop-wh-40"
+    },
+    {
+      "category": "Water Heaters",
+      "name": "Solar Water Heater Kit (80 gal)",
+      "brand": "HaiStar",
+      "sku": "WH-80-HST",
+      "price": 2799,
+      "unit": "kit",
+      "stock": "special-order",
+      "warranty": "5-year product",
+      "specs": [
+        "80 gal tank",
+        "Thermosiphon",
+        "3 collectors"
+      ],
+      "blurb": "Larger solar water heater for families of four or more. Three collectors, 80-gallon storage.",
+      "photo": "shop-wh-80"
+    },
+    {
+      "category": "Water Heaters",
+      "name": "Solar Water Heating Collector (single)",
+      "brand": "HaiStar",
+      "sku": "WH-1COL-HST",
+      "price": 699,
+      "unit": "each",
+      "stock": "in-stock",
+      "warranty": "5-year product",
+      "specs": [
+        "Flat plate",
+        "Copper absorber",
+        "Stainless frame"
+      ],
+      "blurb": "Individual flat-plate collector for custom solar water heating. Stack multiple for larger systems.",
+      "photo": "shop-wh-collector"
+    },
+    {
+      "category": "Tool Kits",
+      "name": "Solar Installation Tool Kit",
+      "brand": "SolarKit Central",
+      "sku": "TK-INST-SKD",
+      "price": 249,
+      "unit": "kit",
+      "stock": "in-stock",
+      "warranty": "1-year",
+      "specs": [
+        "12 tools",
+        "Torque wrench",
+        "MC4 crimper"
+      ],
+      "blurb": "Complete tool kit for solar installers. Includes torque wrench, MC4 crimper, wire strippers, multimeter, drill bits and more.",
+      "photo": "shop-toolkit"
+    },
+    {
+      "category": "Tool Kits",
+      "name": "Solar Multimeter",
+      "brand": "Fluke 87V",
+      "sku": "TK-MULTI-FLK",
+      "price": 299,
+      "unit": "each",
+      "stock": "in-stock",
+      "warranty": "5-year",
+      "specs": [
+        "True RMS",
+        "1000V DC",
+        "CAT III"
+      ],
+      "blurb": "Industry-standard multimeter for solar electricians. True RMS, high DC voltage rating, versatile testing.",
+      "photo": "shop-multimeter"
+    },
+    {
+      "category": "Tool Kits",
+      "name": "Torque Wrench Set",
+      "brand": "SolarKit Central",
+      "sku": "TK-TORQUE-SKD",
+      "price": 89,
+      "unit": "set",
+      "stock": "in-stock",
+      "warranty": "1-year",
+      "specs": [
+        "3 bits",
+        "Adjustable",
+        "N·m and ft·lb"
+      ],
+      "blurb": "Adjustable torque wrench with solar-specific bit set. Covers panel clamps, rail bolts and electrical connections.",
+      "photo": "shop-torque"
+    },
+    {
+      "category": "Cleaning",
+      "name": "Solar Panel Cleaning Kit",
+      "brand": "SolarKit Central",
+      "sku": "CL-KIT-SKD",
+      "price": 79,
+      "unit": "kit",
+      "stock": "in-stock",
+      "warranty": "1-year",
+      "specs": [
+        "Telescopic pole",
+        "Squeegee",
+        "Microfiber pad"
+      ],
+      "blurb": "Roof-safe cleaning kit with 12 ft telescopic pole, squeegee and microfiber pad. No ladder needed for most arrays.",
+      "photo": "shop-clean-kit"
+    },
+    {
+      "category": "Cleaning",
+      "name": "Solar Panel Cleaning Solution (1 gal)",
+      "brand": "SolarKit Central",
+      "sku": "CL-SOL-SKD",
+      "price": 24,
+      "unit": "1 gallon",
+      "stock": "in-stock",
+      "warranty": "N/A",
+      "specs": [
+        "pH neutral",
+        "Non-toxic",
+        "Concentrate"
+      ],
+      "blurb": "pH-neutral concentrate for solar panel cleaning. One gallon treats up to 50 panels. Bird droppings, pollen and dust.",
+      "photo": "shop-clean-sol"
+    },
+    {
+      "category": "Cleaning",
+      "name": "Solar Panel Robot Cleaner",
+      "brand": "SolarFLEX",
+      "sku": "CL-ROBOT-SFL",
+      "price": 1299,
+      "unit": "each",
+      "stock": "special-order",
+      "warranty": "2-year product",
+      "specs": [
+        "Automatic",
+        "Waterless",
+        "Rechargeable"
+      ],
+      "blurb": "Automated robot that cleans panels on schedule. Waterless microfiber pads, rechargeable battery. For flat and low-slope roofs.",
+      "photo": "shop-clean-robot"
+    },
+    {
+      "category": "Racking",
+      "name": "Standing Seam Metal Roof Kit",
+      "brand": "Unirac SRP4",
+      "sku": "RK-SEAM10-URN",
+      "price": 749,
+      "unit": "10-panel kit",
+      "stock": "in-stock",
+      "warranty": "20-year structural",
+      "specs": [
+        "10 panels",
+        "Clamp-on (no penetrations)",
+        "Standing seam"
+      ],
+      "blurb": "Clamp-on mounting for standing seam metal roofs. No roof penetrations, AW 1743 tested.",
+      "photo": "shop-rack-seam"
+    },
+    {
+      "category": "Racking",
+      "name": "Carport Mount Kit",
+      "brand": "Unirac",
+      "sku": "RK-CARPORT-URN",
+      "price": 2499,
+      "unit": "16-panel kit",
+      "stock": "special-order",
+      "warranty": "20-year structural",
+      "specs": [
+        "16 panels",
+        "Steel frame",
+        "Adjustable height"
+      ],
+      "blurb": "Solar carport structure for 16 panels. Shades vehicles while generating power. Steel frame with powder-coat finish.",
+      "photo": "shop-rack-carport"
+    },
+    {
+      "category": "Racking",
+      "name": "Adjustable Ground Mount Kit",
+      "brand": "Unirac",
+      "sku": "RK-ADJGROUND-URN",
+      "price": 1799,
+      "unit": "10-panel kit",
+      "stock": "special-order",
+      "warranty": "20-year structural",
+      "specs": [
+        "10 panels",
+        "Adjustable tilt",
+        "Seasonal adjustment"
+      ],
+      "blurb": "Ground mount with adjustable tilt for seasonal optimization. Set it once per season for maximum production.",
+      "photo": "shop-rack-adjustable"
+    },
+    {
+      "category": "Racking",
+      "name": "Single-Axis Tracker Kit",
+      "brand": "Array Technologies",
+      "sku": "RK-TRACK-ART",
+      "price": 3499,
+      "unit": "20-panel kit",
+      "stock": "special-order",
+      "warranty": "15-year structural",
+      "specs": [
+        "20 panels",
+        "Single-axis",
+        "Sun tracking"
+      ],
+      "blurb": "Single-axis tracker for commercial ground-mount. Follows the sun east to west, boosting production 15-25%.",
+      "photo": "shop-rack-tracker"
+    },
+    {
+      "category": "Accessories",
+      "name": "AC Disconnect Switch",
+      "brand": "Square D",
+      "sku": "AC-ACD-SD",
+      "price": 149,
+      "unit": "each",
+      "stock": "in-stock",
+      "warranty": "10-year",
+      "specs": [
+        "240V AC",
+        "60A",
+        "Lockable"
+      ],
+      "blurb": "AC-side disconnect for inverter output. UL 489 listed, lockable for firefighter access.",
+      "photo": "shop-ac-disconnect"
+    },
+    {
+      "category": "Accessories",
+      "name": "Transfer Switch (100A)",
+      "brand": "Square D",
+      "sku": "AC-TRANS-SD",
+      "price": 599,
+      "unit": "each",
+      "stock": "in-stock",
+      "warranty": "10-year",
+      "specs": [
+        "100A",
+        "8 circuits",
+        "Manual"
+      ],
+      "blurb": "Manual transfer switch for whole-home backup. Selects which circuits run on solar/battery during an outage.",
+      "photo": "shop-transfer"
+    },
+    {
+      "category": "Accessories",
+      "name": "Transfer Switch (200A)",
+      "brand": "Square D",
+      "sku": "AC-TRANS200-SD",
+      "price": 899,
+      "unit": "each",
+      "stock": "low-stock",
+      "warranty": "10-year",
+      "specs": [
+        "200A",
+        "12 circuits",
+        "Manual"
+      ],
+      "blurb": "200A transfer switch for larger homes. Twelve selectable circuits for whole-home backup.",
+      "photo": "shop-transfer-200"
+    },
+    {
+      "category": "Accessories",
+      "name": "PV Wire Marker Kit",
+      "brand": "SolarKit Central",
+      "sku": "AC-MARK-SKD",
+      "price": 19,
+      "unit": "kit",
+      "stock": "in-stock",
+      "warranty": "N/A",
+      "specs": [
+        "50 markers",
+        "UV resistant",
+        "Color-coded"
+      ],
+      "blurb": "UV-resistant wire markers for clean, code-compliant labeling. Color-coded for positive, negative and ground.",
+      "photo": "shop-marker"
+    },
+    {
+      "category": "Accessories",
+      "name": "Conduit & Fittings Kit",
+      "brand": "SolarKit Central",
+      "sku": "AC-COND-SKD",
+      "price": 89,
+      "unit": "kit",
+      "stock": "in-stock",
+      "warranty": "N/A",
+      "specs": [
+        "EMT conduit",
+        "Couplings",
+        "Connectors"
+      ],
+      "blurb": "EMT conduit, couplings, connectors and fittings for a standard residential install. NEC-compliant.",
+      "photo": "shop-conduit"
+    },
+    {
+      "category": "Accessories",
+      "name": "Battery Terminal Kit",
+      "brand": "Midnite Solar",
+      "sku": "AC-BATTTERM-MNS",
+      "price": 49,
+      "unit": "kit",
+      "stock": "in-stock",
+      "warranty": "5-year",
+      "specs": [
+        "4AWG",
+        "Ring terminals",
+        "Heat shrink"
+      ],
+      "blurb": "Pre-crimped battery terminals with heat shrink. 4AWG ring terminals for inverter and battery connections.",
+      "photo": "shop-battery-term"
+    },
+    {
+      "category": "Accessories",
+      "name": "Solar Panel Lifting Strap (pair)",
+      "brand": "SolarKit Central",
+      "sku": "AC-LIFT-SKD",
+      "price": 39,
+      "unit": "pair",
+      "stock": "in-stock",
+      "warranty": "1-year",
+      "specs": [
+        "Nylon webbing",
+        "Carabiner clips",
+        "200 lb rating"
+      ],
+      "blurb": "Heavy-duty lifting straps for hoisting panels to the roof. Pair of straps with carabiner clips.",
+      "photo": "shop-lift-strap"
+    },
+    {
+      "category": "Accessories",
+      "name": "Roof Edge Guard / Safety Rail",
+      "brand": "Unirac SRP4",
+      "sku": "AC-SAFETY-URN",
+      "price": 299,
+      "unit": "kit",
+      "stock": "in-stock",
+      "warranty": "20-year structural",
+      "specs": [
+        "Temporary",
+        "OSHA compliant",
+        "Adjustable"
+      ],
+      "blurb": "Temporary roof edge protection for safe installation. OSHA-compliant, adjusts to any roof pitch.",
+      "photo": "shop-safety-rail"
+    },
+    {
+      "category": "Accessories",
+      "name": "Solar Array Sign (Code-Compliant)",
+      "brand": "SolarKit Central",
+      "sku": "AC-SIGN-SKD",
+      "price": 29,
+      "unit": "each",
+      "stock": "in-stock",
+      "warranty": "N/A",
+      "specs": [
+        "Aluminium",
+        "Weatherproof",
+        "NEC 690.9"
+      ],
+      "blurb": "NEC 690.9-compliant solar array sign. Weatherproof aluminium, installs near the inverter.",
+      "photo": "shop-sign"
+    },
+    {
+      "category": "Accessories",
+      "name": "Fuse Holder & Fuses (15A, 4-pack)",
+      "brand": "Bussmann",
+      "sku": "AC-FUSE-BUS",
+      "price": 39,
+      "unit": "4-pack",
+      "stock": "in-stock",
+      "warranty": "5-year",
+      "specs": [
+        "15A",
+        "Class J",
+        "DC rated"
+      ],
+      "blurb": "DC-rated 15A fuses in inline holders. For string-level protection on off-grid systems.",
+      "photo": "shop-fuse"
+    },
+    {
+      "category": "Accessories",
+      "name": "Fuse Holder & Fuses (30A, 4-pack)",
+      "brand": "Bussmann",
+      "sku": "AC-FUSE30-BUS",
+      "price": 49,
+      "unit": "4-pack",
+      "stock": "in-stock",
+      "warranty": "5-year",
+      "specs": [
+        "30A",
+        "Class J",
+        "DC rated"
+      ],
+      "blurb": "DC-rated 30A fuses for higher-current strings. Inline holders included.",
+      "photo": "shop-fuse-30"
+    },
+    {
+      "category": "Monitoring",
+      "name": "Whole-Home Energy Monitor",
+      "brand": "Emporia Vue",
+      "sku": "MO-VUE-EMP",
+      "price": 149,
+      "unit": "each",
+      "stock": "in-stock",
+      "warranty": "3-year product",
+      "specs": [
+        "48 CT clamps",
+        "Wi-Fi",
+        "Per-circuit"
+      ],
+      "blurb": "Emporia Vue monitors every circuit in your panel. See which appliances use the most power, track solar offset.",
+      "photo": "shop-monitor-vue"
+    },
+    {
+      "category": "Monitoring",
+      "name": "Battery Shunt Monitor",
+      "brand": "Victron SmartShunt",
+      "sku": "MO-SHUNT-VIC",
+      "price": 199,
+      "unit": "each",
+      "stock": "in-stock",
+      "warranty": "3-year product",
+      "specs": [
+        "500A shunt",
+        "Bluetooth",
+        "VRM portal"
+      ],
+      "blurb": "Precision battery monitor for off-grid systems. Tracks state of charge, time to empty, and cycle count.",
+      "photo": "shop-monitor-shunt"
+    },
+    {
+      "category": "Monitoring",
+      "name": "Solar Production Display (7-inch)",
+      "brand": "Sunsynk Smart Display",
+      "sku": "MO-DISP-SNK",
+      "price": 179,
+      "unit": "each",
+      "stock": "in-stock",
+      "warranty": "3-year product",
+      "specs": [
+        "7-inch touchscreen",
+        "RS485",
+        "Real-time data"
+      ],
+      "blurb": "Wall-mounted 7-inch display for Sunsynk systems. Shows real-time production, consumption and battery state.",
+      "photo": "shop-monitor-display"
+    },
+    {
+      "category": "Accessories",
+      "name": "Grounding Kit (residential)",
+      "brand": "SolarKit Central",
+      "sku": "AC-GND-SKD",
+      "price": 69,
+      "unit": "kit",
+      "stock": "in-stock",
+      "warranty": "N/A",
+      "specs": [
+        "Ground rod",
+        "Clamps",
+        "6AWG green wire"
+      ],
+      "blurb": "Complete grounding kit for a residential array. Includes 8 ft copper-clad ground rod, clamps and 6AWG green wire.",
+      "photo": "shop-grounding"
+    },
+    {
+      "category": "Accessories",
+      "name": "Bird Guard / Critter Guard",
+      "brand": "SolarKit Central",
+      "sku": "AC-BIRD-SKD",
+      "price": 149,
+      "unit": "per row",
+      "stock": "in-stock",
+      "warranty": "10-year",
+      "specs": [
+        "Stainless mesh",
+        "Adjustable",
+        "UV resistant"
+      ],
+      "blurb": "Stainless steel mesh guard that blocks birds and critters from nesting under panels. Adjustable height.",
+      "photo": "shop-bird-guard"
+    },
+    {
+      "category": "Accessories",
+      "name": "Panel Label Kit (20 labels)",
+      "brand": "SolarKit Central",
+      "sku": "AC-LABEL-SKD",
+      "price": 15,
+      "unit": "20 labels",
+      "stock": "in-stock",
+      "warranty": "N/A",
+      "specs": [
+        "Laminated",
+        "UV resistant",
+        "Waterproof"
+      ],
+      "blurb": "Pre-printed laminated labels for panel identification. Waterproof, UV-resistant, installs with adhesive or zip ties.",
+      "photo": "shop-label"
+    },
+    {
+      "category": "Accessories",
+      "name": "Junction Box (weatherproof)",
+      "brand": "Square D",
+      "sku": "AC-JBOX-SD",
+      "price": 39,
+      "unit": "each",
+      "stock": "in-stock",
+      "warranty": "10-year",
+      "specs": [
+        "NEMA 3R",
+        "4×6 in",
+        "Grey polycarbonate"
+      ],
+      "blurb": "Weatherproof junction box for outdoor solar connections. NEMA 3R rated, includes conduit entries.",
+      "photo": "shop-jbox"
+    },
+    {
+      "category": "Accessories",
+      "name": "Inverter Wall Mount Bracket",
+      "brand": "Sunsynk",
+      "sku": "AC-INVBRACKET-SNK",
+      "price": 29,
+      "unit": "each",
+      "stock": "in-stock",
+      "warranty": "5-year",
+      "specs": [
+        "Steel",
+        "Powder-coated",
+        "Universal fit"
+      ],
+      "blurb": "Heavy-duty wall mount for Sunsynk and Deye inverters. Steel construction, powder-coated finish.",
+      "photo": "shop-inv-bracket"
+    },
+    {
+      "category": "Panels",
+      "name": "100W Panel for Cabin / Shed",
+      "brand": "Renogy",
+      "sku": "PN-100C-RNY",
+      "price": 79,
+      "unit": "each",
+      "stock": "in-stock",
+      "warranty": "10-year performance",
+      "specs": [
+        "100 W",
+        "Mono PERC",
+        "Compact"
+      ],
+      "blurb": "Compact 100W panel for cabins, sheds and small off-grid projects. Pre-wired with 9 ft cable.",
+      "photo": "shop-panel-100"
+    },
+    {
+      "category": "Panels",
+      "name": "100W Flexible Panel for Boat",
+      "brand": "Renogy Flex",
+      "sku": "PN-100F-RNY",
+      "price": 99,
+      "unit": "each",
+      "stock": "in-stock",
+      "warranty": "10-year performance",
+      "specs": [
+        "100 W",
+        "Flexible",
+        "Lightweight 6 lbs"
+      ],
+      "blurb": "Ultra-light flexible panel for boats and RVs. Semi-rigid backing, bends up to 30 degrees.",
+      "photo": "shop-panel-100-flex"
+    },
+    {
+      "category": "Panels",
+      "name": "165W Foldable Solar Panel",
+      "brand": "Renogy",
+      "sku": "PN-165F-RNY",
+      "price": 139,
+      "unit": "each",
+      "stock": "in-stock",
+      "warranty": "10-year performance",
+      "specs": [
+        "165 W",
+        "Foldable",
+        "Carrying handle"
+      ],
+      "blurb": "Foldable 165W panel for camping and overlanding. Integrated carrying handle, adjustable kickstands.",
+      "photo": "shop-panel-165-fold"
+    },
+    {
+      "category": "Panels",
+      "name": "Street Light Solar Panel (50W)",
+      "brand": "SolarKit Central",
+      "sku": "PN-50SL-SKD",
+      "price": 49,
+      "unit": "each",
+      "stock": "in-stock",
+      "warranty": "5-year performance",
+      "specs": [
+        "50 W",
+        "Mono PERC",
+        "Integrated mount"
+      ],
+      "blurb": "Compact 50W panel for solar street lights. Mounts directly to light pole, includes bracket.",
+      "photo": "shop-panel-street"
+    }
+  ],
+  "projects": [
+    {
+      "title": "Norway 8 kW grid-tied array",
+      "type": "Residential",
+      "system": "8kW Complete",
+      "kw": 8,
+      "country": "Norway",
+      "year": 2022,
+      "scope": "Roof-mounted grid-tied array on a Norwegian home.",
+      "photo": "gallery-01"
+    },
+    {
+      "title": "North Macedonia 20 kW commercial roof",
+      "type": "Commercial",
+      "system": "20kW Commercial",
+      "kw": 20,
+      "country": "North Macedonia",
+      "year": 2022,
+      "scope": "Flat commercial roof with a ballasted 20 kW array.",
+      "photo": "gallery-02"
+    },
+    {
+      "title": "Croatia 10 kW off-grid ground mount",
+      "type": "Off-grid",
+      "system": "10kW Off-Grid",
+      "kw": 10,
+      "country": "Croatia",
+      "year": 2023,
+      "scope": "Ground-mounted off-grid array with battery storage.",
+      "photo": "gallery-03"
+    },
+    {
+      "title": "Mauritius 5 kW with storage",
+      "type": "Battery",
+      "system": "5kW Basic",
+      "kw": 5,
+      "country": "Mauritius",
+      "year": 2024,
+      "scope": "Rooftop array with a 5.12 kWh lithium battery.",
+      "photo": "gallery-04"
+    },
+    {
+      "title": "Germany 15 kW with 30 kWh storage",
+      "type": "Battery",
+      "system": "15kW Luxury",
+      "kw": 15,
+      "country": "Germany",
+      "year": 2024,
+      "scope": "Roof array paired with a 30 kWh battery bank.",
+      "photo": "gallery-05"
+    },
+    {
+      "title": "Norway 20 kW commercial array",
+      "type": "Commercial",
+      "system": "20kW Commercial",
+      "kw": 20,
+      "country": "Norway",
+      "year": 2022,
+      "scope": "Large grid-tied array on a commercial building.",
+      "photo": "gallery-06"
+    },
+    {
+      "title": "Jamaica 3.5 kW rooftop",
+      "type": "Residential",
+      "system": "5kW Basic",
+      "kw": 3.5,
+      "country": "Jamaica",
+      "year": 2025,
+      "scope": "Compact rooftop array for a small home.",
+      "photo": "gallery-07"
+    },
+    {
+      "title": "Norway 7 kW grid-tied array",
+      "type": "Residential",
+      "system": "7kW Standard",
+      "kw": 7,
+      "country": "Norway",
+      "year": 2022,
+      "scope": "Pitched-roof grid-tied array on a Scandinavian house.",
+      "photo": "gallery-08"
+    },
+    {
+      "title": "Maldives 20 kW resort roof",
+      "type": "Commercial",
+      "system": "20kW Commercial",
+      "kw": 20,
+      "country": "Maldives",
+      "year": 2023,
+      "scope": "Grid-tied array on a resort building roof.",
+      "photo": "gallery-09"
+    },
+    {
+      "title": "Austria 10 kW hybrid",
+      "type": "Battery",
+      "system": "10kW Premium",
+      "kw": 10,
+      "country": "Austria",
+      "year": 2023,
+      "scope": "Hybrid array with storage on an Austrian house.",
+      "photo": "gallery-10"
+    },
+    {
+      "title": "Bosnia 12 kW hybrid with storage",
+      "type": "Battery",
+      "system": "12kW Whole-Home",
+      "kw": 12,
+      "country": "Bosnia and Herzegovina",
+      "year": 2025,
+      "scope": "Roof array with hybrid inverter and battery bank.",
+      "photo": "gallery-11"
+    },
+    {
+      "title": "Ireland 6 kW with storage",
+      "type": "Battery",
+      "system": "5kW Basic",
+      "kw": 6,
+      "country": "Ireland",
+      "year": 2023,
+      "scope": "Roof array with battery storage on an Irish home.",
+      "photo": "gallery-12"
+    }
+  ],
+  "brandSlots": [
+    {
+      "slot": "Jinko Solar",
+      "category": "Panels",
+      "lines": "Tiger Neo 500W, Tiger Neo 7RC 600W, 400W Compact",
+      "warranty": "25-30 year linear performance",
+      "why": "Jinko is a Tier-1 manufacturer with UL 1703 and IEC 61215 certification on every module. Their N-type TOPCon cells deliver industry-leading efficiency and low degradation."
+    },
+    {
+      "slot": "Canadian Solar",
+      "category": "Panels",
+      "lines": "HiKu5 450W All-Black",
+      "warranty": "25-year linear performance",
+      "why": "Canadian Solar is a publicly traded Tier-1 manufacturer (TSX: CSU). Their all-black HiKu5 modules are ideal for aesthetic roofs."
+    },
+    {
+      "slot": "Enphase Energy",
+      "category": "Inverters & Monitoring",
+      "lines": "IQ8 Microinverters, Envoy-S Gateway",
+      "warranty": "10-year product (extendable to 25)",
+      "why": "Enphase microinverters are the gold standard for panel-level optimization. UL 1741 SA certified, grid-forming, and backed by 15+ years of field data."
+    },
+    {
+      "slot": "Sunsynk",
+      "category": "Hybrid Inverters",
+      "lines": "5kW, 8kW, 10kW, 12kW 3-Phase Hybrid Inverters",
+      "warranty": "5-year product (extendable to 10)",
+      "why": "Sunsynk hybrid inverters offer the best price-to-performance ratio for battery-ready systems. Compatible with Pylontech batteries and widely used in residential installations."
+    },
+    {
+      "slot": "Pylontech",
+      "category": "Batteries",
+      "lines": "US5000 (5kWh), US3000C (4.5kWh), US2000C (5kWh)",
+      "warranty": "5-year product / 6,000 cycles at 90% DoD",
+      "why": "Pylontech is the most widely deployed residential LiFePO4 battery brand in North America. Modular, stackable, and compatible with most hybrid inverters."
+    },
+    {
+      "slot": "Unirac",
+      "category": "Racking",
+      "lines": "SRP4 Pitched Roof, Ground Mount, SSR Ballasted, Tile Hooks",
+      "warranty": "20-year structural",
+      "why": "Unirac is the #1 racking manufacturer in the US. AW 1743 wind-tested, UL 2703 fire-rated, and engineered for every roof type."
+    }
+  ],
+  "regions": [
+    {
+      "name": "Texas (Home Base)",
+      "states": "TX",
+      "installers": "12 partner installers",
+      "lead": "1–2 weeks",
+      "note": "Snow-load racking for Hill Country, hurricane-rated clamp spacing for the coast, and rapid shutdown for wildfire zones."
+    },
+    {
+      "name": "Southwest",
+      "states": "AZ, NM, NV, OK",
+      "installers": "8 partner installers",
+      "lead": "2–3 weeks",
+      "note": "High-irradiance sizing and heat derating applied to every design. Desert-dust panel cleaning guidance included."
+    },
+    {
+      "name": "Southeast",
+      "states": "AL, FL, GA, KY, MS, NC, SC, TN, VA, WV",
+      "installers": "10 partner installers",
+      "lead": "2–3 weeks",
+      "note": "Hurricane-rated clamp spacing and rapid shutdown kits available. High-humidity corrosion-resistant hardware."
+    },
+    {
+      "name": "Midwest",
+      "states": "IA, IL, IN, KS, MI, MN, MO, NE, ND, OH, SD, WI",
+      "installers": "6 partner installers",
+      "lead": "2–4 weeks",
+      "note": "Ground mounts and cold-weather battery guidance for northern sites. Snow-load engineering included."
+    },
+    {
+      "name": "Northeast",
+      "states": "CT, MA, ME, NH, NJ, NY, PA, RI, VT",
+      "installers": "5 partner installers",
+      "lead": "3–4 weeks",
+      "note": "Snow-load racking and winter production guidance included. NEC 690.12 rapid shutdown for every kit."
+    },
+    {
+      "name": "West",
+      "states": "CA, CO, ID, MT, OR, UT, WA, WY",
+      "installers": "7 partner installers",
+      "lead": "2–4 weeks",
+      "note": "Wildfire-driven rapid shutdown and battery backup configurations. California Title 24 compliant kits available."
+    }
+  ]
+}

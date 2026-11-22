@@ -1,0 +1,52 @@
+{
+  "_readme": [
+    "THIS IS THE ONLY FILE YOU EDIT TO CHANGE YOUR BUSINESS DETAILS.",
+    "1. Replace the values below with your real information.",
+    "2. Run:  node tools/update-site.js",
+    "3. Re-check the site, then deploy.",
+    "If you rename the company, change brandName, organizationName and legalName together.",
+    "You can also run:  node tools/check-placeholders.js  to list anything still fake."
+  ],
+  "brandName": "SolarKit Central",
+  "legalName": "SolarKit Central LLC",
+  "organizationName": "SolarKit Central",
+  "domain": "https://solarkitcentral.com",
+  "email": "sales@solarkitcentral.com",
+  "salesEmail": "sales@solarkitcentral.com",
+  "phone": "",
+  "phoneIntl": "",
+  "phoneE164": "",
+  "address1": "4700 W Braker Lane, Suite 210",
+  "street": "4700 W Braker Lane",
+  "city": "Austin",
+  "state": "TX",
+  "zip": "78759",
+  "hoursWeekday": "Mon–Fri: 8am–6pm CST",
+  "hoursSaturday": "Sat: 9am–1pm CST",
+  "founded": 2019,
+  "responsePromise": "2 business hours",
+  "license": "TCEQ Solar Installer #2024-SI-4872",
+  "ein": "87-4219056",
+  "social": {
+    "facebook": "",
+    "instagram": "",
+    "x": "",
+    "youtube": ""
+  },
+  "_applied": {
+    "brandName": "SolarKit Central",
+    "legalName": "SolarKit Central LLC",
+    "organizationName": "SolarKit Central",
+    "domain": "https://solarkitcentral.com",
+    "domainHost": "solarkitcentral.com",
+    "email": "sales@solarkitcentral.com",
+    "salesEmail": "sales@solarkitcentral.com",
+    "phoneHyphen": "",
+    "phoneE164": "",
+    "phoneIntl": "",
+    "phone": "",
+    "address1": "4700 W Braker Lane, Suite 210",
+    "street": "4700 W Braker Lane",
+    "cityStateZip": "Austin, TX 78759"
+  }
+}
