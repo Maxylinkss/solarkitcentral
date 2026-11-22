@@ -72,6 +72,20 @@ for (const file of walk(PUB)) {
 }
 console.log('asset versions: ' + [...ver.keys()].join(', '));
 
+// ---- SVG diagrams are XML: a named entity like &mdash; aborts the parse and
+// ---- the browser then renders the whole figure as nothing at all.
+const svgDir = path.join(PUB, 'img', 'diagrams');
+let badSvg = 0;
+for (const f of fs.readdirSync(svgDir).filter((x) => x.endsWith('.svg'))) {
+  const s = fs.readFileSync(path.join(svgDir, f), 'utf8');
+  const hits = [...s.matchAll(/&(?!(amp|lt|gt|quot|apos);|#\d+;|#x[0-9a-fA-F]+;)/g)];
+  if (hits.length) {
+    badSvg++;
+    console.log('  ' + f + ': ' + hits.length + ' invalid entity — diagram will render blank');
+  }
+}
+console.log('svgs checked  : ' + fs.readdirSync(svgDir).filter((x) => x.endsWith('.svg')).length + ' diagrams, ' + badSvg + ' unparseable');
+
 const t404 = fs.readFileSync(path.join(PUB, '404.html'), 'utf8');
 console.log('404 title     : ' + ((t404.match(/<title>([^<]*)<\/title>/) || [])[1] || '(none)'));
 
