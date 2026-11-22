@@ -74,4 +74,10 @@ function links(html) {
 
   console.log('\ndirect link from the homepage?');
   for (const t of TARGETS) console.log('  ' + (homeLinks.has(t) ? 'yes' : 'NO ') + '  ' + t);
+
+  if (process.env.LIST === '1') {
+    console.log('\nall reachable pages:');
+    const rows = [...seen.entries()].sort((a, b) => a[1].depth - b[1].depth || a[0].localeCompare(b[0]));
+    for (const [p, info] of rows) console.log('  ' + p.padEnd(44) + info.depth + '  ' + (info.via || '-'));
+  }
 })();
