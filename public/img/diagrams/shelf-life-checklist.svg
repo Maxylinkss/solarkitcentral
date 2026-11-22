@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 430" width="760" height="430" role="img" aria-labelledby="title desc">
+  <title id="title">Storing a lithium battery: do and do not</title>
+  <desc id="desc">Two column checklist. To do: store at about 50 percent charge, keep cool and dry, disconnect every load, cover the terminals, check every three months. Not to do: store full, store flat, leave the inverter connected, store in a hot shed, stack loose metal nearby.</desc>
+  <rect width="760" height="430" fill="#FFFFFF"/>
+  <text x="40" y="34" font-family="Inter, Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#0C1A15">Storage, in two columns</text>
+  <text x="40" y="56" font-family="Inter, Helvetica, Arial, sans-serif" font-size="12" fill="#8CA394">Everything a stored lithium pack needs, and nothing it does not</text>
+
+  <rect x="40" y="80" width="330" height="30" fill="#2F6B52"/>
+  <text x="58" y="100" font-family="Inter, Helvetica, Arial, sans-serif" font-size="11" font-weight="600" fill="#FFFFFF">DO</text>
+  <rect x="390" y="80" width="330" height="30" fill="#B4472F"/>
+  <text x="408" y="100" font-family="Inter, Helvetica, Arial, sans-serif" font-size="11" font-weight="600" fill="#FFFFFF">DO NOT</text>
+
+  <g font-family="Inter, Helvetica, Arial, sans-serif" font-size="11">
+    <rect x="40" y="110" width="330" height="250" fill="#F7F4ED"/>
+    <text x="58" y="136" fill="#0C1A15">Store at about 50% state of charge</text>
+    <text x="58" y="166" fill="#0C1A15">Keep it cool and dry, 10–25 °C</text>
+    <text x="58" y="196" fill="#0C1A15">Disconnect every load and accessory</text>
+    <text x="58" y="226" fill="#0C1A15">Cover the terminals</text>
+    <text x="58" y="256" fill="#0C1A15">Check voltage every 3 months</text>
+    <text x="58" y="286" fill="#0C1A15">Top up if below about 20%</text>
+    <text x="58" y="316" fill="#0C1A15">Keep the manual with the pack</text>
+
+    <rect x="390" y="110" width="330" height="250" fill="#FFFFFF"/>
+    <text x="408" y="136" fill="#0C1A15">Store at 100% "so it is ready"</text>
+    <text x="408" y="166" fill="#0C1A15">Store flat, or anywhere near 0%</text>
+    <text x="408" y="196" fill="#0C1A15">Leave the inverter connected</text>
+    <text x="408" y="226" fill="#0C1A15">Store in a shed that hits 45 °C</text>
+    <text x="408" y="256" fill="#0C1A15">Leave loose metal on top of it</text>
+    <text x="408" y="286" fill="#0C1A15">Charge it while still cold</text>
+    <text x="408" y="316" fill="#0C1A15">Stockpile spares "for later"</text>
+  </g>
+
+  <text x="40" y="392" font-family="Inter, Helvetica, Arial, sans-serif" font-size="11" fill="#8CA394">Full charge plus heat is the damaging pair; empty risks a pack that will not wake. Half charge and cool is close to inert.</text>
+  <text x="40" y="412" font-family="Inter, Helvetica, Arial, sans-serif" font-size="11" fill="#8CA394">A stored spare is still aging. Buy modules when you are ready to install them.</text>
+</svg>

@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-labelledby="t d">
+  <title id="t">Roof area and panel count by system size</title>
+  <desc id="d">Bar chart of unshaded roof area required for solar systems from 3kW to 20kW, using 500 watt panels at 30 square feet each including walkways.</desc>
+  <rect width="1200" height="675" fill="#ffffff"/>
+  <text x="64" y="62" font-family="Fraunces, Georgia, serif" font-size="30" font-weight="600" fill="#0A2A21">Roof area you actually need</text>
+  <text x="64" y="94" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="16" fill="#5b6f68">500W panels at 30 sq ft each, including walkways and fire setbacks</text>
+  <line x1="78" y1="560" x2="1136" y2="560" stroke="#dfe6e3" stroke-width="1"/>
+  <text x="64" y="565" text-anchor="end" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="14" fill="#5b6f68"></text><line x1="78" y1="486" x2="1136" y2="486" stroke="#dfe6e3" stroke-width="1"/>
+  <text x="64" y="491" text-anchor="end" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="14" fill="#5b6f68">240</text><line x1="78" y1="412" x2="1136" y2="412" stroke="#dfe6e3" stroke-width="1"/>
+  <text x="64" y="417" text-anchor="end" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="14" fill="#5b6f68">480</text><line x1="78" y1="338" x2="1136" y2="338" stroke="#dfe6e3" stroke-width="1"/>
+  <text x="64" y="343" text-anchor="end" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="14" fill="#5b6f68">720</text><line x1="78" y1="264" x2="1136" y2="264" stroke="#dfe6e3" stroke-width="1"/>
+  <text x="64" y="269" text-anchor="end" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="14" fill="#5b6f68">960</text><line x1="78" y1="190" x2="1136" y2="190" stroke="#dfe6e3" stroke-width="1"/>
+  <text x="64" y="195" text-anchor="end" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="14" fill="#5b6f68">1,200</text><text x="78" y="174" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#5b6f68">Unshaded roof area (sq ft)</text>
+  <rect x="116" y="504.5" width="96" height="55.5" rx="4" fill="#1a936f"/>
+  <text x="164" y="470.5" text-anchor="middle" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#0A2A21">180 sq ft</text>
+  <text x="164" y="490.5" text-anchor="middle" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#5b6f68">6 panels</text>
+  <text x="164" y="590" text-anchor="middle" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="17" font-weight="600" fill="#0A2A21">3kW</text><rect x="252" y="467.5" width="96" height="92.5" rx="4" fill="#1a936f"/>
+  <text x="300" y="433.5" text-anchor="middle" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#0A2A21">300 sq ft</text>
+  <text x="300" y="453.5" text-anchor="middle" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#5b6f68">10 panels</text>
+  <text x="300" y="590" text-anchor="middle" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="17" font-weight="600" fill="#0A2A21">5kW</text><rect x="388" y="412" width="96" height="148" rx="4" fill="#1a936f"/>
+  <text x="436" y="378" text-anchor="middle" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#0A2A21">480 sq ft</text>
+  <text x="436" y="398" text-anchor="middle" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#5b6f68">16 panels</text>
+  <text x="436" y="590" text-anchor="middle" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="17" font-weight="600" fill="#0A2A21">8kW</text><rect x="524" y="375" width="96" height="185" rx="4" fill="#1a936f"/>
+  <text x="572" y="341" text-anchor="middle" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#0A2A21">600 sq ft</text>
+  <text x="572" y="361" text-anchor="middle" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#5b6f68">20 panels</text>
+  <text x="572" y="590" text-anchor="middle" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="17" font-weight="600" fill="#0A2A21">10kW</text><rect x="660" y="338" width="96" height="222" rx="4" fill="#E8A500"/>
+  <text x="708" y="304" text-anchor="middle" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#0A2A21">720 sq ft</text>
+  <text x="708" y="324" text-anchor="middle" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#5b6f68">24 panels</text>
+  <text x="708" y="590" text-anchor="middle" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="17" font-weight="600" fill="#0A2A21">12kW</text><rect x="796" y="282.5" width="96" height="277.5" rx="4" fill="#E8A500"/>
+  <text x="844" y="248.5" text-anchor="middle" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#0A2A21">900 sq ft</text>
+  <text x="844" y="268.5" text-anchor="middle" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#5b6f68">30 panels</text>
+  <text x="844" y="590" text-anchor="middle" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="17" font-weight="600" fill="#0A2A21">15kW</text><rect x="932" y="190" width="96" height="370" rx="4" fill="#E8A500"/>
+  <text x="980" y="156" text-anchor="middle" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#0A2A21">1,200 sq ft</text>
+  <text x="980" y="176" text-anchor="middle" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#5b6f68">40 panels</text>
+  <text x="980" y="590" text-anchor="middle" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="17" font-weight="600" fill="#0A2A21">20kW</text>
+  <text x="600" y="614" text-anchor="middle" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#5b6f68">System size</text>
+  <text x="64" y="640" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#5b6f68">A 20kW array needs roughly a 35 x 35 ft unshaded plane. Beyond 12kW, most homes run out of roof before they run out of budget.</text>
+</svg>

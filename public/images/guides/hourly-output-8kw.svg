@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-labelledby="t d">
+  <title id="t">Hourly output of an 8kW array in June and December</title>
+  <desc id="d">Line chart showing an 8kW array peaking near 7.7kW around midday in June and near 2.9kW at midday in December.</desc>
+  <rect width="1200" height="675" fill="#ffffff"/>
+  <text x="64" y="62" font-family="Fraunces, Georgia, serif" font-size="30" font-weight="600" fill="#0A2A21">An 8kW array, hour by hour</text>
+  <text x="64" y="94" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="16" fill="#5b6f68">Clear days in Austin. Midday peak, then a long flat tail that a battery can use</text>
+  <line x1="96" y1="550" x2="1136" y2="550" stroke="#dfe6e3" stroke-width="1"/>
+  <text x="82" y="555" text-anchor="end" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="14" fill="#5b6f68"></text><line x1="96" y1="472" x2="1136" y2="472" stroke="#dfe6e3" stroke-width="1"/>
+  <text x="82" y="477" text-anchor="end" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="14" fill="#5b6f68">1.6kW</text><line x1="96" y1="394" x2="1136" y2="394" stroke="#dfe6e3" stroke-width="1"/>
+  <text x="82" y="399" text-anchor="end" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="14" fill="#5b6f68">3.2kW</text><line x1="96" y1="316" x2="1136" y2="316" stroke="#dfe6e3" stroke-width="1"/>
+  <text x="82" y="321" text-anchor="end" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="14" fill="#5b6f68">4.8kW</text><line x1="96" y1="238" x2="1136" y2="238" stroke="#dfe6e3" stroke-width="1"/>
+  <text x="82" y="243" text-anchor="end" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="14" fill="#5b6f68">6.4kW</text><line x1="96" y1="160" x2="1136" y2="160" stroke="#dfe6e3" stroke-width="1"/>
+  <text x="82" y="165" text-anchor="end" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="14" fill="#5b6f68">8kW</text><text x="96" y="144" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#5b6f68">AC output</text>
+  <line x1="96" y1="160" x2="96" y2="550" stroke="#dfe6e3" stroke-width="1"/>
+  <text x="96" y="576" text-anchor="middle" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#5b6f68">0:00</text><line x1="229.56521739130434" y1="160" x2="229.56521739130434" y2="550" stroke="#dfe6e3" stroke-width="1"/>
+  <text x="229.56521739130434" y="576" text-anchor="middle" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#5b6f68">3:00</text><line x1="363.1304347826087" y1="160" x2="363.1304347826087" y2="550" stroke="#dfe6e3" stroke-width="1"/>
+  <text x="363.1304347826087" y="576" text-anchor="middle" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#5b6f68">6:00</text><line x1="496.69565217391306" y1="160" x2="496.69565217391306" y2="550" stroke="#dfe6e3" stroke-width="1"/>
+  <text x="496.69565217391306" y="576" text-anchor="middle" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#5b6f68">9:00</text><line x1="630.2608695652174" y1="160" x2="630.2608695652174" y2="550" stroke="#dfe6e3" stroke-width="1"/>
+  <text x="630.2608695652174" y="576" text-anchor="middle" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#5b6f68">12:00</text><line x1="763.8260869565217" y1="160" x2="763.8260869565217" y2="550" stroke="#dfe6e3" stroke-width="1"/>
+  <text x="763.8260869565217" y="576" text-anchor="middle" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#5b6f68">15:00</text><line x1="897.3913043478261" y1="160" x2="897.3913043478261" y2="550" stroke="#dfe6e3" stroke-width="1"/>
+  <text x="897.3913043478261" y="576" text-anchor="middle" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#5b6f68">18:00</text><line x1="1030.9565217391305" y1="160" x2="1030.9565217391305" y2="550" stroke="#dfe6e3" stroke-width="1"/>
+  <text x="1030.9565217391305" y="576" text-anchor="middle" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#5b6f68">21:00</text>
+  <path d="M96.0,550.0 L140.5,550.0 L185.0,550.0 L229.6,550.0 L274.1,550.0 L318.6,520.8 L363.1,447.6 L407.7,359.9 L452.2,286.8 L496.7,223.4 L541.2,189.3 L585.7,174.6 L630.3,179.5 L674.8,203.9 L719.3,247.8 L763.8,311.1 L808.3,394.0 L852.9,476.9 L897.4,530.5 L941.9,550.0 L986.4,550.0 L1031.0,550.0 L1075.5,550.0 L1120.0,550.0" fill="none" stroke="#E8A500" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M96.0,550.0 L140.5,550.0 L185.0,550.0 L229.6,550.0 L274.1,550.0 L318.6,550.0 L363.1,540.3 L407.7,501.3 L452.2,467.1 L496.7,433.0 L541.2,413.5 L585.7,408.6 L630.3,418.4 L674.8,442.8 L719.3,476.9 L763.8,515.9 L808.3,540.3 L852.9,550.0 L897.4,550.0 L941.9,550.0 L986.4,550.0 L1031.0,550.0 L1075.5,550.0 L1120.0,550.0" fill="none" stroke="#1a936f" stroke-width="4" stroke-linejoin="round"/>
+  <rect x="940" y="139" width="14" height="14" rx="2" fill="#E8A500"/>
+  <text x="962" y="151" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="14" fill="#0A2A21">Clear June day</text>
+  <rect x="940" y="163" width="14" height="14" rx="2" fill="#1a936f"/>
+  <text x="962" y="175" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="14" fill="#0A2A21">Clear December day</text>
+  <text x="64" y="640" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#5b6f68">Sum of the June curve is about 61kWh — a good day, not an average day. The annual average for this array is near 32kWh a day.</text>
+</svg>

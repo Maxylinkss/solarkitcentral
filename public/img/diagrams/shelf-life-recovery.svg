@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 440" width="760" height="440" role="img" aria-labelledby="title desc">
+  <title id="title">Bringing a stored battery back into service</title>
+  <desc id="desc">Five step flow for returning a stored lithium battery to use: check resting voltage, allow it to reach room temperature, charge slowly, complete a full balance charge, then return it to normal duty.</desc>
+  <rect width="760" height="440" fill="#FFFFFF"/>
+  <text x="40" y="34" font-family="Inter, Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#0C1A15">Waking a stored pack: the order matters</text>
+  <text x="40" y="56" font-family="Inter, Helvetica, Arial, sans-serif" font-size="12" fill="#8CA394">Doing these out of sequence is how a recoverable pack becomes a dead one</text>
+
+  <g font-family="Inter, Helvetica, Arial, sans-serif">
+    <rect x="40" y="84" width="680" height="58" rx="4" fill="#F7F4ED" stroke="#E1DACB"/>
+    <circle cx="72" cy="113" r="15" fill="#0A2A21"/>
+    <text x="72" y="118" text-anchor="middle" font-size="12" font-weight="700" fill="#FFFFFF">1</text>
+    <text x="100" y="108" font-size="12" font-weight="600" fill="#0C1A15">Check the resting voltage before connecting anything</text>
+    <text x="100" y="128" font-size="11" fill="#8CA394">A 12 V pack near 10 V has been deeply discharged; it may need a bench recovery charge.</text>
+
+    <rect x="40" y="152" width="680" height="58" rx="4" fill="#F7F4ED" stroke="#E1DACB"/>
+    <circle cx="72" cy="181" r="15" fill="#0A2A21"/>
+    <text x="72" y="186" text-anchor="middle" font-size="12" font-weight="700" fill="#FFFFFF">2</text>
+    <text x="100" y="176" font-size="12" font-weight="600" fill="#0C1A15">Let it reach room temperature</text>
+    <text x="100" y="196" font-size="11" fill="#8CA394">Never charge a pack straight out of a freezing shed &mdash; that is the one action that causes plating.</text>
+
+    <rect x="40" y="220" width="680" height="58" rx="4" fill="#F7F4ED" stroke="#E1DACB"/>
+    <circle cx="72" cy="249" r="15" fill="#0A2A21"/>
+    <text x="72" y="254" text-anchor="middle" font-size="12" font-weight="700" fill="#FFFFFF">3</text>
+    <text x="100" y="244" font-size="12" font-weight="600" fill="#0C1A15">Charge slowly the first time</text>
+    <text x="100" y="264" font-size="11" fill="#8CA394">A low current lets the BMS balance cells without stressing a pack that has been idle.</text>
+
+    <rect x="40" y="288" width="680" height="58" rx="4" fill="#F7F4ED" stroke="#E1DACB"/>
+    <circle cx="72" cy="317" r="15" fill="#0A2A21"/>
+    <text x="72" y="322" text-anchor="middle" font-size="12" font-weight="700" fill="#FFFFFF">4</text>
+    <text x="100" y="312" font-size="12" font-weight="600" fill="#0C1A15">Complete one full charge</text>
+    <text x="100" y="332" font-size="11" fill="#8CA394">Balancing happens at the top. That first full cycle is maintenance, not wasted energy.</text>
+
+    <rect x="40" y="356" width="680" height="58" rx="4" fill="#2F6B52"/>
+    <circle cx="72" cy="385" r="15" fill="#F0B23C"/>
+    <text x="72" y="390" text-anchor="middle" font-size="12" font-weight="700" fill="#0C1A15">5</text>
+    <text x="100" y="380" font-size="12" font-weight="600" fill="#FFFFFF">Return to normal duty</text>
+    <text x="100" y="400" font-size="11" fill="#D6E3DC">Reset the shunt so state of charge reads correctly, then resume the usual charge profile.</text>
+  </g>
+
+  <text x="40" y="432" font-family="Inter, Helvetica, Arial, sans-serif" font-size="11" fill="#8CA394">If the BMS refuses to charge after step 3, stop. A pack that will not accept current may be below its wake threshold or genuinely damaged.</text>
+</svg>

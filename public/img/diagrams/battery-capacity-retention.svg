@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" role="img" aria-labelledby="title desc">
+  <title id="title">Battery capacity retention over 15 years</title>
+  <desc id="desc">Line chart comparing how usable capacity falls over fifteen years for lithium iron phosphate, nickel manganese cobalt and lead-acid solar batteries. LFP keeps about 92 percent, NMC about 76 percent and lead-acid about 42 percent.</desc>
+  <rect width="800" height="500" fill="#FFFFFF"/>
+  <text x="80" y="34" font-family="Inter, Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#0C1A15">Usable capacity left, as a share of a new battery</text>
+  <g font-family="Inter, Helvetica, Arial, sans-serif" font-size="12" fill="#8CA394">
+    <line x1="80" y1="60" x2="700" y2="60" stroke="#E1DACB" stroke-width="1"/>
+    <line x1="80" y1="120" x2="700" y2="120" stroke="#E1DACB" stroke-width="1"/>
+    <line x1="80" y1="180" x2="700" y2="180" stroke="#E1DACB" stroke-width="1"/>
+    <line x1="80" y1="240" x2="700" y2="240" stroke="#E1DACB" stroke-width="1"/>
+    <line x1="80" y1="300" x2="700" y2="300" stroke="#E1DACB" stroke-width="1"/>
+    <line x1="80" y1="360" x2="700" y2="360" stroke="#E1DACB" stroke-width="1"/>
+    <line x1="80" y1="420" x2="700" y2="420" stroke="#0C1A15" stroke-width="1.5"/>
+    <text x="70" y="64" text-anchor="end">100%</text>
+    <text x="70" y="124" text-anchor="end">90%</text>
+    <text x="70" y="184" text-anchor="end">80%</text>
+    <text x="70" y="244" text-anchor="end">70%</text>
+    <text x="70" y="304" text-anchor="end">60%</text>
+    <text x="70" y="364" text-anchor="end">50%</text>
+    <text x="70" y="424" text-anchor="end">40%</text>
+  </g>
+  <g font-family="Inter, Helvetica, Arial, sans-serif" font-size="12" fill="#55655D">
+    <text x="80" y="442" text-anchor="middle">new</text>
+    <text x="204" y="442" text-anchor="middle">3 yr</text>
+    <text x="328" y="442" text-anchor="middle">6 yr</text>
+    <text x="452" y="442" text-anchor="middle">9 yr</text>
+    <text x="576" y="442" text-anchor="middle">12 yr</text>
+    <text x="700" y="442" text-anchor="middle">15 yr</text>
+  </g>
+  <polyline fill="none" stroke="#2F6B52" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" points="80,60 204,75 328,84 452,90 576,99 700,108"/>
+  <polyline fill="none" stroke="#F0B23C" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" points="80,60 204,93 328,120 452,141 576,168 700,204"/>
+  <polyline fill="none" stroke="#8CA394" stroke-width="4" stroke-dasharray="9 6" stroke-linecap="round" stroke-linejoin="round" points="80,60 204,150 328,210 452,288 576,354 700,408"/>
+  <g font-family="Inter, Helvetica, Arial, sans-serif" font-size="13" font-weight="600">
+    <circle cx="706" cy="108" r="5" fill="#2F6B52"/>
+    <text x="718" y="113" fill="#2F6B52">LFP</text>
+    <circle cx="706" cy="204" r="5" fill="#F0B23C"/>
+    <text x="718" y="209" fill="#D69A29">NMC</text>
+    <circle cx="706" cy="408" r="5" fill="#8CA394"/>
+    <text x="718" y="413" fill="#55655D">Lead</text>
+  </g>
+  <text x="80" y="472" font-family="Inter, Helvetica, Arial, sans-serif" font-size="11" fill="#8CA394">Typical guidance for a battery cycled once a day in a temperate climate. Hot locations fade faster.</text>
+</svg>

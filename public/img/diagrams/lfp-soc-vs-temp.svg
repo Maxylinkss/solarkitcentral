@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 420" width="760" height="420" role="img" aria-labelledby="title desc">
+  <title id="title">Resting voltage against state of charge at two temperatures</title>
+  <desc id="desc">Table showing open-circuit voltage of a 12 volt lithium iron phosphate battery at 25 and minus 10 degrees Celsius for four states of charge. The voltages are close, which is why a voltage reading cannot reliably tell you state of charge in the cold.</desc>
+  <rect width="760" height="420" fill="#FFFFFF"/>
+  <text x="40" y="34" font-family="Inter, Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#0C1A15">Why voltage readings mislead in the cold</text>
+  <text x="40" y="56" font-family="Inter, Helvetica, Arial, sans-serif" font-size="12" fill="#8CA394">Open-circuit voltage of a 12 V LiFePO4 block, resting, no load</text>
+
+  <g font-family="Inter, Helvetica, Arial, sans-serif">
+    <text x="56" y="100" font-size="11" font-weight="600" fill="#8CA394">STATE OF CHARGE</text>
+    <text x="300" y="100" font-size="11" font-weight="600" fill="#8CA394">AT 25 °C</text>
+    <text x="470" y="100" font-size="11" font-weight="600" fill="#8CA394">AT −10 °C</text>
+    <text x="620" y="100" font-size="11" font-weight="600" fill="#8CA394">GAP</text>
+  </g>
+  <line x1="40" y1="112" x2="720" y2="112" stroke="#0A2A21" stroke-width="1.5"/>
+
+  <g font-family="Inter, Helvetica, Arial, sans-serif">
+    <rect x="40" y="124" width="680" height="46" fill="#F7F4ED"/>
+    <text x="56" y="152" font-size="13" font-weight="600" fill="#0C1A15">100%</text>
+    <text x="300" y="152" font-size="13" fill="#0C1A15">13.5–13.6 V</text>
+    <text x="470" y="152" font-size="13" fill="#0C1A15">13.4–13.5 V</text>
+    <text x="620" y="152" font-size="12" fill="#8CA394">≈0.1 V</text>
+
+    <rect x="40" y="170" width="680" height="46" fill="#FFFFFF"/>
+    <text x="56" y="198" font-size="13" font-weight="600" fill="#0C1A15">75%</text>
+    <text x="300" y="198" font-size="13" fill="#0C1A15">13.2–13.3 V</text>
+    <text x="470" y="198" font-size="13" fill="#0C1A15">13.0–13.1 V</text>
+    <text x="620" y="198" font-size="12" fill="#8CA394">≈0.2 V</text>
+
+    <rect x="40" y="216" width="680" height="46" fill="#F7F4ED"/>
+    <text x="56" y="244" font-size="13" font-weight="600" fill="#0C1A15">50%</text>
+    <text x="300" y="244" font-size="13" fill="#0C1A15">13.1–13.2 V</text>
+    <text x="470" y="244" font-size="13" fill="#0C1A15">12.8–12.9 V</text>
+    <text x="620" y="244" font-size="12" fill="#8CA394">≈0.3 V</text>
+
+    <rect x="40" y="262" width="680" height="46" fill="#FFFFFF"/>
+    <text x="56" y="290" font-size="13" font-weight="600" fill="#0C1A15">25%</text>
+    <text x="300" y="290" font-size="13" fill="#0C1A15">12.9–13.0 V</text>
+    <text x="470" y="290" font-size="13" fill="#0C1A15">12.5–12.6 V</text>
+    <text x="620" y="290" font-size="12" fill="#8CA394">≈0.4 V</text>
+
+    <rect x="40" y="308" width="680" height="46" fill="#F7F4ED"/>
+    <text x="56" y="336" font-size="13" font-weight="600" fill="#0C1A15">10%</text>
+    <text x="300" y="336" font-size="13" fill="#0C1A15">12.5–12.6 V</text>
+    <text x="470" y="336" font-size="13" fill="#0C1A15">12.0–12.1 V</text>
+    <text x="620" y="336" font-size="12" fill="#8CA394">≈0.5 V</text>
+  </g>
+  <line x1="40" y1="354" x2="720" y2="354" stroke="#E1DACB" stroke-width="1"/>
+
+  <text x="40" y="380" font-family="Inter, Helvetica, Arial, sans-serif" font-size="11" fill="#8CA394">A few tenths of a volt separate half full from nearly empty. That is why a voltage-based gauge is unreliable and a shunt is not.</text>
+  <text x="40" y="400" font-family="Inter, Helvetica, Arial, sans-serif" font-size="11" fill="#8CA394">Figures are representative resting values; the shape of the curve, not the exact numbers, is the point.</text>
+</svg>

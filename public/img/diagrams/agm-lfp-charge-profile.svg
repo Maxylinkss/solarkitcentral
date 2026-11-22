@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 460" width="800" height="460" role="img" aria-labelledby="title desc">
+  <title id="title">Charging profile of AGM versus LiFePO4</title>
+  <desc id="desc">Two voltage curves over a charging session. AGM rises through bulk to an absorption voltage near 14.6 volts, holds, then drops to float near 13.4 volts with a periodic equalisation spike. LiFePO4 rises to about 14.4 volts, holds briefly, and then the charger stops entirely rather than floating.</desc>
+  <rect width="800" height="460" fill="#FFFFFF"/>
+  <text x="40" y="34" font-family="Inter, Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#0C1A15">What your charger should do, by chemistry</text>
+  <text x="40" y="56" font-family="Inter, Helvetica, Arial, sans-serif" font-size="12" fill="#8CA394">Terminal voltage on a 12 V block across one full charge</text>
+
+  <g font-family="Inter, Helvetica, Arial, sans-serif" font-size="11" fill="#8CA394">
+    <text x="40" y="98">AGM</text>
+    <text x="40" y="114" font-size="10">3-stage + equalise</text>
+  </g>
+  <g stroke="#E1DACB" stroke-width="1">
+    <line x1="140" y1="90" x2="760" y2="90"/>
+    <line x1="140" y1="140" x2="760" y2="140"/>
+    <line x1="140" y1="190" x2="760" y2="190"/>
+  </g>
+
+  <polyline points="140,215 300,215 300,100 470,100 470,155 760,155" fill="none" stroke="#2F6B52" stroke-width="3.5" stroke-linejoin="round"/>
+  <rect x="600" y="80" width="46" height="30" fill="#F0B23C" fill-opacity="0.35"/>
+  <polyline points="600,155 600,88 646,88 646,155" fill="none" stroke="#F0B23C" stroke-width="3"/>
+
+  <g font-family="Inter, Helvetica, Arial, sans-serif" font-size="10" fill="#0C1A15">
+    <text x="150" y="232">Bulk</text>
+    <text x="310" y="95">Absorption 14.4–14.8 V</text>
+    <text x="480" y="150">Float 13.2–13.6 V</text>
+    <text x="570" y="76">Equalise</text>
+  </g>
+
+  <g font-family="Inter, Helvetica, Arial, sans-serif" font-size="11" fill="#8CA394">
+    <text x="40" y="272">LiFePO4</text>
+    <text x="40" y="288" font-size="10">CC then stop</text>
+  </g>
+  <g stroke="#E1DACB" stroke-width="1">
+    <line x1="140" y1="264" x2="760" y2="264"/>
+    <line x1="140" y1="314" x2="760" y2="314"/>
+    <line x1="140" y1="364" x2="760" y2="364"/>
+  </g>
+
+  <polyline points="140,389 330,389 330,278 470,278 470,389" fill="none" stroke="#F0B23C" stroke-width="3.5" stroke-linejoin="round"/>
+  <g font-family="Inter, Helvetica, Arial, sans-serif" font-size="10" fill="#0C1A15">
+    <text x="150" y="406">Bulk</text>
+    <text x="340" y="272">Absorption 14.2–14.6 V</text>
+    <text x="480" y="404">Charge stops — no float, no equalise</text>
+  </g>
+
+  <text x="40" y="436" font-family="Inter, Helvetica, Arial, sans-serif" font-size="11" fill="#8CA394">Equalisation into a lithium pack is not just unnecessary, it is damaging. Select a lithium profile rather than editing a lead-acid one.</text>
+</svg>

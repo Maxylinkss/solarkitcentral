@@ -1,0 +1,520 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LiFePO4 Cold Weather Charging: What Happens Below Freezing | SolarKit Central</title>
+  <meta name="description" content="Why LiFePO4 must not be charged below 0 °C, how much capacity cold costs you, and the practical ways to keep a solar battery charging through winter.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://solarkitcentral.com/lifepo4-cold-weather-charging.html">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="SolarKit Central">
+  <meta property="og:title" content="LiFePO4 Cold Weather Charging: What Happens Below Freezing">
+  <meta property="og:description" content="Why LiFePO4 must not be charged below 0 °C, how much capacity cold costs you, and how to keep charging through winter.">
+  <meta property="og:url" content="https://solarkitcentral.com/lifepo4-cold-weather-charging.html">
+  <meta property="og:image" content="https://solarkitcentral.com/images/og-cover.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <meta name="theme-color" content="#0A2A21">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..600;1,9..144,300..600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css?v=2026-11-21">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://solarkitcentral.com/" },
+    { "@type": "ListItem", "position": 2, "name": "Learning centre", "item": "https://solarkitcentral.com/learning-center.html" },
+    { "@type": "ListItem", "position": 3, "name": "Battery chemistry", "item": "https://solarkitcentral.com/lifepo4-cold-weather-charging.html" }
+  ]
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "LiFePO4 Cold Weather Charging: What Happens Below Freezing",
+  "description": "Why LiFePO4 must not be charged below 0 °C, how much capacity cold costs you, and how to keep charging through winter.",
+  "datePublished": "2026-11-22",
+  "dateModified": "2026-11-22",
+  "author": { "@type": "Organization", "name": "SolarKit Central" },
+  "publisher": { "@type": "Organization", "name": "SolarKit Central" },
+  "mainEntityOfPage": "https://solarkitcentral.com/lifepo4-cold-weather-charging.html"
+}
+  </script>
+</head>
+<body>
+
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <nav class="navbar" aria-label="Main">
+    <div class="nav-container">
+      <a href="/" class="nav-logo" aria-label="SolarKit Central home">
+        <span class="logo-icon"><span class="icon icon--sun" aria-hidden="true"></span></span>
+        <span class="logo-word">SolarKit<small>Solar direct</small></span>
+      </a>
+      <div class="nav-links" id="navLinks">
+        <a href='/products'>Solar kits</a>
+        <a href='/shop'>Components</a>
+        <a href='/learning-center'>Learn</a>
+        <a href='/installation'>Installation</a>
+        <a href='/testimonials'>Reviews</a>
+        <a href='/about'>About</a>
+        <a href='/contact'>Contact</a>
+      </div>
+      <div class="nav-cta">
+        <a aria-label='Quote list' class='nav-cart' href='/cart'>
+          <span class="icon icon--box" aria-hidden="true"></span>
+          <span class="nav-cart-text">Quote list</span>
+          <span class="quote-count" data-quote-count>0</span>
+        </a>
+        <a class='btn btn-primary' href='/contact'>Get a quote</a>
+        <button class="mobile-toggle" type="button" aria-label="Toggle navigation" aria-expanded="false" aria-controls="navLinks">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <main id="main">
+
+  <section class="page-header">
+    <div class="container">
+      <div class="breadcrumb">
+        <a href="/">Home</a> / <a href='/learning-center'>Learning centre</a> / <span>Battery chemistry</span>
+      </div>
+      <span class="section-subtitle">Learning centre</span>
+      <h1>LiFePO4 cold weather charging: what happens below freezing</h1>
+      <p>Lithium iron phosphate discharges happily at &minus;20 °C and refuses to charge at 0 °C. That asymmetry is the whole winter problem, and it has three workable solutions.</p>
+      <div class="pill-row">
+        <span class="pill">Updated November 2026</span>
+        <span class="pill">20 min read</span>
+        <span class="pill">Batteries</span>
+        <span class="pill">No brand sponsorship</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container article-layout">
+      <article class="prose">
+        <p class="legal-meta">Updated 2026-11-22 · 20 min read · Reviewed by the design team</p>
+
+        <p>Every winter the same support ticket arrives: the battery is at 60%, the sun is out, and nothing is going in. Nothing is broken. The battery is cold, and the management system is doing exactly what it was told to do.</p>
+
+        <div class="notice">
+          <p><strong>The short answer.</strong> LiFePO4 must not be charged below 0 °C &mdash; doing so plates metallic lithium onto the anode and permanently costs you capacity. Discharging below freezing is fine, with reduced capacity. Most quality packs have a BMS that blocks charging automatically, which protects the battery and leaves you with an array producing nothing until the pack warms up. The fixes are to heat the pack, move it inside the thermal envelope, or accept the seasonal pause.</p>
+        </div>
+
+        <h2 id="why">Why charging below freezing damages a lithium cell</h2>
+        <p>Charging pushes lithium ions from the cathode to the anode, where they are supposed to slot between layers of graphite. When the cell is cold, the electrolyte becomes viscous and the ions move slowly. Push current in anyway and the ions arrive at the anode faster than they can intercalate. Instead of slipping between the layers, they deposit as metallic lithium on the surface.</p>
+        <p>That metal is a dead end. It is no longer part of the reversible reaction, so capacity is gone permanently. Worse, the plating can grow into structures that eventually pierce the separator, which is where cold-charging stories about vented packs come from. This is not a gradual wear process you can undo with a good charge later. It is a one-way loss.</p>
+        <p>What makes it insidious is that nothing dramatic happens at the time. A pack charged once at &minus;3 °C simply holds a little less energy afterwards, and the owner concludes the winter was hard on it. The damage was done by the charging, not the weather.</p>
+
+        <h2 id="window">The temperature window, as measured at the cell</h2>
+        <p>Datasheets give a charging window rather than a single number, and the shape matters more than the headline.</p>
+
+        <figure class="article-figure">
+          <img src="img/diagrams/lfp-charge-temperature-window.svg" alt="Temperature scale showing charging forbidden below 0 degrees, reduced between 0 and 5, normal between 5 and 45, and limited above 45 degrees" width="760" height="400" loading="lazy" decoding="async">
+          <figcaption><strong>0 °C is the line.</strong> Below it, charging causes permanent damage. Between 0 and 5 °C some manufacturers allow a small current; above 45 °C, current must be limited again to avoid heat-driven degradation.</figcaption>
+        </figure>
+
+        <div class="table-wrap">
+          <table class="data-table">
+            <caption>Typical LiFePO4 limits. Your own datasheet overrides every figure here.</caption>
+            <thead>
+              <tr><th scope="col">Cell temperature</th><th scope="col">Charging</th><th scope="col">Discharging</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>Below &minus;20 °C</td><td>None</td><td>Not recommended</td></tr>
+              <tr><td>&minus;20 to 0 °C</td><td>None</td><td>Allowed, reduced capacity</td></tr>
+              <tr><td>0 to 5 °C</td><td>Small current only, often 0.1C</td><td>Normal</td></tr>
+              <tr><td>5 to 45 °C</td><td>Normal</td><td>Normal</td></tr>
+              <tr><td>45 to 50 °C</td><td>Reduced</td><td>Normal</td></tr>
+              <tr><td>Above 50 °C</td><td>Stop</td><td>Reduced</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <p>The phrase that matters is <em>cell temperature</em>. A sensor on the outside of a steel cabinet reads the cabinet, not the cells inside it. A pack can sit at &minus;8 °C internally while the case feels cold but not remarkable, and a BMS with only one external probe will happily start charging. Quality modules put sensors on the cells themselves and some use several across the pack, because the corners of a large module run colder than the middle.</p>
+
+        <h2 id="physics">What happens inside the cell, stage by stage</h2>
+        <p>The damage is mechanical in origin and chemical in consequence. Understanding the sequence explains why charge current matters as much as temperature, and why a slow charge in the cold is less bad than a fast one but still not good.</p>
+        <p>During charging, the charger applies a voltage that pulls lithium ions out of the cathode lattice. The ions travel through the electrolyte and are supposed to slot into the layered structure of the graphite anode. The rate at which they can be absorbed is finite, and it falls steeply as the electrolyte thickens.</p>
+        <p>At 25 °C that absorption is fast enough for most charge rates. At &minus;5 °C the electrolyte is several times more viscous, ion mobility drops, and the anode surface itself becomes less willing to accept ions. Push the same current and the ions arrive faster than they can be absorbed. They do not wait politely; they deposit on the surface as metallic lithium.</p>
+        <p>Three things follow from that deposit, and all of them are bad in different ways.</p>
+        <ul>
+          <li><strong>Capacity is lost permanently.</strong> Plated lithium is no longer part of the reversible reaction. It cannot be returned to the cathode by discharging, and no amount of careful charging afterwards brings it back.</li>
+          <li><strong>Internal resistance rises.</strong> The plated layer is a poor conductor sitting between the electrolyte and the anode, so the cell runs hotter and sags more under load after the event. A pack that was damaged last winter shows up as one that trips the inverter sooner.</li>
+          <li><strong>Safety margin shrinks.</strong> Lithium metal can grow into filamentary structures rather than a flat film. Those filaments are what make repeated cold charging genuinely dangerous as well as merely expensive, because they can bridge the separator.</li>
+        </ul>
+        <p>This is also why the current matters. Plating is a race between how fast ions arrive and how fast the anode can absorb them. Halve the current and you halve the arrival rate, which is why some datasheets permit a trickle of roughly 0.1C between 0 and 5 °C. It is a narrow allowance, not a licence to charge normally in the cold.</p>
+        <p>There is a second, slower mechanism worth knowing about: the solid electrolyte interphase. This is a thin protective layer that forms on the anode and is normal and necessary. Cold charging thickens it, and a thicker layer permanently increases resistance. That is the mechanism behind the slow, quiet capacity loss that a cold-climate pack shows even when it has never been obviously abused.</p>
+
+        <h2 id="capacity">What cold actually costs you on discharge</h2>
+        <p>Discharging in the cold is safe but not free. Capacity falls because the electrolyte is thicker and internal resistance rises, so the pack reaches its cutoff voltage sooner.</p>
+
+        <figure class="article-figure">
+          <img src="img/diagrams/lfp-cold-capacity.svg" alt="Line chart of usable capacity falling from 100 percent at 25 degrees to about 75 percent at minus 20 degrees Celsius" width="760" height="400" loading="lazy" decoding="async">
+          <figcaption><strong>Roughly a quarter of the capacity goes at &minus;20 °C.</strong> The loss is temporary: warm the pack and the energy comes back. This is the opposite of cold-charging damage, which does not.</figcaption>
+        </figure>
+
+        <p>There is a second, less obvious effect: voltage sag. A cold pack under a heavy load drops its terminal voltage further than a warm one, so an inverter may hit its low-voltage disconnect while the battery still holds usable energy. If a system works all summer and trips out on winter evenings at 30% state of charge, cold sag plus a lead-acid-era disconnect threshold is usually the explanation. Raising the disconnect slightly and reducing surge load both help. Our <a href='/solar-inverter-types'>inverter guide</a> covers how the disconnect is configured.</p>
+
+        <h2 id="fixes">Four ways to keep charging through winter</h2>
+        <h3>1. Put the battery inside the thermal envelope</h3>
+        <p>The cheapest solution by a wide margin, and the one to design in rather than retrofit. A pack in a heated utility room, an insulated garage or an interior wall stays above freezing from the building's own heat. The trade-off is code compliance: lithium packs in living space need to meet the relevant installation requirements, and some jurisdictions restrict them in sleeping areas. Our <a href='/installation'>installation guide</a> sets out clearances and mounting options.</p>
+
+        <h3>2. Use a self-heating module</h3>
+        <p>Several manufacturers build packs with internal heating film that runs off the pack's own energy or off the array. The BMS measures cell temperature, and when charging is requested below the threshold it diverts a small current to the heater first, then starts charging once the cells are above 0 °C. This is the least fuss option for a cold-climate off-grid build, at a price premium over a standard module.</p>
+        <p>How much energy does heating cost? A 5 kWh LFP pack weighs roughly 45 kg. Raising it by 10 °C takes on the order of 0.15 kWh of heat energy in theory &mdash; well under 0.5 kWh once real losses and a cold enclosure are counted. Compared with losing an entire winter's charging, it is trivial.</p>
+
+        <h3>3. Heat the enclosure, not the cells</h3>
+        <p>A thermostatically controlled pad or a small cabinet heater around an insulated box works if it is switched on temperature rather than on a timer. Insulate the enclosure, seal the cable entries, and keep the thermostat probe near the cells rather than at the top of the cabinet where warm air collects. Never wrap a pack in a blanket: without a temperature sensor you have created a way to overheat it in summer.</p>
+
+        <h3>4. Accept the pause and size for it</h3>
+        <p>In a cabin that is empty from November to March, none of this is worth the complexity. Discharge to about 50%, disconnect the loads, and let the pack sit cold and idle &mdash; a lithium battery stored cold loses very little. The rules for that are in <a href='/lithium-battery-shelf-life'>lithium battery shelf life</a>. What you must not do is leave it at 0% or leave a parasitic load connected that drains it flat over the winter.</p>
+
+        <h2 id="mistakes">The winter mistakes we see most</h2>
+        <ul>
+          <li><strong>Charging from a generator immediately on arrival.</strong> The cabin is cold, the battery is cold, and the first thing that happens is a bulk charge into a frozen pack. Let the building warm up, or check the BMS reading before starting the generator.</li>
+          <li><strong>Assuming the charge controller knows the temperature.</strong> Most MPPT controllers have a battery temperature sensor, but it must be fitted and enabled. Without it the controller applies a warm-weather profile and does not know the pack is frozen.</li>
+          <li><strong>Confusing panel temperature with battery temperature.</strong> Panels run cold and efficient in winter; that is a separate subject, covered in <a href='/solar-panels-in-winter'>solar panels in winter</a>. A cold array making good power is still useless if the pack cannot accept it.</li>
+          <li><strong>Insulating a pack with no sensor.</strong> Insulation slows heat loss in both directions. In a summer heatwave the same box becomes an oven.</li>
+          <li><strong>Treating a low reading as a failed battery.</strong> A pack showing 70% in the cold has not lost 30% of its life. It has lost 30% of its usable capacity until it warms up.</li>
+        </ul>
+
+        <h2 id="compare">How this compares with AGM</h2>
+        <p>Lead-acid does not have this problem in the same form. An AGM battery charges slowly in the cold and delivers less capacity, but it does not destroy itself by accepting current below freezing, provided it is not frozen solid. That is a real advantage in an unheated outbuilding and the main technical reason AGM still sells in cold climates.</p>
+        <p>It is not a free pass, though. Lead-acid left partially charged in the cold sulphates, and a winter at 60% state of charge will cost more capacity than the cold itself. The full comparison, including when each chemistry is the right call, is in <a href='/agm-vs-lifepo4-batteries'>AGM vs LiFePO4</a>.</p>
+
+        <h2 id="heat">Heating options, compared honestly</h2>
+        <p>There is no single right answer, because the options trade cost against complexity in different ways. The useful question is not "which is best" but "what does this cabin or house actually need".</p>
+
+        <figure class="article-figure">
+          <img src="img/diagrams/lfp-heating-options.svg" alt="Table comparing self-heating modules, thermostatic pads, warming the room and accepting a seasonal pause" width="760" height="470" loading="lazy" decoding="async">
+          <figcaption><strong>Four strategies, four different failure modes.</strong> The cheapest option depends on whether anyone is there in winter and whether the space is heated anyway.</figcaption>
+        </figure>
+
+        <p><strong>Self-heating modules</strong> are the least effort and the highest equipment cost. The heater is integrated, the BMS decides when to run it, and there is nothing extra to wire or mount. The catch is that the heater generally runs off the pack it is heating, so a deeply discharged pack in a cold snap may not have the energy to warm itself. Some systems solve this by heating from the array first, which is better and less common.</p>
+        <p><strong>A thermostatic pad in an insulated enclosure</strong> is the pragmatic middle. A 50&ndash;150 W pad on a thermostat costs very little, and insulation does most of the work. Two details decide whether it works: the thermostat probe must be at the cells rather than at the top of the cabinet, and the enclosure must be genuinely insulated rather than merely closed. A pad in an uninsulated steel box heats the box and the outdoors.</p>
+        <p><strong>Warming the room</strong> is free if the room is heated anyway, which is the common case in a house. It becomes a bad idea in a cabin that is only heated when occupied, because heating a whole building to protect a battery costs far more than heating the battery. Building codes also constrain where a lithium pack may sit, and that varies by jurisdiction.</p>
+        <p><strong>Accepting the pause</strong> is the correct answer more often than the industry admits. A seasonal cabin with no load in winter does not need a battery that charges in January. What it needs is a pack stored properly at around 50%, disconnected, and left cold &mdash; which is good for it. The rules for that are in <a href='/lithium-battery-shelf-life'>lithium battery shelf life</a>.</p>
+        <p>One number puts the whole debate in proportion. Warming a 5 kWh pack by 10 °C takes on the order of 0.15 kWh of heat energy in theory and well under 0.5 kWh with real losses. A single winter day's charging on a modest array is worth several times that. Heating is cheap relative to the energy it unlocks.</p>
+
+        <h2 id="winter-yield">How much winter charging you actually lose</h2>
+        <p>The loss is smaller than the alarm suggests, and it is concentrated in the coldest mornings rather than spread across the season.</p>
+
+        <figure class="article-figure">
+          <img src="img/diagrams/lfp-winter-yield.svg" alt="Bar chart by month comparing array production with charge accepted, with the widest gap in January" width="760" height="430" loading="lazy" decoding="async">
+          <figcaption><strong>Production is not the same as charging.</strong> Through most of the year the two bars are close. In January the gap is real, and it is what the heating question is actually about.</figcaption>
+        </figure>
+
+        <p>Work through a cold January day. The pack sits at &minus;6 °C overnight in an unheated outbuilding. The array starts producing at 9am but weakly, and the first hour's output warms nothing. By 11am the pack may have drifted to &minus;2 °C through self-heating from the small charge it is refusing, or through being in a marginally warmer box. By 2pm the sun is at its best, the pack may finally be above 0 °C, and charging begins in earnest &mdash; with perhaps two useful hours of daylight left.</p>
+        <p>That sequence is why the loss concentrates where it does. It is not that cold panels produce less; a cold panel is actually slightly more efficient. It is that the good production window and the window when the pack can accept charge only partially overlap.</p>
+        <p>The practical consequences are twofold. First, an off-grid system sized on summer behaviour will run a winter deficit that the battery cannot make up, which is why cabin banks are sized on days of autonomy rather than averages. Second, when comparing a heated enclosure against extra panels, the panels have to cover the whole winter, while the heater only has to cover the cold mornings. In most climates the heater wins on cost.</p>
+
+        <h2 id="soc-temp">Readings that mislead in the cold</h2>
+        <p>Diagnosing a winter problem is harder than diagnosing a summer one because the instruments lie in specific, predictable ways.</p>
+
+        <figure class="article-figure">
+          <img src="img/diagrams/lfp-soc-vs-temp.svg" alt="Table of resting voltage at 25 and minus 10 degrees across five states of charge, showing only a few tenths of a volt between half full and nearly empty" width="760" height="420" loading="lazy" decoding="async">
+          <figcaption><strong>A few tenths of a volt covers most of the range.</strong> Voltage-based state of charge is imprecise on lithium in any weather and worse in the cold, where the whole curve shifts down.</figcaption>
+        </figure>
+
+        <p>A voltage gauge reading 12.9 V on a 12 V pack might mean 75% at room temperature or roughly 45% at &minus;10 °C. The same reading, two very different situations. Anyone diagnosing by voltage alone will misjudge it, usually in the direction of thinking the battery is fuller than it is.</p>
+        <p>The fix is a coulomb-counting shunt, which measures current in and out rather than inferring from voltage. It drifts and needs periodic re-zeroing at a full charge, but it is far more honest than a voltage estimate. If a system has a shunt, trust it; if it only has a voltage gauge, treat the number as a rough ranking rather than a measurement.</p>
+        <p>Two other readings cause confusion. A pack under heavy load sags further when cold, so the apparent voltage during a load test is not the resting voltage. And a BMS temperature reading taken from a single probe may not represent the coldest corner of a large module, which is why multi-sensor packs exist.</p>
+
+        <h2 id="rv">Three common cases: cabin, RV and house</h2>
+        <p><strong>An unheated seasonal cabin.</strong> The battery is the least of the problems. Store it at 50%, disconnect the loads, and do not attempt charging in winter. If the cabin must run through winter, a heated enclosure is the only realistic route, and it should be designed with the pack rather than added later.</p>
+        <p><strong>An RV used in winter.</strong> Most RVs have the battery inside the living space or in a compartment that is partly heated. The practical fix is to keep the compartment above freezing while travelling and to avoid running a big DC-DC charger into a cold pack on the first morning. Many RV chargers have no temperature input at all, which makes the manual check the only protection there is.</p>
+        <p><strong>A house with the battery on an exterior wall.</strong> Common in retrofits and the easiest to get wrong. An exterior wall in a cold climate runs several degrees colder than the room, and a garage is colder still. Moving the pack to an interior wall, or into an insulated closet, is often enough to remove the problem entirely at no equipment cost.</p>
+        <p>In all three cases the same arithmetic applies: the pack needs to be above 0 °C at the moment the sun is producing, not at some point during the day. Everything else is detail.</p>
+
+        <h2 id="checklist">A winter checklist</h2>
+        <p>Before the first frost, and again in spring:</p>
+        <ul>
+          <li>Confirm the BMS is reporting cell temperature, not just pack voltage.</li>
+          <li>Check that charge inhibition is actually enabled, and at what threshold.</li>
+          <li>Verify the charge controller's battery temperature sensor is fitted and enabled.</li>
+          <li>Insulate and seal the enclosure, and confirm the thermostat probe is near the cells.</li>
+          <li>Record a baseline: state of charge, voltage, and a photo of the installation.</li>
+          <li>For an empty-season cabin, discharge to about 50% and disconnect the inverter.</li>
+          <li>In spring, let the pack reach room temperature before the first charge, and charge slowly.</li>
+        </ul>
+        <p>Most winter damage is not caused by weather. It is caused by a charger that did not know the battery was cold, and by nobody checking before the season started.</p>
+
+        <h2 id="cost-winter">What a winter of lost charging actually costs</h2>
+        <p>It is worth putting a number on the loss, because it decides whether heating hardware pays for itself in one season or in ten.</p>
+        <p>Take a grid-tied house where the pack refuses charge for an hour each winter morning. An hour of a 4 kW array at, say, 60% output is 2.4 kWh not stored. Over a hundred winter mornings that is 240 kWh. At 15 cents a kilowatt-hour of avoided import, that is roughly $36 a season &mdash; real, but not enough on its own to justify a premium module.</p>
+        <p>Now take an off-grid cabin where the same hour is the difference between the bank reaching full and not. There, the lost kilowatt-hours are not billed at a tariff, they are paid for in generator fuel, or in a shorter autonomy margin that eventually becomes a dead system on a cloudy third day. The economics are completely different, and so is the justification for heating.</p>
+        <p>The honest rule of thumb: heating earns its cost quickly where the alternative is a generator or a dead bank, and slowly where the grid is the fallback. That is the same logic that decides whether storage is worth buying at all, and it is covered in the <a href='/how-long-do-solar-batteries-last#answers-retrofit'>payback section</a> of the battery guide.</p>
+
+        <h2 id="automate">Automating the decision</h2>
+        <p>The best protection is the one nobody has to remember, and most of it already exists in equipment people own.</p>
+        <p><strong>In the BMS:</strong> charge and discharge temperature limits, plus the heating threshold if the pack has a heater. Set these once and they protect the pack for its life. Check them after any firmware update, because defaults are sometimes reset.</p>
+        <p><strong>In the charge controller:</strong> a battery temperature sensor input, and a charge profile that respects the BMS. Many controllers will also log the highest and lowest battery temperature seen, which is the single most useful diagnostic when something goes wrong a year later.</p>
+        <p><strong>In monitoring:</strong> an alert on low cell temperature or on charge being inhibited for more than a day. Without it, a winter fault looks exactly like a quiet month. Remote monitoring is the highest-value accessory on an unattended system, and it costs a fraction of a replacement pack.</p>
+        <p><strong>In the inverter:</strong> a low-voltage disconnect raised to suit lithium, and a generator start signal if one is fitted. A generator that starts on state of charge rather than on a timer will save fuel and cover the cold mornings without human intervention.</p>
+
+        <h2 id="myths-winter">Four more winter claims worth checking</h2>
+        <p><strong>"Lithium batteries freeze and are ruined."</strong> They do not freeze in any meaningful sense at normal winter temperatures, and cold storage slows aging rather than accelerating it. The damage comes from charging while cold, which is a different thing entirely.</p>
+        <p><strong>"A bigger battery solves the winter problem."</strong> A bigger bank lasts longer between charges but does not make a cold pack accept current. If the bottleneck is the charge window, capacity does not address it.</p>
+        <p><strong>"Panels do not work in winter, so it hardly matters."</strong> Cold panels are slightly more efficient, and snow that slides off leaves a clean array. The winter problem is short days and low sun angle, not temperature, and it is covered in <a href='/solar-panels-in-winter'>solar panels in winter</a>.</p>
+        <p><strong>"Warming the battery is dangerous."</strong> A thermostatically controlled pad in an insulated enclosure is about as mundane as a heated towel rail. What is dangerous is heat with no thermostat, or insulating a pack that has no temperature sensor at all.</p>
+
+        <h2 id="tools">What to buy, and what to skip</h2>
+        <p>Cold-climate equipment is a short list. Most of it is cheap, and the expensive item is only worth buying in specific circumstances.</p>
+        <p><strong>Worth buying:</strong></p>
+        <ul>
+          <li><strong>A pack with low-temperature charge protection.</strong> Non-negotiable. Without it, the charger decides when to charge and the pack pays for the decision.</li>
+          <li><strong>A charge controller with a battery temperature sensor input.</strong> Many have the port and ship without the probe. Fit it.</li>
+          <li><strong>A thermostatic pad and a thermostat.</strong> Cheap, effective in an insulated box, and easy to replace if it fails. Buy one with an adjustable setpoint rather than a fixed one.</li>
+          <li><strong>Rigid insulation.</strong> The cheapest part of the whole solution and the one that does the most work.</li>
+          <li><strong>Remote monitoring.</strong> On an unattended system this is what turns a silent failure into a notification.</li>
+        </ul>
+        <p><strong>Worth skipping:</strong></p>
+        <ul>
+          <li><strong>Blankets and wraps.</strong> Insulation that cannot be removed in summer is a way to overheat a pack in July.</li>
+          <li><strong>Timer-based heaters.</strong> They run when the clock says so, not when the cells are cold, which is the wrong control variable.</li>
+          <li><strong>Any workaround that bypasses the BMS.</strong> The BMS is the last line of defence and the cheapest component in the system.</li>
+          <li><strong>A standard module in an unheated outbuilding in a cold climate.</strong> It will work for eight months a year and be permanently damaged by the ninth.</li>
+        </ul>
+        <p>If the budget only stretches to one item, make it the low-temperature protection. Everything else is an optimisation; that one is the difference between a pack that ages and a pack that is written off.</p>
+
+        <h2 id="diagnose">Diagnosing a winter fault</h2>
+        <p>When something goes wrong in January, the symptoms are ambiguous in ways they never are in July. A short sequence of checks separates the possibilities.</p>
+        <p><strong>Symptom: nothing is charging and the sun is out.</strong> Check cell temperature first. If the pack is below its charge threshold, the BMS is doing its job and the system is behaving correctly. This is the most common winter "fault" and it is not a fault.</p>
+        <p><strong>Symptom: the inverter trips at a moderate load.</strong> Two candidates, and the order matters. Cold voltage sag is the likely culprit if the pack is cold; a BMS current limit is the likely culprit if the load is genuinely large. Check the pack temperature, then the discharge current against the BMS rating, in that order.</p>
+        <p><strong>Symptom: the state of charge reading looks wrong.</strong> Almost always a shunt that has not been re-zeroed, or a voltage-based gauge being asked to do a job it cannot. Compare the reported figure with a measured voltage and temperature, and treat the voltage as a rough ranking rather than a measurement.</p>
+        <p><strong>Symptom: capacity has fallen and stayed down.</strong> If the pack has been repeatedly charged cold, this is the permanent loss described earlier and it will not recover. If the pack is merely cold right now, the loss is temporary. Warming it and re-testing separates the two, and it is worth doing before concluding the battery is failing.</p>
+        <p><strong>Symptom: a cell is warmer or lower than its neighbours.</strong> Stop and investigate. In a multi-cell pack this points at a cell-level problem rather than a temperature or charger setting, and the BMS logs will show it more clearly than any external measurement.</p>
+        <p>Recording the ambient and cell temperatures alongside every reading is what makes this diagnosis possible later. A number without a temperature attached to it is half a measurement in winter, and the difference between a pack that is cold and a pack that is failing is almost always a temperature reading rather than a voltage one.</p>
+
+        <h2 id="faq">Questions we get about this</h2>
+        <div class="faq-list">
+          <div class="faq-item">
+            <div class="faq-question">
+              <span>Can I charge a LiFePO4 battery at 0 °C?</span>
+              <span class="faq-toggle" aria-hidden="true"></span>
+            </div>
+            <div class="faq-answer"><p>0 °C is the boundary, so treat it as "no". Most datasheets forbid charging below 0 °C and allow only a small current, often 0.1C, between 0 and 5 °C. Charge normally above 5 °C. If the pack has been outside overnight, assume it is at ambient temperature until the BMS says otherwise.</p></div>
+          </div>
+          <div class="faq-item">
+            <div class="faq-question">
+              <span>Will one cold charge ruin my battery?</span>
+              <span class="faq-toggle" aria-hidden="true"></span>
+            </div>
+            <div class="faq-answer"><p>It will not usually destroy it, but it does permanent damage. A single charge at &minus;5 °C can cost a few percent of capacity, and repeated winters of it add up. The loss is not recoverable, which is why the BMS blocks charging rather than warning you.</p></div>
+          </div>
+          <div class="faq-item">
+            <div class="faq-question">
+              <span>Can I discharge LiFePO4 below freezing?</span>
+              <span class="faq-toggle" aria-hidden="true"></span>
+            </div>
+            <div class="faq-answer"><p>Yes. Discharging down to about &minus;20 °C is within spec for most cells, with roughly 75&ndash;88% of rated capacity available and more voltage sag under load. It is charging that damages the cell, not discharging.</p></div>
+          </div>
+          <div class="faq-item">
+            <div class="faq-question">
+              <span>Do self-heating batteries use their own power?</span>
+              <span class="faq-toggle" aria-hidden="true"></span>
+            </div>
+            <div class="faq-answer"><p>Usually yes &mdash; a self-heating pack diverts a small amount of stored energy to the heating film before accepting charge. The consumption is modest: warming a 5 kWh pack by 10 °C is on the order of 0.15 kWh in theory and well under 0.5 kWh in practice. Some systems can be wired to heat from the array instead.</p></div>
+          </div>
+          <div class="faq-item">
+            <div class="faq-question">
+              <span>What is the lowest temperature a LiFePO4 battery can be stored at?</span>
+              <span class="faq-toggle" aria-hidden="true"></span>
+            </div>
+            <div class="faq-answer"><p>Most manufacturers allow storage to around &minus;20 °C, and a cold pack actually degrades more slowly than a warm one. Discharge to roughly 50% first, disconnect the loads, and check the voltage every few months. Never store one flat &mdash; a deeply discharged pack may be refused by its own BMS on wake-up.</p></div>
+          </div>
+          <div class="faq-item">
+            <div class="faq-question">
+              <span>How do I know the battery is too cold to charge?</span>
+              <span class="faq-toggle" aria-hidden="true"></span>
+            </div>
+            <div class="faq-answer"><p>The BMS app will show cell temperature and often a charge-disabled flag. If there is no app, a charge controller with a battery temperature sensor will show it. Without either, assume that a pack sitting in an unheated space overnight is at ambient temperature and wait for the day to warm it.</p></div>
+          </div>
+        </div>
+
+        <h2 id="next" data-related-guides>Where to go next</h2>
+        <ul>
+          <li><a href='/how-long-do-solar-batteries-last#temperature'>Heat, cold and where the battery lives</a> &mdash; the temperature section of the main battery guide.</li>
+          <li><a href='/agm-vs-lifepo4-batteries'>AGM vs LiFePO4</a> &mdash; cycles, cost per kWh cycled and where lead-acid still wins.</li>
+          <li><a href='/best-battery-for-off-grid-cabin'>Best battery for an off-grid cabin</a> &mdash; choosing chemistry by climate and use.</li>
+          <li><a href='/lithium-battery-shelf-life'>Lithium battery shelf life</a> &mdash; storing a pack through an empty season.</li>
+          <li><a href='/solar-panels-in-winter'>Solar panels in winter</a> &mdash; production in cold, bright weather.</li>
+          <li><a href='/how-many-batteries-for-a-48v-inverter'>How many batteries for a 48 V inverter</a> &mdash; the wiring arithmetic.</li>
+        </ul>
+      </article>
+
+      <aside class="article-aside">
+        <div class="aside-card">
+          <h3>On this page</h3>
+          <ul class="aside-toc">
+            <li><a href="#why">Why cold charging damages</a></li>
+            <li><a href="#window">The temperature window</a></li>
+            <li><a href="#physics">Inside the cell</a></li>
+            <li><a href="#capacity">Capacity lost to cold</a></li>
+            <li><a href="#fixes">Four ways to fix it</a></li>
+            <li><a href="#mistakes">Common winter mistakes</a></li>
+            <li><a href="#compare">Compared with AGM</a></li>
+            <li><a href="#heat">Heating options</a></li>
+            <li><a href="#winter-yield">Winter yield loss</a></li>
+            <li><a href="#soc-temp">Readings that mislead</a></li>
+            <li><a href="#rv">Cabin, RV or house</a></li>
+            <li><a href="#checklist">Winter checklist</a></li>
+            <li><a href="#cost-winter">What the loss costs</a></li>
+            <li><a href="#automate">Automating it</a></li>
+            <li><a href="#myths-winter">Winter claims</a></li>
+            <li><a href="#tools">What to buy</a></li>
+            <li><a href="#diagnose">Diagnosing a fault</a></li>
+            <li><a href="#faq">FAQ</a></li>
+          </ul>
+        </div>
+        <div class="aside-card aside-card--accent">
+          <h3>Planning a cold-climate build?</h3>
+          <p>Tell us the lowest expected temperature and we will suggest a pack and enclosure that survive it.</p>
+          <a class='btn btn-primary btn-block' href='/contact'>Ask a designer</a>
+        </div>
+        <div class="aside-card">
+          <h3>Winter production</h3>
+          <p>Panels run better in the cold than most people expect. See how much a winter array really makes.</p>
+          <a class='btn btn-secondary btn-block' href='/solar-panels-in-winter'>Read the winter guide</a>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <section class="section section-alt">
+    <div class="container">
+      <div class="section-head">
+        <span class="section-subtitle">Keep reading</span>
+        <h2 class="section-title">More guides</h2>
+      </div>
+      <div class="article-grid">
+        <article class="article-card fade-in">
+          <div class="learn-image"><img src="img/photos/gallery-05.jpg?v=895bdf89" alt="Large solar array with dual battery storage system" width="1200" height="800" loading="lazy" decoding="async"></div>
+          <span class="learn-tag">Batteries</span>
+          <h3><a href='/how-long-do-solar-batteries-last'>How long do solar batteries last?</a></h3>
+          <p>Lifespan by chemistry, sizing from your bill, and the cost of every stored kilowatt-hour.</p>
+          <p class="article-meta">18 min read · Updated 2026-11-22</p>
+          <a class='link-arrow' href='/how-long-do-solar-batteries-last'>Read the guide <span class="icon icon--arrow" aria-hidden="true"></span></a>
+        </article>
+        <article class="article-card fade-in">
+          <div class="learn-image"><img src="img/photos/learn-panels.jpg?v=98a80145" alt="Close-up of monocrystalline solar cells on a 450 W half-cut panel" width="1200" height="800" loading="lazy" decoding="async"></div>
+          <span class="learn-tag">Production</span>
+          <h3><a href='/solar-panels-in-winter'>Solar panels in winter</a></h3>
+          <p>Cold-weather output, snow shedding and why a winter array is not as bad as the bills suggest.</p>
+          <p class="article-meta">8 min read · Updated 2026-11-15</p>
+          <a class='link-arrow' href='/solar-panels-in-winter'>Read the guide <span class="icon icon--arrow" aria-hidden="true"></span></a>
+        </article>
+        <article class="article-card fade-in">
+          <div class="learn-image"><img src="img/photos/learn-cost.jpg?v=564a3d64" alt="Rooftop solar array with decorative screen at a residential property" width="1200" height="800" loading="lazy" decoding="async"></div>
+          <span class="learn-tag">Off-grid</span>
+          <h3><a href='/off-grid-solar-cost'>What off-grid solar really costs</a></h3>
+          <p>Where the budget goes when there is no grid to fall back on, and how storage dominates it.</p>
+          <p class="article-meta">9 min read · Updated 2026-11-15</p>
+          <a class='link-arrow' href='/off-grid-solar-cost'>Read the guide <span class="icon icon--arrow" aria-hidden="true"></span></a>
+        </article>
+        <article class="article-card fade-in">
+          <div class="learn-image"><img src="img/photos/learn-net-metering.jpg?v=5dcc8be5" alt="Three-phase bi-directional energy meter used for net metering" width="1200" height="800" loading="lazy" decoding="async"></div>
+          <span class="learn-tag">Batteries</span>
+          <h3><a href='/agm-vs-lifepo4-batteries'>AGM vs LiFePO4</a></h3>
+          <p>Cycles, usable depth, cost per delivered kWh and the four cases where lead-acid still makes sense.</p>
+          <p class="article-meta">14 min read · Updated 2026-11-22</p>
+          <a class='link-arrow' href='/agm-vs-lifepo4-batteries'>Read the guide <span class="icon icon--arrow" aria-hidden="true"></span></a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="footer-logo">
+            <span class="logo-icon"><span class="icon icon--sun" aria-hidden="true"></span></span>
+            SolarKit Central
+          </div>
+          <p>Complete residential and commercial solar kits with manufacturer-backed warranties. Equipment delivered across the USA; freight, duties and sales tax are itemized before you approve an order.</p>
+        </div>
+        <div>
+          <h4>Explore</h4>
+          <ul>
+            <li><a href="/">Home</a></li>
+            <li><a href='/products'>Solar kits</a></li>
+            <li><a href='/shop'>Components</a></li>
+            <li><a href='/compare'>Compare kits</a></li>
+            <li><a href='/learning-center'>Learning centre</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Company</h4>
+          <ul>
+            <li><a href='/about'>About us</a></li>
+            <li><a href='/installation'>Installation</a></li>
+            <li><a href='/commercial'>Commercial solar</a></li>
+            <li><a href='/financing'>Financing &amp; incentives</a></li>
+            <li><a href='/solar-calculator'>Savings calculator</a></li>
+            <li><a href='/testimonials'>Reviews</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Support</h4>
+          <ul>
+            <li><a href='/contact'>Contact us</a></li>
+            <li><a href='/faq'>FAQ</a></li>
+            <li><a href='/track-order'>Track your order</a></li>
+            <li><a href='/service-areas'>Service areas</a></li>
+            <li><a href='/brands'>Brands we stock</a></li>
+            <li><a href='/warranty'>Warranty</a></li>
+            <li><a href='/shipping-returns'>Shipping &amp; returns</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Contact us</h4>
+          <ul class="footer-contact">
+            <li>
+              <span class="contact-icon"><span class="icon icon--pin" aria-hidden="true"></span></span>
+              <span>4700 W Braker Lane, Suite 210<br>Austin, TX 78759</span>
+            </li>
+            <li>
+              <span class="contact-icon"><span class="icon icon--phone" aria-hidden="true"></span></span>
+              <span>Coming soon</span>
+            </li>
+            <li>
+              <span class="contact-icon"><span class="icon icon--mail" aria-hidden="true"></span></span>
+              <span>sales@solarkitcentral.com</span>
+            </li>
+            <li>
+              <span class="contact-icon"><span class="icon icon--clock" aria-hidden="true"></span></span>
+              <span>Mon–Fri: 8am–6pm CST<br>Sat: 9am–1pm CST</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 SolarKit Central LLC. All rights reserved.</p>
+        <div class="footer-bottom-links">
+          <a href='/privacy'>Privacy policy</a>
+          <a href='/terms'>Terms of sale</a>
+          <a href="sitemap.xml">Sitemap</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/analytics.js?v=2026-11-21" defer></script>
+  <script src="js/main.js?v=2026-11-21" defer></script>
+  <script src="js/quote-basket.js?v=2026-11-21" defer></script>
+
+</body>
+</html>

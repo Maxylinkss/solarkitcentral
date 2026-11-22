@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-labelledby="t d">
+  <title id="t">Off-grid system cost versus the cost of running a power line</title>
+  <desc id="d">Line chart comparing a 27,900 dollar off-grid system with utility line extensions at 15,000, 25,000 and 50,000 dollars per mile; the lines cross at 1.9, 1.1 and 0.56 miles.</desc>
+  <rect width="1200" height="675" fill="#ffffff"/>
+  <text x="64" y="62" font-family="Fraunces, Georgia, serif" font-size="30" font-weight="600" fill="#0A2A21">Off-grid versus a new power line</text>
+  <text x="64" y="94" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="16" fill="#5b6f68">Off-grid system: $27,900 flat. Line: priced per mile</text>
+  <line x1="110" y1="545" x2="1100" y2="545" stroke="#dfe6e3" stroke-width="1"/>
+  <text x="96" y="550" text-anchor="end" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#5b6f68">$0</text><line x1="110" y1="420" x2="1100" y2="420" stroke="#dfe6e3" stroke-width="1"/>
+  <text x="96" y="425" text-anchor="end" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#5b6f68">$30k</text><line x1="110" y1="295" x2="1100" y2="295" stroke="#dfe6e3" stroke-width="1"/>
+  <text x="96" y="300" text-anchor="end" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#5b6f68">$60k</text><line x1="110" y1="170" x2="1100" y2="170" stroke="#dfe6e3" stroke-width="1"/>
+  <text x="96" y="175" text-anchor="end" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#5b6f68">$90k</text><text x="110" y="573" text-anchor="middle" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#5b6f68">0 mi</text><text x="440" y="573" text-anchor="middle" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#5b6f68">1 mi</text><text x="770" y="573" text-anchor="middle" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#5b6f68">2 mi</text><text x="1100" y="573" text-anchor="middle" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#5b6f68">3 mi</text>
+  <line x1="110" y1="428.75" x2="1100" y2="428.75" stroke="#1a936f" stroke-width="4" stroke-dasharray="10 6"/>
+  <line x1="110" y1="545" x2="1100" y2="357.5" stroke="#b9c7c1" stroke-width="4"/>
+  <circle cx="723.8000000000001" cy="428.75" r="7" fill="#b9c7c1"/>
+  <line x1="110" y1="545" x2="1100" y2="232.5" stroke="#2f6f8f" stroke-width="4"/>
+  <circle cx="478.28000000000003" cy="428.75" r="7" fill="#2f6f8f"/>
+  <line x1="110" y1="545" x2="1100" y2="-80" stroke="#E8A500" stroke-width="4"/>
+  <circle cx="294.14" cy="428.75" r="7" fill="#E8A500"/>
+  <rect x="860" y="79" width="14" height="14" rx="2" fill="#b9c7c1"/>
+  <text x="882" y="91" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="14" fill="#0A2A21">$15k/mile</text>
+  <rect x="860" y="103" width="14" height="14" rx="2" fill="#2f6f8f"/>
+  <text x="882" y="115" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="14" fill="#0A2A21">$25k/mile</text>
+  <rect x="860" y="127" width="14" height="14" rx="2" fill="#E8A500"/>
+  <text x="882" y="139" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="14" fill="#0A2A21">$50k/mile</text>
+  <rect x="860" y="151" width="14" height="14" rx="2" fill="#1a936f"/>
+  <text x="882" y="163" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="14" fill="#0A2A21">Off-grid</text>
+  <text x="600" y="600" text-anchor="middle" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#5b6f68">Crossover: 1.9 miles at $15k/mile, 1.1 at $25k, 0.56 at $50k</text>
+  <text x="64" y="640" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#5b6f68">Published rural extension costs run $15,000–$85,000 per mile. Monthly service charges push the crossover closer still.</text>
+</svg>

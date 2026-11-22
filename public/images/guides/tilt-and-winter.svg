@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-labelledby="t d">
+  <title id="t">December yield by panel tilt at 40 degrees north</title>
+  <desc id="d">Bar chart of December solar yield relative to the best winter tilt: 62 percent flat, 78 at 15 degrees, 92 at 30, 100 at 45 and 96 at 60 degrees.</desc>
+  <rect width="1200" height="675" fill="#ffffff"/>
+  <text x="64" y="62" font-family="Fraunces, Georgia, serif" font-size="30" font-weight="600" fill="#0A2A21">Steeper tilt recovers winter output</text>
+  <text x="64" y="94" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="16" fill="#5b6f68">December yield at 40°N, relative to the best winter angle</text>
+  <line x1="78" y1="540" x2="1136" y2="540" stroke="#dfe6e3" stroke-width="1"/>
+  <text x="64" y="545" text-anchor="end" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="14" fill="#5b6f68"></text><line x1="78" y1="467" x2="1136" y2="467" stroke="#dfe6e3" stroke-width="1"/>
+  <text x="64" y="472" text-anchor="end" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="14" fill="#5b6f68">22%</text><line x1="78" y1="394" x2="1136" y2="394" stroke="#dfe6e3" stroke-width="1"/>
+  <text x="64" y="399" text-anchor="end" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="14" fill="#5b6f68">44%</text><line x1="78" y1="321" x2="1136" y2="321" stroke="#dfe6e3" stroke-width="1"/>
+  <text x="64" y="326" text-anchor="end" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="14" fill="#5b6f68">66%</text><line x1="78" y1="248" x2="1136" y2="248" stroke="#dfe6e3" stroke-width="1"/>
+  <text x="64" y="253" text-anchor="end" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="14" fill="#5b6f68">88%</text><line x1="78" y1="175" x2="1136" y2="175" stroke="#dfe6e3" stroke-width="1"/>
+  <text x="64" y="180" text-anchor="end" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="14" fill="#5b6f68">110%</text>
+  <rect x="165" y="334.27272727272725" width="120" height="205.72727272727272" rx="3" fill="#1a936f"/>
+  <text x="225" y="320.27272727272725" text-anchor="middle" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#0A2A21">62%</text>
+  <text x="225" y="570" text-anchor="middle" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="15" fill="#0A2A21">0°</text><rect x="355" y="281.1818181818182" width="120" height="258.8181818181818" rx="3" fill="#1a936f"/>
+  <text x="415" y="267.1818181818182" text-anchor="middle" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#0A2A21">78%</text>
+  <text x="415" y="570" text-anchor="middle" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="15" fill="#0A2A21">15°</text><rect x="545" y="234.72727272727275" width="120" height="305.27272727272725" rx="3" fill="#1a936f"/>
+  <text x="605" y="220.72727272727275" text-anchor="middle" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#0A2A21">92%</text>
+  <text x="605" y="570" text-anchor="middle" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="15" fill="#0A2A21">30°</text><rect x="735" y="208.1818181818182" width="120" height="331.8181818181818" rx="3" fill="#E8A500"/>
+  <text x="795" y="194.1818181818182" text-anchor="middle" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#0A2A21">100%</text>
+  <text x="795" y="570" text-anchor="middle" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="15" fill="#0A2A21">45°</text><rect x="925" y="221.45454545454544" width="120" height="318.54545454545456" rx="3" fill="#1a936f"/>
+  <text x="985" y="207.45454545454544" text-anchor="middle" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#0A2A21">96%</text>
+  <text x="985" y="570" text-anchor="middle" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="15" fill="#0A2A21">60°</text>
+  <text x="600" y="606" text-anchor="middle" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#5b6f68">A 45° array also sheds snow faster. Summer output falls slightly; the annual total barely moves.</text>
+</svg>

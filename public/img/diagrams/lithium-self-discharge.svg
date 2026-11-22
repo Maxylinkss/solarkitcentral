@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 400" width="760" height="400" role="img" aria-labelledby="title desc">
+  <title id="title">Self-discharge rates by battery chemistry</title>
+  <desc id="desc">Bar chart of monthly self-discharge. Lithium iron phosphate loses about 2 to 3 percent a month, flooded lead-acid about 5 to 10 percent, and AGM around 3 percent. A lithium pack therefore holds a charge far longer in storage.</desc>
+  <rect width="760" height="400" fill="#FFFFFF"/>
+  <text x="40" y="36" font-family="Inter, Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#0C1A15">How fast each chemistry drains itself with nothing connected</text>
+  <text x="40" y="58" font-family="Inter, Helvetica, Arial, sans-serif" font-size="12" fill="#8CA394">Self-discharge per month at room temperature</text>
+
+  <line x1="200" y1="90" x2="200" y2="280" stroke="#E1DACB" stroke-width="1"/>
+
+  <g font-family="Inter, Helvetica, Arial, sans-serif" font-size="13">
+    <text x="40" y="118" font-weight="600" fill="#0C1A15">LiFePO4</text>
+    <rect x="200" y="100" width="60" height="24" rx="2" fill="#2F6B52"/>
+    <text x="272" y="117" font-size="12" fill="#0C1A15">2–3%</text>
+
+    <text x="40" y="178" font-weight="600" fill="#0C1A15">AGM / gel</text>
+    <rect x="200" y="160" width="80" height="24" rx="2" fill="#2F6B52"/>
+    <text x="292" y="177" font-size="12" fill="#0C1A15">≈3%</text>
+
+    <text x="40" y="238" font-weight="600" fill="#0C1A15">Flooded</text>
+    <rect x="200" y="220" width="220" height="24" rx="2" fill="#F0B23C"/>
+    <text x="432" y="237" font-size="12" fill="#0C1A15">5–10%</text>
+  </g>
+
+  <line x1="200" y1="280" x2="700" y2="280" stroke="#E1DACB" stroke-width="1"/>
+  <g font-family="Inter, Helvetica, Arial, sans-serif" font-size="11" fill="#8CA394">
+    <text x="196" y="298">0%</text>
+    <text x="396" y="298">5%</text>
+    <text x="576" y="298">10%</text>
+  </g>
+
+  <text x="40" y="342" font-family="Inter, Helvetica, Arial, sans-serif" font-size="11" fill="#8CA394">Self-discharge is not the enemy in storage — state of charge and heat are. A pack at 50% losing 2% a month</text>
+  <text x="40" y="362" font-family="Inter, Helvetica, Arial, sans-serif" font-size="11" fill="#8CA394">will still hold useful energy after two years, but a BMS draws a small parasitic load of its own.</text>
+  <text x="40" y="382" font-family="Inter, Helvetica, Arial, sans-serif" font-size="11" fill="#8CA394">Check voltage every three months and top up if it falls below about 20% state of charge.</text>
+</svg>

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-labelledby="t d">
+  <title id="t">Array size needed to make 20 kWh a day in December</title>
+  <desc id="d">Horizontal bar chart of the array size required in ten US cities to produce 20 kilowatt-hours per day in December, from 5.3 kilowatts in Phoenix to 15.4 kilowatts in Seattle.</desc>
+  <rect width="1200" height="675" fill="#ffffff"/>
+  <text x="64" y="62" font-family="Fraunces, Georgia, serif" font-size="30" font-weight="600" fill="#0A2A21">Same load, ten winters</text>
+  <text x="64" y="94" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="16" fill="#5b6f68">Array needed for 20 kWh a day in December, off-grid</text>
+  <text x="290" y="170" text-anchor="end" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="15" fill="#0A2A21">Seattle, WA</text>
+  <rect x="305" y="152" width="724.7058823529412" height="26" rx="3" fill="#E8A500"/>
+  <text x="1041.7058823529412" y="171" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#0A2A21">15.4 kW</text><text x="290" y="213" text-anchor="end" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="15" fill="#0A2A21">Minneapolis, MN</text>
+  <rect x="305" y="195" width="494.11764705882354" height="26" rx="3" fill="#1a936f"/>
+  <text x="811.1176470588235" y="214" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#0A2A21">10.5 kW</text><text x="290" y="256" text-anchor="end" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="15" fill="#0A2A21">Chicago, IL</text>
+  <rect x="305" y="238" width="470.5882352941177" height="26" rx="3" fill="#1a936f"/>
+  <text x="787.5882352941177" y="257" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#0A2A21">10 kW</text><text x="290" y="299" text-anchor="end" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="15" fill="#0A2A21">Boston, MA</text>
+  <rect x="305" y="281" width="447.05882352941177" height="26" rx="3" fill="#1a936f"/>
+  <text x="764.0588235294117" y="300" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#0A2A21">9.5 kW</text><text x="290" y="342" text-anchor="end" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="15" fill="#0A2A21">New York, NY</text>
+  <rect x="305" y="324" width="390.5882352941177" height="26" rx="3" fill="#1a936f"/>
+  <text x="707.5882352941177" y="343" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#0A2A21">8.3 kW</text><text x="290" y="385" text-anchor="end" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="15" fill="#0A2A21">Atlanta, GA</text>
+  <rect x="305" y="367" width="324.70588235294116" height="26" rx="3" fill="#1a936f"/>
+  <text x="641.7058823529412" y="386" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#0A2A21">6.9 kW</text><text x="290" y="428" text-anchor="end" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="15" fill="#0A2A21">Austin, TX</text>
+  <rect x="305" y="410" width="315.29411764705884" height="26" rx="3" fill="#1a936f"/>
+  <text x="632.2941176470588" y="429" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#0A2A21">6.7 kW</text><text x="290" y="471" text-anchor="end" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="15" fill="#0A2A21">Denver, CO</text>
+  <rect x="305" y="453" width="305.88235294117646" height="26" rx="3" fill="#1a936f"/>
+  <text x="622.8823529411765" y="472" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#0A2A21">6.5 kW</text><text x="290" y="514" text-anchor="end" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="15" fill="#0A2A21">Los Angeles, CA</text>
+  <rect x="305" y="496" width="263.52941176470586" height="26" rx="3" fill="#1a936f"/>
+  <text x="580.5294117647059" y="515" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#0A2A21">5.6 kW</text><text x="290" y="557" text-anchor="end" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="15" fill="#0A2A21">Phoenix, AZ</text>
+  <rect x="305" y="539" width="249.41176470588235" height="26" rx="3" fill="#1a936f"/>
+  <text x="566.4117647058823" y="558" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#0A2A21">5.3 kW</text>
+  <text x="305" y="610" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#5b6f68">In June the same load needs 3.4–4.9 kW. Winter sets the size, not the annual average.</text>
+</svg>

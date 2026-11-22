@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-labelledby="t d">
+  <title id="t">Solar panel output over 25 years</title>
+  <desc id="d">Line chart of panel output from 100 percent in year one to 87.4 percent in year 25, based on a 0.55 percent annual degradation rate.</desc>
+  <rect width="1200" height="675" fill="#ffffff"/>
+  <text x="64" y="62" font-family="Fraunces, Georgia, serif" font-size="30" font-weight="600" fill="#0A2A21">Output over 25 years</text>
+  <text x="64" y="94" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="16" fill="#5b6f68">At 0.55% a year, a 25-year-old array still makes about 87% of its first-year output</text>
+  <line x1="100" y1="540" x2="1100" y2="540" stroke="#dfe6e3" stroke-width="1"/>
+  <text x="86" y="545" text-anchor="end" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#5b6f68">70%</text><line x1="100" y1="483.3333333333333" x2="1100" y2="483.3333333333333" stroke="#dfe6e3" stroke-width="1"/>
+  <text x="86" y="488.3333333333333" text-anchor="end" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#5b6f68">75%</text><line x1="100" y1="426.6666666666667" x2="1100" y2="426.6666666666667" stroke="#dfe6e3" stroke-width="1"/>
+  <text x="86" y="431.6666666666667" text-anchor="end" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#5b6f68">80%</text><line x1="100" y1="370" x2="1100" y2="370" stroke="#dfe6e3" stroke-width="1"/>
+  <text x="86" y="375" text-anchor="end" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#5b6f68">85%</text><line x1="100" y1="313.33333333333337" x2="1100" y2="313.33333333333337" stroke="#dfe6e3" stroke-width="1"/>
+  <text x="86" y="318.33333333333337" text-anchor="end" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#5b6f68">90%</text><line x1="100" y1="256.6666666666667" x2="1100" y2="256.6666666666667" stroke="#dfe6e3" stroke-width="1"/>
+  <text x="86" y="261.6666666666667" text-anchor="end" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#5b6f68">95%</text><line x1="100" y1="200" x2="1100" y2="200" stroke="#dfe6e3" stroke-width="1"/>
+  <text x="86" y="205" text-anchor="end" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#5b6f68">100%</text><text x="100" y="568" text-anchor="middle" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#5b6f68">Year 1</text><text x="266.66666666666663" y="568" text-anchor="middle" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#5b6f68">Year 5</text><text x="475" y="568" text-anchor="middle" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#5b6f68">Year 10</text><text x="683.3333333333334" y="568" text-anchor="middle" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#5b6f68">Year 15</text><text x="891.6666666666666" y="568" text-anchor="middle" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#5b6f68">Year 20</text><text x="1100" y="568" text-anchor="middle" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#5b6f68">Year 25</text>
+  <polyline points="100.0,200.0 266.7,220.4 475.0,247.6 683.3,274.8 891.7,302.0 1100.0,342.8" fill="none" stroke="#1a936f" stroke-width="4"/>
+  <circle cx="100" cy="200" r="6" fill="#E8A500"/>
+  <text x="100" y="182" text-anchor="middle" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#0A2A21">100%</text>
+  <text x="100" y="532" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#5b6f68"></text>
+  <circle cx="266.66666666666663" cy="220.39999999999992" r="6" fill="#E8A500"/>
+  <text x="266.66666666666663" y="202.39999999999992" text-anchor="middle" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#0A2A21">98.2%</text>
+  <text x="266.66666666666663" y="532" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#5b6f68"></text>
+  <circle cx="475" cy="247.60000000000008" r="6" fill="#E8A500"/>
+  <text x="475" y="229.60000000000008" text-anchor="middle" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#0A2A21">95.8%</text>
+  <text x="475" y="532" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#5b6f68"></text>
+  <circle cx="683.3333333333334" cy="274.79999999999995" r="6" fill="#E8A500"/>
+  <text x="683.3333333333334" y="256.79999999999995" text-anchor="middle" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#0A2A21">93.4%</text>
+  <text x="683.3333333333334" y="532" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#5b6f68"></text>
+  <circle cx="891.6666666666666" cy="302" r="6" fill="#E8A500"/>
+  <text x="891.6666666666666" y="284" text-anchor="middle" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#0A2A21">91%</text>
+  <text x="891.6666666666666" y="532" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#5b6f68"></text>
+  <circle cx="1100" cy="342.79999999999995" r="6" fill="#E8A500"/>
+  <text x="1100" y="324.79999999999995" text-anchor="middle" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#0A2A21">87.4%</text>
+  <text x="1100" y="532" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#5b6f68"></text>
+  <text x="64" y="640" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#5b6f68">Jinko Tiger Neo warranty: 1% first-year degradation, then 0.4% a year, 87.4% at year 30. This chart uses the slightly worse 0.55% figure.</text>
+</svg>

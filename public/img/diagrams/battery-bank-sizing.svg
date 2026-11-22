@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 640" width="760" height="640" role="img" aria-labelledby="title desc">
+  <title id="title">Five steps to size a solar battery bank</title>
+  <desc id="desc">Flowchart of five steps: daily energy use, days of autonomy, usable kilowatt-hours needed, divide by depth of discharge, then divide by round-trip efficiency to get nameplate bank size.</desc>
+  <rect width="760" height="640" fill="#FFFFFF"/>
+  <text x="30" y="34" font-family="Inter, Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#0C1A15">Sizing a battery bank, in five steps</text>
+  <g font-family="Inter, Helvetica, Arial, sans-serif">
+    <rect x="60" y="56" width="640" height="82" rx="14" fill="#F7F4ED" stroke="#E1DACB"/>
+    <rect x="60" y="56" width="6" height="82" rx="3" fill="#2F6B52"/>
+    <text x="88" y="86" font-size="14" font-weight="600" fill="#0C1A15">1. Daily energy use in kWh</text>
+    <text x="88" y="110" font-size="12.5" fill="#55655D">Add the watts of everything you want to run, multiply by hours used, divide by 1,000.</text>
+    <rect x="60" y="164" width="640" height="82" rx="14" fill="#F7F4ED" stroke="#E1DACB"/>
+    <rect x="60" y="164" width="6" height="82" rx="3" fill="#2F6B52"/>
+    <text x="88" y="194" font-size="14" font-weight="600" fill="#0C1A15">2. Days of autonomy</text>
+    <text x="88" y="218" font-size="12.5" fill="#55655D">Backup only: 1 to 2 days. Off-grid: size for 3 to 5 days of bad winter weather.</text>
+    <rect x="60" y="272" width="640" height="82" rx="14" fill="#F7F4ED" stroke="#E1DACB"/>
+    <rect x="60" y="272" width="6" height="82" rx="3" fill="#2F6B52"/>
+    <text x="88" y="302" font-size="14" font-weight="600" fill="#0C1A15">3. Usable kWh required</text>
+    <text x="88" y="326" font-size="12.5" fill="#55655D">Daily kWh multiplied by days of autonomy. This is energy you must be able to draw.</text>
+    <rect x="60" y="380" width="640" height="82" rx="14" fill="#F7F4ED" stroke="#E1DACB"/>
+    <rect x="60" y="380" width="6" height="82" rx="3" fill="#2F6B52"/>
+    <text x="88" y="410" font-size="14" font-weight="600" fill="#0C1A15">4. Divide by depth of discharge</text>
+    <text x="88" y="434" font-size="12.5" fill="#55655D">Divide by 0.9 for LFP, 0.8 for NMC, 0.5 for lead-acid. That gives nameplate kWh.</text>
+    <rect x="60" y="488" width="640" height="82" rx="14" fill="#0A2A21"/>
+    <rect x="60" y="488" width="6" height="82" rx="3" fill="#F0B23C"/>
+    <text x="88" y="518" font-size="14" font-weight="600" fill="#FFFFFF">5. Add round-trip losses, then round up</text>
+    <text x="88" y="542" font-size="12.5" fill="#FBEFD6">Divide by 0.9 efficiency. Add 10 percent if you expect cold winters. Buy whole units.</text>
+  </g>
+  <g stroke="#2F6B52" stroke-width="2" fill="none">
+    <line x1="380" y1="138" x2="380" y2="160"/>
+    <line x1="380" y1="246" x2="380" y2="268"/>
+    <line x1="380" y1="354" x2="380" y2="376"/>
+    <line x1="380" y1="462" x2="380" y2="484"/>
+  </g>
+  <g fill="#2F6B52">
+    <polygon points="380,164 375,153 385,153"/>
+    <polygon points="380,272 375,261 385,261"/>
+    <polygon points="380,380 375,369 385,369"/>
+    <polygon points="380,488 375,477 385,477"/>
+  </g>
+  <text x="30" y="606" font-family="Inter, Helvetica, Arial, sans-serif" font-size="11" fill="#8CA394">Worked example: 12 kWh a day, 2 days autonomy, LFP. 12 x 2 = 24, divide by 0.9 = 26.7, divide by 0.9 = 29.6, so a 30 kWh bank.</text>
+</svg>

@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 460" width="780" height="460" role="img" aria-labelledby="title desc">
+  <title id="title">Two parallel strings of four batteries on a 48 volt bank</title>
+  <desc id="desc">Diagram of eight 12 volt batteries arranged as two strings of four in series, then paralleled onto a common busbar. Each string has its own fuse, and the positive and negative take-offs are at opposite ends of the busbar so resistance is balanced.</desc>
+  <rect width="780" height="460" fill="#FFFFFF"/>
+  <text x="40" y="34" font-family="Inter, Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#0C1A15">Eight blocks, two strings, one 48 V bank</text>
+  <text x="40" y="56" font-family="Inter, Helvetica, Arial, sans-serif" font-size="12" fill="#8CA394">4.8 kWh per string, 9.6 kWh total, each string fused separately</text>
+
+  <g font-family="Inter, Helvetica, Arial, sans-serif" font-size="11" font-weight="600" fill="#8CA394">
+    <text x="40" y="96">STRING A</text>
+    <text x="40" y="256">STRING B</text>
+  </g>
+
+  <g font-family="Inter, Helvetica, Arial, sans-serif">
+    <rect x="40" y="108" width="96" height="56" rx="3" fill="#F7F4ED" stroke="#2F6B52" stroke-width="2"/>
+    <rect x="156" y="108" width="96" height="56" rx="3" fill="#F7F4ED" stroke="#2F6B52" stroke-width="2"/>
+    <rect x="272" y="108" width="96" height="56" rx="3" fill="#F7F4ED" stroke="#2F6B52" stroke-width="2"/>
+    <rect x="388" y="108" width="96" height="56" rx="3" fill="#F7F4ED" stroke="#2F6B52" stroke-width="2"/>
+    <text x="88" y="142" text-anchor="middle" font-size="11" fill="#0C1A15">12 V</text>
+    <text x="204" y="142" text-anchor="middle" font-size="11" fill="#0C1A15">12 V</text>
+    <text x="320" y="142" text-anchor="middle" font-size="11" fill="#0C1A15">12 V</text>
+    <text x="436" y="142" text-anchor="middle" font-size="11" fill="#0C1A15">12 V</text>
+
+    <rect x="40" y="268" width="96" height="56" rx="3" fill="#F7F4ED" stroke="#2F6B52" stroke-width="2"/>
+    <rect x="156" y="268" width="96" height="56" rx="3" fill="#F7F4ED" stroke="#2F6B52" stroke-width="2"/>
+    <rect x="272" y="268" width="96" height="56" rx="3" fill="#F7F4ED" stroke="#2F6B52" stroke-width="2"/>
+    <rect x="388" y="268" width="96" height="56" rx="3" fill="#F7F4ED" stroke="#2F6B52" stroke-width="2"/>
+    <text x="88" y="302" text-anchor="middle" font-size="11" fill="#0C1A15">12 V</text>
+    <text x="204" y="302" text-anchor="middle" font-size="11" fill="#0C1A15">12 V</text>
+    <text x="320" y="302" text-anchor="middle" font-size="11" fill="#0C1A15">12 V</text>
+    <text x="436" y="302" text-anchor="middle" font-size="11" fill="#0C1A15">12 V</text>
+  </g>
+
+  <g stroke="#F0B23C" stroke-width="3">
+    <line x1="136" y1="136" x2="156" y2="136"/>
+    <line x1="252" y1="136" x2="272" y2="136"/>
+    <line x1="368" y1="136" x2="388" y2="136"/>
+    <line x1="136" y1="296" x2="156" y2="296"/>
+    <line x1="252" y1="296" x2="272" y2="296"/>
+    <line x1="368" y1="296" x2="388" y2="296"/>
+  </g>
+
+  <g stroke="#2F6B52" stroke-width="3">
+    <line x1="484" y1="136" x2="520" y2="136"/>
+    <line x1="484" y1="296" x2="520" y2="296"/>
+  </g>
+
+  <g font-family="Inter, Helvetica, Arial, sans-serif" font-size="10" fill="#B4472F">
+    <rect x="512" y="120" width="18" height="32" rx="2" fill="#B4472F"/>
+    <rect x="512" y="280" width="18" height="32" rx="2" fill="#B4472F"/>
+  </g>
+  <text x="540" y="118" font-family="Inter, Helvetica, Arial, sans-serif" font-size="10" fill="#8CA394">class T fuse per string</text>
+
+  <line x1="540" y1="86" x2="540" y2="330" stroke="#0A2A21" stroke-width="4"/>
+  <g font-family="Inter, Helvetica, Arial, sans-serif" font-size="10" fill="#0C1A15">
+    <text x="552" y="80">busbar</text>
+    <text x="552" y="352">positive take-off</text>
+  </g>
+
+  <line x1="600" y1="86" x2="600" y2="330" stroke="#0A2A21" stroke-width="4"/>
+  <g font-family="Inter, Helvetica, Arial, sans-serif" font-size="10" fill="#0C1A15">
+    <text x="612" y="80">busbar</text>
+    <text x="612" y="352">negative take-off</text>
+  </g>
+
+  <rect x="40" y="382" width="700" height="58" rx="3" fill="#F7F4ED" stroke="#E1DACB"/>
+  <text x="58" y="406" font-family="Inter, Helvetica, Arial, sans-serif" font-size="11" font-weight="600" fill="#0C1A15">Take the positive from one end and the negative from the other.</text>
+  <text x="58" y="424" font-family="Inter, Helvetica, Arial, sans-serif" font-size="11" fill="#8CA394">Both from the same end and the nearest string works harder; matched cable lengths keep the strings sharing current evenly.</text>
+</svg>

@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 420" width="760" height="420" role="img" aria-labelledby="title desc">
+  <title id="title">Where a cabin's daily energy goes</title>
+  <desc id="desc">Bar chart of typical cabin loads: a compressor fridge at 0.7 kilowatt-hours a day, a well pump at 0.6, lighting at 0.3, devices at 0.3 and inverter standby at 0.2, totalling about 2.1 kilowatt-hours.</desc>
+  <rect width="760" height="420" fill="#FFFFFF"/>
+  <text x="40" y="34" font-family="Inter, Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#0C1A15">A realistic occupied cabin day</text>
+  <text x="40" y="56" font-family="Inter, Helvetica, Arial, sans-serif" font-size="12" fill="#8CA394">About 2.1 kWh before any heating, which is why heating is a propane question</text>
+
+  <line x1="250" y1="84" x2="250" y2="292" stroke="#E1DACB" stroke-width="1"/>
+
+  <g font-family="Inter, Helvetica, Arial, sans-serif" font-size="12">
+    <text x="40" y="112" fill="#0C1A15">12 V compressor fridge</text>
+    <rect x="250" y="96" width="245" height="24" rx="2" fill="#2F6B52"/>
+    <text x="505" y="113" font-size="11" font-weight="600" fill="#0C1A15">0.7 kWh</text>
+
+    <text x="40" y="158" fill="#0C1A15">Well pump</text>
+    <rect x="250" y="142" width="210" height="24" rx="2" fill="#2F6B52"/>
+    <text x="470" y="159" font-size="11" font-weight="600" fill="#0C1A15">0.6 kWh</text>
+
+    <text x="40" y="204" fill="#0C1A15">LED lighting</text>
+    <rect x="250" y="188" width="105" height="24" rx="2" fill="#F0B23C"/>
+    <text x="365" y="205" font-size="11" font-weight="600" fill="#0C1A15">0.3 kWh</text>
+
+    <text x="40" y="250" fill="#0C1A15">Phones, laptop, radio</text>
+    <rect x="250" y="234" width="105" height="24" rx="2" fill="#F0B23C"/>
+    <text x="365" y="251" font-size="11" font-weight="600" fill="#0C1A15">0.3 kWh</text>
+
+    <text x="40" y="296" fill="#0C1A15">Inverter standby</text>
+    <rect x="250" y="280" width="70" height="24" rx="2" fill="#8CA394"/>
+    <text x="330" y="297" font-size="11" font-weight="600" fill="#0C1A15">0.2 kWh</text>
+  </g>
+
+  <rect x="40" y="322" width="680" height="46" rx="3" fill="#F7F4ED" stroke="#E1DACB"/>
+  <text x="58" y="350" font-family="Inter, Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#0C1A15">Total ≈ 2.1 kWh a day → 3 days autonomy = 6.3 kWh usable ≈ 7 kWh nameplate</text>
+
+  <text x="40" y="392" font-family="Inter, Helvetica, Arial, sans-serif" font-size="11" fill="#8CA394">Inverter standby is small per hour and noticeable over a month; a switch that disconnects it when the cabin is empty is worth fitting.</text>
+  <text x="40" y="410" font-family="Inter, Helvetica, Arial, sans-serif" font-size="11" fill="#8CA394">Any electric space heating multiplies this list by five or more. Use propane for heat and size the bank for everything else.</text>
+</svg>

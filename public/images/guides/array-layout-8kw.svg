@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-labelledby="t d">
+  <title id="t">Layout of a 16 panel, 8kW array on a roof plane</title>
+  <desc id="d">Schematic of sixteen 500 watt panels arranged in four rows of four, with the 3 foot fire setback and walkway marked around a 22 by 22 foot roof plane.</desc>
+  <rect width="1200" height="675" fill="#ffffff"/>
+  <text x="64" y="62" font-family="Fraunces, Georgia, serif" font-size="30" font-weight="600" fill="#0A2A21">What 16 panels look like up there</text>
+  <text x="64" y="94" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="16" fill="#5b6f68">8kW on a 22 x 22 ft plane — 4 rows of 4, with the setback that eats the rest</text>
+  <text x="64" y="150" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="15" fill="#5b6f68">Roof plane: 22 x 22 ft (484 sq ft), dashed line = 3 ft setback</text>
+  <rect x="240" y="162" width="724" height="432" fill="none" stroke="#5b6f68" stroke-width="2" stroke-dasharray="8 6"/>
+  <rect x="302" y="196" width="148" height="84" rx="3" fill="#1c4a6e" stroke="#0e2c44" stroke-width="2"/>
+  <line x1="302" y1="224" x2="450" y2="224" stroke="#2f6f9e" stroke-width="1"/>
+  <line x1="302" y1="252" x2="450" y2="252" stroke="#2f6f9e" stroke-width="1"/>
+  <line x1="376" y1="196" x2="376" y2="280" stroke="#2f6f9e" stroke-width="1"/><rect x="464" y="196" width="148" height="84" rx="3" fill="#1c4a6e" stroke="#0e2c44" stroke-width="2"/>
+  <line x1="464" y1="224" x2="612" y2="224" stroke="#2f6f9e" stroke-width="1"/>
+  <line x1="464" y1="252" x2="612" y2="252" stroke="#2f6f9e" stroke-width="1"/>
+  <line x1="538" y1="196" x2="538" y2="280" stroke="#2f6f9e" stroke-width="1"/><rect x="626" y="196" width="148" height="84" rx="3" fill="#1c4a6e" stroke="#0e2c44" stroke-width="2"/>
+  <line x1="626" y1="224" x2="774" y2="224" stroke="#2f6f9e" stroke-width="1"/>
+  <line x1="626" y1="252" x2="774" y2="252" stroke="#2f6f9e" stroke-width="1"/>
+  <line x1="700" y1="196" x2="700" y2="280" stroke="#2f6f9e" stroke-width="1"/><rect x="788" y="196" width="148" height="84" rx="3" fill="#1c4a6e" stroke="#0e2c44" stroke-width="2"/>
+  <line x1="788" y1="224" x2="936" y2="224" stroke="#2f6f9e" stroke-width="1"/>
+  <line x1="788" y1="252" x2="936" y2="252" stroke="#2f6f9e" stroke-width="1"/>
+  <line x1="862" y1="196" x2="862" y2="280" stroke="#2f6f9e" stroke-width="1"/><rect x="302" y="292" width="148" height="84" rx="3" fill="#1c4a6e" stroke="#0e2c44" stroke-width="2"/>
+  <line x1="302" y1="320" x2="450" y2="320" stroke="#2f6f9e" stroke-width="1"/>
+  <line x1="302" y1="348" x2="450" y2="348" stroke="#2f6f9e" stroke-width="1"/>
+  <line x1="376" y1="292" x2="376" y2="376" stroke="#2f6f9e" stroke-width="1"/><rect x="464" y="292" width="148" height="84" rx="3" fill="#1c4a6e" stroke="#0e2c44" stroke-width="2"/>
+  <line x1="464" y1="320" x2="612" y2="320" stroke="#2f6f9e" stroke-width="1"/>
+  <line x1="464" y1="348" x2="612" y2="348" stroke="#2f6f9e" stroke-width="1"/>
+  <line x1="538" y1="292" x2="538" y2="376" stroke="#2f6f9e" stroke-width="1"/><rect x="626" y="292" width="148" height="84" rx="3" fill="#1c4a6e" stroke="#0e2c44" stroke-width="2"/>
+  <line x1="626" y1="320" x2="774" y2="320" stroke="#2f6f9e" stroke-width="1"/>
+  <line x1="626" y1="348" x2="774" y2="348" stroke="#2f6f9e" stroke-width="1"/>
+  <line x1="700" y1="292" x2="700" y2="376" stroke="#2f6f9e" stroke-width="1"/><rect x="788" y="292" width="148" height="84" rx="3" fill="#1c4a6e" stroke="#0e2c44" stroke-width="2"/>
+  <line x1="788" y1="320" x2="936" y2="320" stroke="#2f6f9e" stroke-width="1"/>
+  <line x1="788" y1="348" x2="936" y2="348" stroke="#2f6f9e" stroke-width="1"/>
+  <line x1="862" y1="292" x2="862" y2="376" stroke="#2f6f9e" stroke-width="1"/><rect x="302" y="388" width="148" height="84" rx="3" fill="#1c4a6e" stroke="#0e2c44" stroke-width="2"/>
+  <line x1="302" y1="416" x2="450" y2="416" stroke="#2f6f9e" stroke-width="1"/>
+  <line x1="302" y1="444" x2="450" y2="444" stroke="#2f6f9e" stroke-width="1"/>
+  <line x1="376" y1="388" x2="376" y2="472" stroke="#2f6f9e" stroke-width="1"/><rect x="464" y="388" width="148" height="84" rx="3" fill="#1c4a6e" stroke="#0e2c44" stroke-width="2"/>
+  <line x1="464" y1="416" x2="612" y2="416" stroke="#2f6f9e" stroke-width="1"/>
+  <line x1="464" y1="444" x2="612" y2="444" stroke="#2f6f9e" stroke-width="1"/>
+  <line x1="538" y1="388" x2="538" y2="472" stroke="#2f6f9e" stroke-width="1"/><rect x="626" y="388" width="148" height="84" rx="3" fill="#1c4a6e" stroke="#0e2c44" stroke-width="2"/>
+  <line x1="626" y1="416" x2="774" y2="416" stroke="#2f6f9e" stroke-width="1"/>
+  <line x1="626" y1="444" x2="774" y2="444" stroke="#2f6f9e" stroke-width="1"/>
+  <line x1="700" y1="388" x2="700" y2="472" stroke="#2f6f9e" stroke-width="1"/><rect x="788" y="388" width="148" height="84" rx="3" fill="#1c4a6e" stroke="#0e2c44" stroke-width="2"/>
+  <line x1="788" y1="416" x2="936" y2="416" stroke="#2f6f9e" stroke-width="1"/>
+  <line x1="788" y1="444" x2="936" y2="444" stroke="#2f6f9e" stroke-width="1"/>
+  <line x1="862" y1="388" x2="862" y2="472" stroke="#2f6f9e" stroke-width="1"/><rect x="302" y="484" width="148" height="84" rx="3" fill="#1c4a6e" stroke="#0e2c44" stroke-width="2"/>
+  <line x1="302" y1="512" x2="450" y2="512" stroke="#2f6f9e" stroke-width="1"/>
+  <line x1="302" y1="540" x2="450" y2="540" stroke="#2f6f9e" stroke-width="1"/>
+  <line x1="376" y1="484" x2="376" y2="568" stroke="#2f6f9e" stroke-width="1"/><rect x="464" y="484" width="148" height="84" rx="3" fill="#1c4a6e" stroke="#0e2c44" stroke-width="2"/>
+  <line x1="464" y1="512" x2="612" y2="512" stroke="#2f6f9e" stroke-width="1"/>
+  <line x1="464" y1="540" x2="612" y2="540" stroke="#2f6f9e" stroke-width="1"/>
+  <line x1="538" y1="484" x2="538" y2="568" stroke="#2f6f9e" stroke-width="1"/><rect x="626" y="484" width="148" height="84" rx="3" fill="#1c4a6e" stroke="#0e2c44" stroke-width="2"/>
+  <line x1="626" y1="512" x2="774" y2="512" stroke="#2f6f9e" stroke-width="1"/>
+  <line x1="626" y1="540" x2="774" y2="540" stroke="#2f6f9e" stroke-width="1"/>
+  <line x1="700" y1="484" x2="700" y2="568" stroke="#2f6f9e" stroke-width="1"/><rect x="788" y="484" width="148" height="84" rx="3" fill="#1c4a6e" stroke="#0e2c44" stroke-width="2"/>
+  <line x1="788" y1="512" x2="936" y2="512" stroke="#2f6f9e" stroke-width="1"/>
+  <line x1="788" y1="540" x2="936" y2="540" stroke="#2f6f9e" stroke-width="1"/>
+  <line x1="862" y1="484" x2="862" y2="568" stroke="#2f6f9e" stroke-width="1"/>
+  <text x="619" y="620" text-anchor="middle" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="15" fill="#5b6f68">Panels: 4 x 4 = 16 x 500W = 8,000W DC</text>
+  <line x1="970" y1="196" x2="970" y2="568" stroke="#E8A500" stroke-width="3"/>
+  <text x="982" y="382" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#0A2A21">DC</text>
+  <text x="982" y="400" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="14" fill="#0A2A21">run</text>
+  <text x="64" y="640" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#5b6f68">Panel footprint is 6.5 x 3.5 ft. Real layouts also need a ridge setback and clearance around vents and the chimney.</text>
+</svg>

@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 430" width="760" height="430" role="img" aria-labelledby="title desc">
+  <title id="title">Runtime from a 10 kilowatt-hour bank at different loads</title>
+  <desc id="desc">Bar chart showing how long a 10 kilowatt-hour usable battery lasts at different loads: roughly 50 hours at 0.2 kilowatts, 20 hours at 0.5, 10 hours at 1 kilowatt, and about 45 minutes at 8 kilowatts where the BMS current limit becomes the binding constraint.</desc>
+  <rect width="760" height="430" fill="#FFFFFF"/>
+  <text x="40" y="34" font-family="Inter, Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#0C1A15">Runtime is set by the load, not the inverter rating</text>
+  <text x="40" y="56" font-family="Inter, Helvetica, Arial, sans-serif" font-size="12" fill="#8CA394">10 kWh usable bank, allowing for inverter efficiency of about 92%</text>
+
+  <g font-family="Inter, Helvetica, Arial, sans-serif" font-size="12">
+    <text x="40" y="112" fill="#0C1A15">0.2 kW — fridge, router, lights</text>
+    <rect x="380" y="96" width="290" height="24" rx="2" fill="#2F6B52"/>
+    <text x="446" y="113" font-size="11" font-weight="600" fill="#FFFFFF">≈46 hours</text>
+
+    <text x="40" y="166" fill="#0C1A15">0.5 kW — essentials panel</text>
+    <rect x="380" y="150" width="126" height="24" rx="2" fill="#2F6B52"/>
+    <text x="516" y="167" font-size="11" font-weight="600" fill="#0C1A15">≈18 hours</text>
+
+    <text x="40" y="220" fill="#0C1A15">1 kW — average home overnight</text>
+    <rect x="380" y="204" width="63" height="24" rx="2" fill="#F0B23C"/>
+    <text x="453" y="221" font-size="11" font-weight="600" fill="#0C1A15">≈9 hours</text>
+
+    <text x="40" y="274" fill="#0C1A15">3 kW — heat pump or dryer</text>
+    <rect x="380" y="258" width="21" height="24" rx="2" fill="#F0B23C"/>
+    <text x="411" y="275" font-size="11" font-weight="600" fill="#0C1A15">≈3 hours</text>
+
+    <text x="40" y="328" fill="#0C1A15">8 kW — whole house, heavy load</text>
+    <rect x="380" y="312" width="8" height="24" rx="2" fill="#B4472F"/>
+    <text x="398" y="329" font-size="11" font-weight="600" fill="#0C1A15">≈1 hour — and check the BMS limit</text>
+  </g>
+
+  <line x1="380" y1="84" x2="380" y2="352" stroke="#E1DACB" stroke-width="1"/>
+
+  <text x="40" y="384" font-family="Inter, Helvetica, Arial, sans-serif" font-size="11" fill="#8CA394">At the bottom of the list the limit stops being energy and becomes current. A 10 kWh bank at 8 kW is drawing 0.8C.</text>
+  <text x="40" y="404" font-family="Inter, Helvetica, Arial, sans-serif" font-size="11" fill="#8CA394">Many BMS units cap continuous output lower than the chemistry allows, so the inverter may trip before the battery is empty.</text>
+</svg>

@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 400" width="760" height="400" role="img" aria-labelledby="title desc">
+  <title id="title">Choosing cabin battery chemistry by climate and use</title>
+  <desc id="desc">Decision matrix mapping cabin conditions to the right battery chemistry. Unheated cabins below freezing suit AGM or self-heating lithium, full-time heated cabins suit lithium iron phosphate, and weekend summer use suits either.</desc>
+  <rect width="760" height="400" fill="#FFFFFF"/>
+  <text x="40" y="36" font-family="Inter, Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#0C1A15">Which chemistry fits which cabin</text>
+  <text x="40" y="58" font-family="Inter, Helvetica, Arial, sans-serif" font-size="12" fill="#8CA394">Match the battery to how the cabin is actually used, not to what is cheapest on the day</text>
+
+  <g font-family="Inter, Helvetica, Arial, sans-serif">
+    <rect x="40" y="84" width="680" height="44" fill="#0A2A21"/>
+    <text x="56" y="112" font-size="11" font-weight="600" fill="#FFFFFF">CABIN CONDITION</text>
+    <text x="330" y="112" font-size="11" font-weight="600" fill="#FFFFFF">BEST CHOICE</text>
+    <text x="560" y="112" font-size="11" font-weight="600" fill="#FFFFFF">WHY</text>
+
+    <rect x="40" y="128" width="680" height="52" fill="#F7F4ED"/>
+    <text x="56" y="160" font-size="12" fill="#0C1A15">Unheated, below freezing for weeks</text>
+    <text x="330" y="160" font-size="12" font-weight="600" fill="#0C1A15">AGM or self-heating LFP</text>
+    <text x="560" y="160" font-size="11" fill="#8CA394">LFP cannot charge at 0 °C</text>
+
+    <rect x="40" y="180" width="680" height="52" fill="#FFFFFF"/>
+    <text x="56" y="212" font-size="12" fill="#0C1A15">Full-time, heated year round</text>
+    <text x="330" y="212" font-size="12" font-weight="600" fill="#0C1A15">LiFePO4</text>
+    <text x="560" y="212" font-size="11" fill="#8CA394">Cheapest per cycled kWh</text>
+
+    <rect x="40" y="232" width="680" height="52" fill="#F7F4ED"/>
+    <text x="56" y="264" font-size="12" fill="#0C1A15">Summer weekends only</text>
+    <text x="330" y="264" font-size="12" font-weight="600" fill="#0C1A15">Either — LFP if budget allows</text>
+    <text x="560" y="264" font-size="11" fill="#8CA394">Low cycle count favours upfront cost</text>
+
+    <rect x="40" y="284" width="680" height="52" fill="#FFFFFF"/>
+    <text x="56" y="316" font-size="12" fill="#0C1A15">Remote, no monitoring, no grid</text>
+    <text x="330" y="316" font-size="12" font-weight="600" fill="#0C1A15">LiFePO4 with BMS</text>
+    <text x="560" y="316" font-size="11" fill="#8CA394">Built-in protection beats a flooded bank</text>
+  </g>
+
+  <text x="40" y="364" font-family="Inter, Helvetica, Arial, sans-serif" font-size="11" fill="#8CA394">Cost per usable kWh is the only fair comparison: AGM's low sticker price hides half the capacity and a fifth of the cycles.</text>
+  <text x="40" y="382" font-family="Inter, Helvetica, Arial, sans-serif" font-size="11" fill="#8CA394">Below −20 °C even discharging becomes marginal for most lithium cells.</text>
+</svg>

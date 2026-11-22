@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 420" width="760" height="420" role="img" aria-labelledby="title desc">
+  <title id="title">Amp-hours to kilowatt-hours at 12, 24 and 48 volts</title>
+  <desc id="desc">Table comparing the same 100 amp-hour battery at 12, 24 and 48 volts. It stores 1.2, 2.4 and 4.8 kilowatt-hours respectively, so a 48 volt bank holds four times the energy of a 12 volt battery with the same amp-hour rating.</desc>
+  <rect width="760" height="420" fill="#FFFFFF"/>
+  <text x="40" y="36" font-family="Inter, Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#0C1A15">The same 100 Ah means three different amounts of energy</text>
+  <text x="40" y="58" font-family="Inter, Helvetica, Arial, sans-serif" font-size="12" fill="#8CA394">kWh = amp-hours × volts ÷ 1,000</text>
+
+  <g font-family="Inter, Helvetica, Arial, sans-serif">
+    <text x="40" y="106" font-size="11" font-weight="600" fill="#8CA394">BANK VOLTAGE</text>
+    <text x="220" y="106" font-size="11" font-weight="600" fill="#8CA394">AMP-HOURS</text>
+    <text x="400" y="106" font-size="11" font-weight="600" fill="#8CA394">STORED ENERGY</text>
+    <text x="600" y="106" font-size="11" font-weight="600" fill="#8CA394">USABLE (LFP)</text>
+  </g>
+  <line x1="40" y1="118" x2="720" y2="118" stroke="#0A2A21" stroke-width="1.5"/>
+
+  <g font-family="Inter, Helvetica, Arial, sans-serif">
+    <rect x="40" y="130" width="680" height="52" fill="#F7F4ED"/>
+    <text x="40" y="162" font-size="13" font-weight="600" fill="#0C1A15">12 V</text>
+    <text x="220" y="162" font-size="13" fill="#0C1A15">100 Ah</text>
+    <text x="400" y="162" font-size="13" font-weight="600" fill="#0C1A15">1.2 kWh</text>
+    <text x="600" y="162" font-size="13" fill="#8CA394">≈1.1 kWh</text>
+
+    <rect x="40" y="190" width="680" height="52" fill="#FFFFFF"/>
+    <text x="40" y="222" font-size="13" font-weight="600" fill="#0C1A15">24 V</text>
+    <text x="220" y="222" font-size="13" fill="#0C1A15">100 Ah</text>
+    <text x="400" y="222" font-size="13" font-weight="600" fill="#0C1A15">2.4 kWh</text>
+    <text x="600" y="222" font-size="13" fill="#8CA394">≈2.2 kWh</text>
+
+    <rect x="40" y="250" width="680" height="52" fill="#F7F4ED"/>
+    <text x="40" y="282" font-size="13" font-weight="600" fill="#0C1A15">48 V</text>
+    <text x="220" y="282" font-size="13" fill="#0C1A15">100 Ah</text>
+    <text x="400" y="282" font-size="13" font-weight="600" fill="#0C1A15">4.8 kWh</text>
+    <text x="600" y="282" font-size="13" fill="#8CA394">≈4.3 kWh</text>
+  </g>
+  <line x1="40" y1="302" x2="720" y2="302" stroke="#E1DACB" stroke-width="1"/>
+
+  <rect x="40" y="330" width="680" height="50" rx="3" fill="#F0B23C" fill-opacity="0.18" stroke="#F0B23C"/>
+  <text x="60" y="360" font-family="Inter, Helvetica, Arial, sans-serif" font-size="12" fill="#0C1A15">This is why a 48 V bank needs four 12 V batteries: the energy only quadruples when the voltage does.</text>
+
+  <text x="40" y="404" font-family="Inter, Helvetica, Arial, sans-serif" font-size="11" fill="#8CA394">Parallel wiring adds amp-hours instead. Two 48 V 100 Ah batteries in parallel give 48 V 200 Ah, or 9.6 kWh.</text>
+</svg>

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-labelledby="t d">
+  <title id="t">Where the money goes on an installed 8kW system</title>
+  <desc id="d">Donut chart of an installed 8kW system showing panels 40 percent, inverter 14 percent, racking 9 percent, wiring 5 percent, monitoring 2 percent and labour, permits and freight 30 percent.</desc>
+  <rect width="1200" height="675" fill="#ffffff"/>
+  <text x="64" y="62" font-family="Fraunces, Georgia, serif" font-size="30" font-weight="600" fill="#0A2A21">Where the money goes</text>
+  <text x="64" y="94" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="16" fill="#5b6f68">An 8kW hybrid system, $25,700 installed — equipment is roughly 70% of the total</text>
+  <path d="M430.0,195.0 A155,155 0 0 1 521.1,475.4 L484.1,424.4 A92,92 0 0 0 430.0,258.0 Z" fill="#1c4a6e" stroke="#fff" stroke-width="2"/><path d="M521.1,475.4 A155,155 0 0 1 391.5,500.1 L407.1,439.1 A92,92 0 0 0 484.1,424.4 Z" fill="#1a936f" stroke="#fff" stroke-width="2"/><path d="M391.5,500.1 A155,155 0 0 1 317.0,456.1 L362.9,413.0 A92,92 0 0 0 407.1,439.1 Z" fill="#4a8f74" stroke="#fff" stroke-width="2"/><path d="M317.0,456.1 A155,155 0 0 1 289.8,416.0 L346.8,389.2 A92,92 0 0 0 362.9,413.0 Z" fill="#E8A500" stroke="#fff" stroke-width="2"/><path d="M289.8,416.0 A155,155 0 0 1 282.6,397.9 L342.5,378.4 A92,92 0 0 0 346.8,389.2 Z" fill="#c99a2e" stroke="#fff" stroke-width="2"/><path d="M282.6,397.9 A155,155 0 0 1 430.0,195.0 L430.0,258.0 A92,92 0 0 0 342.5,378.4 Z" fill="#b9c7c1" stroke="#fff" stroke-width="2"/>
+  <text x="430" y="344" text-anchor="middle" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="15" fill="#5b6f68">Installed total</text>
+  <text x="430" y="376" text-anchor="middle" font-family="Fraunces, Georgia, serif" font-size="30" font-weight="600" fill="#0A2A21">$25,700</text>
+  <rect x="700" y="226" width="16" height="16" rx="3" fill="#1c4a6e"/>
+  <text x="728" y="240" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="16" fill="#0A2A21">Panels</text>
+  <text x="1110" y="240" text-anchor="end" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#0A2A21">40%</text>
+  <rect x="700" y="266" width="16" height="16" rx="3" fill="#1a936f"/>
+  <text x="728" y="280" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="16" fill="#0A2A21">Hybrid inverter</text>
+  <text x="1110" y="280" text-anchor="end" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#0A2A21">14%</text>
+  <rect x="700" y="306" width="16" height="16" rx="3" fill="#4a8f74"/>
+  <text x="728" y="320" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="16" fill="#0A2A21">Racking + flashing</text>
+  <text x="1110" y="320" text-anchor="end" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#0A2A21">9%</text>
+  <rect x="700" y="346" width="16" height="16" rx="3" fill="#E8A500"/>
+  <text x="728" y="360" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="16" fill="#0A2A21">Wiring + disconnects</text>
+  <text x="1110" y="360" text-anchor="end" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#0A2A21">5%</text>
+  <rect x="700" y="386" width="16" height="16" rx="3" fill="#c99a2e"/>
+  <text x="728" y="400" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="16" fill="#0A2A21">Monitoring</text>
+  <text x="1110" y="400" text-anchor="end" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#0A2A21">2%</text>
+  <rect x="700" y="426" width="16" height="16" rx="3" fill="#b9c7c1"/>
+  <text x="728" y="440" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="16" fill="#0A2A21">Labour, permits, freight</text>
+  <text x="1110" y="440" text-anchor="end" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#0A2A21">30%</text>
+  <text x="64" y="640" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#5b6f68">Based on our $18,499 8kW kit plus $6,000 of installation labour, $700 freight and $500 of permits. Regional labour costs move this by 20%.</text>
+</svg>

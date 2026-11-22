@@ -1,0 +1,548 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AGM vs LiFePO4 Battery: Which Is Better for Solar? | SolarKit Central</title>
+  <meta name="description" content="AGM and LiFePO4 compared on cycles, usable capacity, cost per kWh cycled, charging profile and cold weather, with the cases where lead-acid still makes sense.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://solarkitcentral.com/agm-vs-lifepo4-batteries.html">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="SolarKit Central">
+  <meta property="og:title" content="AGM vs LiFePO4 Battery: Which Is Better for Solar?">
+  <meta property="og:description" content="AGM and LiFePO4 compared on cycles, usable capacity, cost per kWh cycled, charging profile and cold weather.">
+  <meta property="og:url" content="https://solarkitcentral.com/agm-vs-lifepo4-batteries.html">
+  <meta property="og:image" content="https://solarkitcentral.com/images/og-cover.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <meta name="theme-color" content="#0A2A21">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..600;1,9..144,300..600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css?v=2026-11-21">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://solarkitcentral.com/" },
+    { "@type": "ListItem", "position": 2, "name": "Learning centre", "item": "https://solarkitcentral.com/learning-center.html" },
+    { "@type": "ListItem", "position": 3, "name": "Battery chemistry", "item": "https://solarkitcentral.com/agm-vs-lifepo4-batteries.html" }
+  ]
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "AGM vs LiFePO4 Battery: Which Is Better for Solar?",
+  "description": "AGM and LiFePO4 compared on cycles, usable capacity, cost per kWh cycled, charging profile and cold weather.",
+  "datePublished": "2026-11-22",
+  "dateModified": "2026-11-22",
+  "author": { "@type": "Organization", "name": "SolarKit Central" },
+  "publisher": { "@type": "Organization", "name": "SolarKit Central" },
+  "mainEntityOfPage": "https://solarkitcentral.com/agm-vs-lifepo4-batteries.html"
+}
+  </script>
+</head>
+<body>
+
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <nav class="navbar" aria-label="Main">
+    <div class="nav-container">
+      <a href="/" class="nav-logo" aria-label="SolarKit Central home">
+        <span class="logo-icon"><span class="icon icon--sun" aria-hidden="true"></span></span>
+        <span class="logo-word">SolarKit<small>Solar direct</small></span>
+      </a>
+      <div class="nav-links" id="navLinks">
+        <a href='/products'>Solar kits</a>
+        <a href='/shop'>Components</a>
+        <a href='/learning-center'>Learn</a>
+        <a href='/installation'>Installation</a>
+        <a href='/testimonials'>Reviews</a>
+        <a href='/about'>About</a>
+        <a href='/contact'>Contact</a>
+      </div>
+      <div class="nav-cta">
+        <a aria-label='Quote list' class='nav-cart' href='/cart'>
+          <span class="icon icon--box" aria-hidden="true"></span>
+          <span class="nav-cart-text">Quote list</span>
+          <span class="quote-count" data-quote-count>0</span>
+        </a>
+        <a class='btn btn-primary' href='/contact'>Get a quote</a>
+        <button class="mobile-toggle" type="button" aria-label="Toggle navigation" aria-expanded="false" aria-controls="navLinks">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <main id="main">
+
+  <section class="page-header">
+    <div class="container">
+      <div class="breadcrumb">
+        <a href="/">Home</a> / <a href='/learning-center'>Learning centre</a> / <span>Battery chemistry</span>
+      </div>
+      <span class="section-subtitle">Learning centre</span>
+      <h1>AGM vs LiFePO4: which battery should you actually buy?</h1>
+      <p>AGM is cheaper today. LiFePO4 is cheaper over its life, by a wide margin. Here is the arithmetic behind that claim, the charging difference that catches people out, and the four situations where AGM is genuinely the right answer.</p>
+      <div class="pill-row">
+        <span class="pill">Updated November 2026</span>
+        <span class="pill">22 min read</span>
+        <span class="pill">Batteries</span>
+        <span class="pill">No brand sponsorship</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container article-layout">
+      <article class="prose">
+        <p class="legal-meta">Updated 2026-11-22 · 22 min read · Reviewed by the design team</p>
+
+        <p>Almost every off-grid and backup conversation eventually reaches the same question: is it worth paying twice as much for lithium? The answer depends on one number most quotes never show you &mdash; what the battery costs per kilowatt-hour it actually delivers before it dies. AGM wins on the sticker. LiFePO4 wins on everything that happens afterwards.</p>
+
+        <div class="notice">
+          <p><strong>The short answer.</strong> For anything cycling daily &mdash; a house, a full-time cabin, a backup system that works every night &mdash; LiFePO4 is the better buy by a factor of five to six on lifetime cost. AGM still wins where the battery will sit below freezing for long stretches, where the bank is used a few weeks a year, or where the budget genuinely cannot stretch today. Both are lead-acid replacements; neither is a drop-in for the other.</p>
+        </div>
+
+        <h2 id="what">What each one actually is</h2>
+        <p>AGM stands for absorbed glass mat. It is a lead-acid battery in which the electrolyte is held in a fibreglass mat rather than sloshing around as liquid. That makes it sealed, spill-proof and mountable on its side, which is why AGM became the default for boats, vans and remote cabins. Underneath the packaging it is still lead and sulphuric acid, and it inherits lead-acid's two hard limits: you can only use about half the capacity, and it will not tolerate many deep cycles.</p>
+        <p>LiFePO4 &mdash; lithium iron phosphate, sometimes written LFP &mdash; uses a different chemistry entirely. It stores lithium ions rather than converting lead and acid, which is why it round-trips 90&ndash;96% of the energy you put into it against 75&ndash;85% for AGM, and why it does not care whether it is at 90% depth or 20%.</p>
+        <p>Both are commonly sold as 12 V blocks with a built-in management board, and both are stacked to reach 24 V or 48 V. That similarity is exactly what makes the comparison dangerous: they look interchangeable and are not. The <a href='/how-long-do-solar-batteries-last#chemistry'>chemistry comparison</a> in our battery lifespan guide covers the full family, including flooded and NMC.</p>
+
+        <h2 id="cycles">Cycle life and usable capacity</h2>
+        <p>A cycle is one full charge and discharge. Cycle life is quoted as the number of cycles before the battery falls to 80% of its original capacity &mdash; not to zero. This is the single biggest difference between the two chemistries, and it compounds with depth of discharge.</p>
+
+        <figure class="article-figure">
+          <img src="img/diagrams/agm-vs-lfp-cycle-life.svg" alt="Bar chart comparing AGM at about one thousand cycles with LiFePO4 at about six thousand cycles" width="760" height="420" loading="lazy" decoding="async">
+          <figcaption><strong>A six-fold difference in cycles, before depth of discharge is counted.</strong> AGM is rated at 50% usable depth; LiFePO4 at 80&ndash;100%. Multiply the two and the real gap is closer to ten to one in energy delivered.</figcaption>
+        </figure>
+
+        <div class="table-wrap">
+          <table class="data-table">
+            <caption>Typical figures for 12 V blocks in the 100&ndash;200 Ah class. Always check the specific datasheet.</caption>
+            <thead>
+              <tr><th scope="col">Specification</th><th scope="col">AGM lead-acid</th><th scope="col">LiFePO4</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>Cycles to 80% capacity</td><td>500&ndash;1,200</td><td>4,000&ndash;8,000</td></tr>
+              <tr><td>Usable depth of discharge</td><td>50%</td><td>80&ndash;100%</td></tr>
+              <tr><td>Calendar life</td><td>4&ndash;7 years</td><td>10&ndash;15 years</td></tr>
+              <tr><td>Round-trip efficiency</td><td>75&ndash;85%</td><td>90&ndash;96%</td></tr>
+              <tr><td>Weight, 100 Ah 12 V</td><td>28&ndash;32 kg</td><td>11&ndash;14 kg</td></tr>
+              <tr><td>Self-discharge per month</td><td>≈3%</td><td>2&ndash;3%</td></tr>
+              <tr><td>Maintenance</td><td>Terminal care, periodic equalise</td><td>None routine</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <p>Read those numbers together and the practical consequence appears. A 100 Ah 12 V AGM battery holds 1.2 kWh on the label and gives you about 0.6 kWh before you should stop discharging it. The same 100 Ah in LiFePO4 gives you roughly 1.1 kWh. Buy "100 Ah" of each and you are not buying the same amount of storage. This is the trap that makes AGM quotes look competitive: the price per amp-hour is lower partly because the amp-hour is worth less.</p>
+        <p>Our guide to <a href='/how-long-do-solar-batteries-last#dod'>depth of discharge</a> sets out why the 50% rule exists and what happens when you ignore it &mdash; sulphation, permanent capacity loss, and a bank that quietly stops holding what it did in year one.</p>
+
+        <h2 id="cost">What each one costs to own</h2>
+        <p>Purchase price is the least useful number in this comparison. Divide the price by the energy the battery will deliver across its whole life and the picture inverts.</p>
+
+        <figure class="article-figure">
+          <img src="img/diagrams/agm-vs-lfp-cost.svg" alt="Bar chart showing AGM at about 35 cents per kilowatt-hour cycled against LiFePO4 at about 6 cents" width="760" height="420" loading="lazy" decoding="async">
+          <figcaption><strong>Roughly six times the cost per delivered kilowatt-hour.</strong> AGM's lower shelf price is spread over a fifth of the cycles, so each stored kilowatt-hour carries the full replacement cost.</figcaption>
+        </figure>
+
+        <div class="table-wrap">
+          <table class="data-table">
+            <caption>Equipment cost, 2026 US pricing. Labour and inverter excluded.</caption>
+            <thead>
+              <tr><th scope="col">Measure</th><th scope="col">AGM</th><th scope="col">LiFePO4</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>Price per nameplate kWh</td><td>$150&ndash;200</td><td>$250&ndash;360</td></tr>
+              <tr><td>Usable share of that kWh</td><td>50%</td><td>90%</td></tr>
+              <tr><td>Price per <em>usable</em> kWh</td><td>$300&ndash;400</td><td>$280&ndash;400</td></tr>
+              <tr><td>Cycles expected</td><td>≈1,000</td><td>≈6,000</td></tr>
+              <tr><td>Cost per kWh delivered</td><td>$0.30&ndash;0.40</td><td>$0.05&ndash;0.07</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <p>The third row is the one that surprises people: per usable kilowatt-hour, the two chemistries are now priced almost identically. The gap has closed over the last five years as LFP modules came down in price. What has not changed is the fifth row. You pay about the same for the capacity and then get six times as many uses out of it.</p>
+        <p>Spread over a decade, a 10 kWh usable bank costs roughly $3,000 in LFP equipment. The same usable capacity in AGM costs about the same to buy and then needs replacing two or three times, so the ten-year spend lands somewhere near $9,000&ndash;$12,000 plus the labour each time. The <a href='/how-long-do-solar-batteries-last#cost'>cost per usable kWh section</a> of the lifespan guide works through the same numbers with installed pricing included, and <a href='/solar-kit-cost-guide'>kit costs</a> show how storage sits inside a full system budget.</p>
+
+        <h2 id="charging">Charging: the difference that breaks conversions</h2>
+        <p>This is where most DIY swaps go wrong. The batteries physically fit, the voltage matches, and the charging profile then quietly ruins the new pack.</p>
+        <p>AGM wants a three-stage charge: bulk up to about 14.4&ndash;14.8 V on a 12 V block, absorption held there until current tapers, then float around 13.2&ndash;13.6 V. It also wants a periodic equalisation charge at 14.6&ndash;15.0 V to stir the electrolyte and break up stratification, and it needs temperature compensation, because lead-acid absorption voltage should drop roughly 30 mV per °C above 25 °C.</p>
+        <p>LiFePO4 wants none of that. Absorption is lower, around 14.2&ndash;14.6 V. There is no float stage to speak of, no equalisation at all, and running an equalise cycle into a lithium pack is genuinely harmful. What it wants instead is a BMS that balances the cells, and a charger with a lithium profile that stops at the right voltage rather than pushing current in until the battery refuses it.</p>
+        <p>The practical rule: before buying LiFePO4, check that your charge controller and inverter both have a lithium setting or allow custom voltages. An MPPT controller from the last decade almost always does. A ten-year-old PWM unit often does not, and neither does a cheap inverter-charger. If yours does not, budget for replacing it &mdash; the controller is a small fraction of the battery cost and running lithium on a lead-acid profile will cancel most of the savings. Our <a href='/solar-inverter-types'>inverter guide</a> covers which types accept a lithium profile and which do not, and the <a href='/how-long-do-solar-batteries-last#answers-chemistry'>chemistry questions</a> cover the retrofit case in detail.</p>
+
+        <h2 id="cold">Cold weather behaviour</h2>
+        <p>Here AGM wins a round, and it is the one place where the cheaper battery is unambiguously the safer choice.</p>
+        <p>Lead-acid slows down in the cold &mdash; it delivers less capacity and accepts charge more slowly &mdash; but it does not damage itself by being charged below freezing, as long as the battery is not frozen solid. LiFePO4 must not be charged at all below 0 °C. Charging it there plates metallic lithium onto the anode, and that loss never comes back.</p>
+        <p>A modern LFP module handles this with a BMS that simply refuses charge below the threshold, which is safe but means your array produces nothing usable on a cold, bright morning. Better modules add self-heating or accept a small charge current above &minus;5 °C. The full picture, including the temperature window and how much capacity cold actually costs you, is in <a href='/lifepo4-cold-weather-charging'>LiFePO4 cold weather charging</a>.</p>
+        <p>If the battery lives in an unheated outbuilding in Minnesota and the cabin is used at weekends in winter, AGM is a defensible purchase for that reason alone. If it lives inside the thermal envelope, the cold argument disappears and LFP wins everything else.</p>
+
+        <h2 id="weight">Weight, space and upkeep</h2>
+        <p>A 100 Ah 12 V AGM block weighs about 30 kg. The equivalent LiFePO4 block weighs 12&ndash;14 kg. For a cabin bank of four blocks that is 120 kg of lead versus 50 kg of lithium, which matters when you are carrying it up a ladder or hanging it on a wall.</p>
+        <p>Space scales the same way: LFP packs more energy into roughly a third of the volume, so a rack that held 10 kWh of AGM will hold closer to 30 kWh of lithium.</p>
+        <p>Maintenance is the other quiet cost. AGM needs clean, tight terminals and an occasional equalisation charge, and it degrades fast if it is left partially charged for months &mdash; a seasonal cabin is exactly the pattern that kills lead-acid early. LiFePO4 needs a visual check and firmware updates, and it does not mind sitting at partial charge. It does, however, dislike being stored flat, which is covered in <a href='/lithium-battery-shelf-life'>lithium battery shelf life</a>.</p>
+
+        <h2 id="when-agm">When AGM is still the right answer</h2>
+        <p>Four cases, and they are narrower than AGM sellers suggest:</p>
+        <ul>
+          <li><strong>The battery sits below freezing and cannot be heated.</strong> A winter-only cabin, a pump house, an unheated shed. AGM tolerates this. LFP needs protection you have to pay for or design around.</li>
+          <li><strong>The duty cycle is genuinely tiny.</strong> A shed powering lights and a trickle charger might see 30 cycles a year. At that rate the cycle-life advantage takes decades to pay back and the cheaper battery is simply correct.</li>
+          <li><strong>Starting loads dominate.</strong> AGM has a high short-duration current capability and is forgiving of very high surge draws. Some LFP BMS units trip on inrush from a big induction motor, though this is solvable by sizing the BMS properly.</li>
+          <li><strong>Cash flow is the binding constraint today.</strong> Not a technical argument, but an honest one. A smaller AGM bank now beats no bank at all.</li>
+        </ul>
+        <p>Everything else &mdash; a house cycling daily, a full-time off-grid cabin, a backup system that runs every night &mdash; lands on LiFePO4. The <a href='/best-battery-for-off-grid-cabin'>off-grid cabin battery guide</a> takes the specific case of a cabin and walks through sizing it by days of autonomy.</p>
+
+        <h2 id="sizing">What changes when you switch</h2>
+        <p>Switching chemistry changes the bank size, not just the battery. Because LFP gives you 90% of nameplate instead of 50%, a bank that replaced an AGM one one-for-one would be nearly twice the storage &mdash; which is usually not what you want, and can overload a charge controller sized for the old bank.</p>
+        <p>Work backwards instead: take the usable kWh you need, divide by 0.9 for LFP or 0.5 for AGM, and that is your nameplate target. Then pick the voltage. Most home systems settle on 48 V because current, cable size and inverter availability all improve as voltage rises; the arithmetic is in <a href='/how-many-batteries-for-a-48v-inverter'>how many batteries for a 48 V inverter</a> and the wiring section of the <a href='/how-long-do-solar-batteries-last#wiring'>battery bank guide</a>.</p>
+        <p>Two further checks before you buy. Confirm the inverter's low-voltage disconnect is configurable, because LFP sits at a higher resting voltage and a lead-acid disconnect point will cut out too early. And confirm the array can actually recharge the bank you are specifying &mdash; a larger battery on an unchanged array just means it never reaches full charge. <a href='/solar-system-size-guide'>System sizing</a> and <a href='/solar-system-output-guide'>real-world panel output</a> cover that side.</p>
+
+        <h2 id="profiles">Charging profiles in detail: what to set and why</h2>
+        <p>Most of the difference between a battery that lasts fifteen years and one that lasts four is decided by four numbers in a charger menu. Getting them wrong does not usually produce a dramatic failure; it produces an expensive battery that quietly underperforms.</p>
+
+        <figure class="article-figure">
+          <img src="img/diagrams/agm-lfp-charge-profile.svg" alt="Voltage curves over a charging session for AGM three-stage charging and LiFePO4 constant current then stop" width="800" height="460" loading="lazy" decoding="async">
+          <figcaption><strong>Two shapes, one charger.</strong> AGM wants bulk, absorption, float and an occasional equalise. LiFePO4 wants bulk, a short absorption and then nothing at all.</figcaption>
+        </figure>
+
+        <p>Take AGM first. The bulk stage pushes a constant current until the terminal voltage reaches the absorption setpoint. The absorption stage then holds that voltage while the current tapers, because a lead-acid battery will not accept full charge at a fixed current. The charge is finished when the current falls to roughly 2&ndash;3% of capacity &mdash; for a 100 Ah block, that is 2&ndash;3 A. Only then does the charger drop to float, around 13.2&ndash;13.6 V, which exists purely to offset self-discharge.</p>
+        <p>Equalisation is the fourth stage, and it is the one people skip. Held at 14.4&ndash;15.0 V for two to four hours, it stirs the electrolyte, breaks up acid stratification and brings the weaker cells up. Monthly is typical for a cycling bank; quarterly is enough for a lightly used one. Without it, a lead-acid bank slowly develops cells at different states of charge and loses capacity that no amount of normal charging will recover.</p>
+        <p>Temperature compensation is the invisible adjustment. A lead-acid absorption voltage should fall by about 30 mV per °C above 25 °C for a 12 V block, and rise below it. A charger without a battery temperature sensor applies a warm-weather profile to a battery sitting at 5 °C, which undercharges it all winter and is a common cause of premature sulphation.</p>
+        <p>LiFePO4 wants almost the opposite treatment. Bulk at constant current until the pack reaches 14.2&ndash;14.6 V, a short absorption while the BMS balances the cells, then the charge stops. There is no float requirement and no equalisation stage whatsoever. Sending an equalise cycle into a lithium pack pushes it past its maximum cell voltage, and a good BMS will disconnect to protect itself &mdash; which looks like a charger fault and is not.</p>
+
+        <div class="table-wrap">
+          <table class="data-table">
+            <caption>Typical charge settings by bank voltage. Use your manufacturer's figures where they differ &mdash; these are starting points, not gospel.</caption>
+            <thead>
+              <tr><th scope="col">Setting</th><th scope="col">AGM 12 V</th><th scope="col">AGM 24 V</th><th scope="col">AGM 48 V</th><th scope="col">LiFePO4 48 V</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>Absorption</td><td>14.4&ndash;14.8 V</td><td>28.8&ndash;29.6 V</td><td>57.6&ndash;59.2 V</td><td>56.8&ndash;58.4 V</td></tr>
+              <tr><td>Float</td><td>13.2&ndash;13.6 V</td><td>26.4&ndash;27.2 V</td><td>52.8&ndash;54.4 V</td><td>None, or ≈54 V</td></tr>
+              <tr><td>Equalise</td><td>14.6&ndash;15.0 V monthly</td><td>29.2&ndash;30.0 V</td><td>58.4&ndash;60.0 V</td><td><strong>Never</strong></td></tr>
+              <tr><td>Charge rate</td><td>0.1&ndash;0.2C</td><td>0.1&ndash;0.2C</td><td>0.1&ndash;0.2C</td><td>0.2&ndash;0.5C</td></tr>
+              <tr><td>Temp compensation</td><td>&minus;30 mV/°C</td><td>&minus;60 mV/°C</td><td>&minus;120 mV/°C</td><td>Per BMS</td></tr>
+              <tr><td>Low-voltage cutoff</td><td>≈10.5 V</td><td>≈21.0 V</td><td>≈42.0 V</td><td>≈44&ndash;46 V</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <p>The charge rate row deserves a note. At 0.1C, a 100 Ah AGM block takes about ten hours from empty, and in practice longer because the last 20% tapers. A 200 W panel on a 48 V bank delivers roughly 4 A, which is 0.04C for a 100 Ah bank &mdash; far too little to reach absorption in a short winter day. This is the arithmetic that explains most "my battery never gets full" complaints, and it is not a battery fault. The array and controller must be able to deliver something close to the recommended rate in the worst month, not the best.</p>
+        <p>One more setting that catches people out: the low-voltage cutoff. A lead-acid inverter set to disconnect at 42 V on a 48 V bank will cut out far too early on a lithium pack, whose resting voltage sits higher and whose sag under load is different. Raise it to roughly 44&ndash;46 V for LFP so the inverter stops before the BMS does, rather than fighting it.</p>
+
+        <h2 id="retrofit">Converting an existing lead-acid system</h2>
+        <p>Retrofit is where most of the avoidable damage happens, because the hardware looks compatible and the settings are buried three menus deep. Work through six checks before the first charge.</p>
+        <ul>
+          <li><strong>The controller has a lithium profile.</strong> Not a custom voltage field you have to fudge, but an actual LiFePO4 mode with no equalisation. Most MPPT controllers from the last decade qualify. Older PWM units frequently do not.</li>
+          <li><strong>Temperature sensing is fitted and enabled.</strong> On lithium it matters less for voltage compensation than for the charge-inhibit decision, but the sensor still needs to exist.</li>
+          <li><strong>The inverter's low-voltage disconnect is adjustable.</strong> If it is fixed at a lead-acid value, the inverter will trip before the lithium pack is meaningfully empty, and you will lose a third of your usable capacity to a setting.</li>
+          <li><strong>The shunt or battery monitor is recalibrated.</strong> This is the one people forget. Lithium holds a nearly flat voltage across the middle of its range, so a monitor that estimates state of charge from voltage reads nonsense. A coulomb-counting shunt must be reset to the new capacity and re-zeroed at a full charge.</li>
+          <li><strong>Cables and fuses are still adequate.</strong> They usually are, because lithium draws less current for the same load at the same voltage. Check the fuse rating against the new BMS's continuous current rather than the old bank's.</li>
+          <li><strong>Communications are decided deliberately.</strong> A closed-loop setup lets the inverter read the BMS directly and is the better experience. Open-loop works with voltage thresholds but gives up accurate state of charge and cell-level protection signals.</li>
+        </ul>
+        <p>Two things not to do: do not re-use the old equalisation schedule because "it worked for the last battery", and do not parallel a new lithium module with an old lead-acid one on the same bus. They have different charge profiles and will spend their lives dragging each other toward failure.</p>
+        <p>If the old bank is still serviceable, it has a second life powering a shed or a gate. Keeping it out of the skip is the cheapest part of the upgrade. The wiring detail for the new bank, including string fusing, is in <a href='/how-many-batteries-for-a-48v-inverter'>how many batteries for a 48 V inverter</a>.</p>
+
+        <figure class="article-figure">
+          <img src="img/diagrams/agm-lfp-weight-volume.svg" alt="Comparison of ten kilowatt-hours usable in lithium at about 110 kilograms versus lead-acid at about 500 kilograms" width="760" height="420" loading="lazy" decoding="async">
+          <figcaption><strong>Weight is a design constraint, not a footnote.</strong> Half a tonne of lead needs a floor that carries it and access for lifting. A hundred kilos of lithium can go on a wall.</figcaption>
+        </figure>
+
+        <h2 id="tenyear">What the numbers look like over ten years</h2>
+        <p>Lifetime cost is where the argument is actually settled, so it is worth doing once with real figures rather than in the abstract.</p>
+        <p>Take a bank of 10 kWh usable, in a house that cycles it once a day. In LiFePO4 that is about 11 kWh of nameplate, or roughly $3,400 in equipment at $280&ndash;$400 per usable kWh. Installation, mounting and commissioning add $800&ndash;$1,200. Call it $4,400. Over ten years at one cycle a day it will pass 3,650 cycles, well inside its 6,000-cycle rating, and it will still be working when the decade ends.</p>
+        <p>In AGM, the same 10 kWh usable needs 20 kWh of nameplate, because half of it is unusable. At $150&ndash;$200 per nameplate kWh that is $3,000&ndash;$4,000 for the first bank. AGM at 50% depth will not survive 3,650 cycles &mdash; it is rated for 500&ndash;1,200. Realistically it is replaced every three to four years, so the decade contains three purchases, plus labour each time.</p>
+
+        <div class="table-wrap">
+          <table class="data-table">
+            <caption>Ten-year comparison, 10 kWh usable, one cycle per day. Equipment and installation only.</caption>
+            <thead>
+              <tr><th scope="col">Line</th><th scope="col">LiFePO4</th><th scope="col">AGM</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>Banks purchased in 10 years</td><td>1</td><td>3</td></tr>
+              <tr><td>Equipment</td><td>$3,400</td><td>$9,000&ndash;$12,000</td></tr>
+              <tr><td>Installation, all rounds</td><td>$1,000</td><td>$2,400&ndash;$3,600</td></tr>
+              <tr><td>Total spend</td><td>≈$4,400</td><td>≈$11,400&ndash;$15,600</td></tr>
+              <tr><td>Cycles delivered</td><td>≈3,650</td><td>≈3,650</td></tr>
+              <tr><td>Cost per kWh cycled</td><td>≈$0.06</td><td>≈$0.20 and rising</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <p>The AGM figure lands lower than the pure per-kWh comparison because the second and third banks are cheaper to install &mdash; the wiring and mounting already exist. That is a genuine saving and it should be counted. It still does not close a gap of roughly three to one.</p>
+        <p>The number absent from the table is the one most people actually feel: inconvenience. Three replacement cycles over ten years means three outages, three decisions, and three chances to discover the bank failed at an awkward moment. Whatever that is worth to you, it points the same direction.</p>
+
+        <h2 id="warranty">Warranties, and what quietly voids them</h2>
+        <p>Battery warranties are written to cover the manufacturer's risk, not yours. Reading one properly takes ten minutes and can save a claim later.</p>
+        <p><strong>Cycle count and depth.</strong> A "10 year" warranty almost always has a cycle clause attached &mdash; typical is 6,000 cycles at no more than 80% depth, or a total energy throughput figure in megawatt-hours. Exceed the depth regularly and the claim can be refused even inside the year limit.</p>
+        <p><strong>Temperature.</strong> Charging below 0 °C is excluded by nearly every lithium warranty, and so is sustained operation above a stated ambient. A pack in an unheated shed in a cold climate needs the BMS protection described in <a href='/lifepo4-cold-weather-charging'>cold weather charging</a> to stay inside the terms.</p>
+        <p><strong>Storage conditions.</strong> Manufacturers specify a state of charge and a temperature range for storage, and sometimes a maximum period before first installation. A module bought in spring and installed in autumn may already be outside the terms. The storage rules are in <a href='/lithium-battery-shelf-life'>lithium battery shelf life</a>.</p>
+        <p><strong>Who installed it.</strong> Self-installation is allowed by some brands and excluded by others. Where it is allowed, commissioning photographs, torque values and firmware versions are usually required to support a claim.</p>
+        <p><strong>BMS logs.</strong> This is the one that decides modern claims. The BMS records over-voltage, under-voltage, over-temperature and cell imbalance events. A bank that has been repeatedly pushed to its limits carries a history, and that history is readable. Our <a href='/warranty'>warranty page</a> summarises what the coverage includes and what it expects of the installation.</p>
+
+        <h2 id="specsheet">Reading a spec sheet without being misled</h2>
+        <p>Six numbers decide whether two batteries are actually comparable. Most marketing pages show three of them.</p>
+        <ul>
+          <li><strong>Amp-hours and voltage together.</strong> "100 Ah" alone is meaningless. 100 Ah at 12 V is 1.2 kWh; at 48 V it is 4.8 kWh. Always convert.</li>
+          <li><strong>Usable capacity, not nameplate.</strong> Lithium quotes 80&ndash;100% depth; lead-acid 50%. Compare usable kWh or you are comparing different products.</li>
+          <li><strong>Cycle definition.</strong> Cycles to 80% capacity is the standard, but some sheets quote to 60%. A 6,000-cycle figure to 60% is not equivalent to 6,000 to 80%.</li>
+          <li><strong>Continuous and peak current.</strong> A BMS rated at 100 A continuous and 200 A for ten seconds tells you what it can start. A single "100 A" figure usually hides which one it is.</li>
+          <li><strong>Operating temperature, charge and discharge separately.</strong> They are different windows, and the charge window is the one that damages the battery.</li>
+          <li><strong>Communication protocol.</strong> CAN, RS485 or none. If you want the inverter to see the BMS, this decides compatibility before anything else does.</li>
+        </ul>
+
+        <figure class="article-figure">
+          <img src="img/diagrams/agm-lfp-decision.svg" alt="Decision flow with four questions about temperature, duty cycle, seasonal use and budget leading to AGM or LiFePO4" width="760" height="460" loading="lazy" decoding="async">
+          <figcaption><strong>Four questions, in order.</strong> If none of them apply, lithium is the answer &mdash; which is the case for most homes and full-time off-grid systems.</figcaption>
+        </figure>
+
+        <h2 id="myths">Five claims worth checking</h2>
+        <p><strong>"Lithium batteries are dangerous in a house."</strong> LiFePO4 is a different chemistry from the lithium-cobalt cells behind most battery fires. It is thermally stable and does not suffer the same thermal runaway. Local codes still govern where a pack may be installed, and that is a separate question from chemistry risk.</p>
+        <p><strong>"You must never discharge lithium below 20%."</strong> Daily deep cycling does cost some cycle life, and many systems reserve a floor for backup. But the pack is rated to use 80&ndash;100% of its capacity, and treating 80% as a hard wall throws away capacity you paid for.</p>
+        <p><strong>"AGM is maintenance free."</strong> AGM is sealed, not maintenance free. It needs clean terminals, an occasional equalisation charge, and it punishes being left partially charged. The phrase means "you do not add water", which is a much narrower promise.</p>
+        <p><strong>"More amp-hours always means more runtime."</strong> Only at the same voltage. And only if the load can draw from the whole bank &mdash; a bank whose BMS limits current will trip before its capacity is exhausted.</p>
+        <p><strong>"Lithium does not work in the cold."</strong> It discharges to &minus;20 °C and loses roughly a quarter of its capacity there. What it will not do is charge below freezing. That is a narrower limitation than the claim, and it has three workarounds.</p>
+
+        <h2 id="faq">Questions we get about this</h2>
+        <div class="faq-list">
+          <div class="faq-item">
+            <div class="faq-question">
+              <span>Can I replace an AGM battery with LiFePO4 directly?</span>
+              <span class="faq-toggle" aria-hidden="true"></span>
+            </div>
+            <div class="faq-answer"><p>Physically yes, electrically no. The voltage and terminals match, but the charge profile does not. The controller must be set to a lithium profile with no equalisation stage, and the inverter's low-voltage disconnect needs to be raised. Running LFP on a lead-acid profile will overcharge it and shorten its life substantially.</p></div>
+          </div>
+          <div class="faq-item">
+            <div class="faq-question">
+              <span>Is LiFePO4 worth twice the price of AGM?</span>
+              <span class="faq-toggle" aria-hidden="true"></span>
+            </div>
+            <div class="faq-answer"><p>For any battery cycling daily, yes. Per usable kWh the two are now priced similarly, and LFP delivers roughly six times as many cycles, so cost per kWh delivered lands around $0.06 against $0.35. The payback is fastest in full-time use and slowest in seasonal use.</p></div>
+          </div>
+          <div class="faq-item">
+            <div class="faq-question">
+              <span>Which lasts longer, AGM or lithium?</span>
+              <span class="faq-toggle" aria-hidden="true"></span>
+            </div>
+            <div class="faq-answer"><p>LiFePO4, by a wide margin: 4,000&ndash;8,000 cycles and 10&ndash;15 years against 500&ndash;1,200 cycles and 4&ndash;7 years. In daily service that is the difference between replacing the bank once and replacing it two or three times. See <a href='/how-long-do-solar-batteries-last'>how long solar batteries last</a> for the full comparison.</p></div>
+          </div>
+          <div class="faq-item">
+            <div class="faq-question">
+              <span>Can AGM and LiFePO4 be mixed in one bank?</span>
+              <span class="faq-toggle" aria-hidden="true"></span>
+            </div>
+            <div class="faq-answer"><p>No. Different charge voltages, different internal resistance and different behaviour under load mean the two chemistries fight each other. One will be chronically undercharged or the other overcharged. Replace the whole bank, or keep them on separate circuits.</p></div>
+          </div>
+          <div class="faq-item">
+            <div class="faq-question">
+              <span>Do I need to vent a LiFePO4 battery?</span>
+              <span class="faq-toggle" aria-hidden="true"></span>
+            </div>
+            <div class="faq-answer"><p>Not for normal operation &mdash; there is no gassing and no acid. Ventilation is still wise for heat removal, since LFP ages faster above about 30&ndash;35 °C ambient. AGM is sealed too but can vent hydrogen under overcharge or fault, so it wants a small amount of airflow. Our <a href='/installation'>installation guide</a> covers clearances for both.</p></div>
+          </div>
+          <div class="faq-item">
+            <div class="faq-question">
+              <span>How many AGM batteries equal one LiFePO4 battery?</span>
+              <span class="faq-toggle" aria-hidden="true"></span>
+            </div>
+            <div class="faq-answer"><p>On usable capacity, roughly 1.8 AGM blocks per LFP block of the same amp-hour rating. On lifetime energy delivered, closer to ten. That second ratio is the one that decides the purchase; the first is the one that decides the footprint.</p></div>
+          </div>
+        </div>
+
+        <h2 id="choose">How to judge a quote in eight checks</h2>
+        <p>When two quotes arrive with different chemistries and different headline prices, the comparison is almost never like for like. Run these eight checks against each one and the decision usually makes itself.</p>
+        <ol>
+          <li><strong>Usable kWh, not nameplate.</strong> Ask for the figure after depth of discharge. A 20 kWh AGM bank and a 10 kWh lithium bank can be the same product in different packaging.</li>
+          <li><strong>The chemistry, named.</strong> "Lithium" is not a specification. LiFePO4, NMC and LTO behave differently and are priced differently. A quote that will not name the chemistry is hiding something.</li>
+          <li><strong>Cycles and the depth they assume.</strong> A cycle count without a depth figure is marketing. Ask what depth of discharge the 6,000 cycles were measured at.</li>
+          <li><strong>Installation included or not.</strong> Mounting, DC cabling, fusing, commissioning and any permit work. This is where a low equipment price becomes an expensive project.</li>
+          <li><strong>The charge profile the existing hardware supports.</strong> If the quote assumes your current controller can do a lithium profile, confirm it can. If it cannot, that cost belongs in the comparison.</li>
+          <li><strong>BMS continuous current against your inverter.</strong> A 5 kW inverter at 48 V pulls about 105 A. A BMS rated at 100 A continuous cannot feed it, however large the bank is.</li>
+          <li><strong>Temperature rating for charging.</strong> Below 0 °C protection is not optional in a cold climate, and a pack without it is a pack that will be damaged by its own charger.</li>
+          <li><strong>Warranty terms in writing.</strong> Years, cycles, depth, temperature and who may install. A verbal "ten years" is worth nothing at year four.</li>
+        </ol>
+        <p>The red flags are consistent. A quote priced per amp-hour rather than per kilowatt-hour is steering the conversation toward a bigger-looking number. One that quotes a cycle count with no depth assumption is hoping you will not ask. And one that lists a battery without naming the inverter's discharge limit has probably not checked whether the two work together.</p>
+        <p>Run the numbers through the <a href='/solar-calculator'>calculator</a> before you sign anything, and if a quote is close between the two chemistries, the tie-breaker is temperature: where it lives decides it, not the brochure.</p>
+        <p>One final check that costs nothing: lead time. A lithium module quoted with a six-week delivery and an AGM bank available this week are not the same proposition if the system is needed before winter. Ask for the ship date in writing, and check whether the price is held for that period &mdash; battery pricing moves, and a quote that expires is not a quote. Delivery timing belongs in the comparison alongside price: a two-week slip in December is a month of reduced autonomy, and an AGM bank available this week is sometimes the better system even where lithium is the better battery.</p>
+
+        <h2 id="next" data-related-guides>Where to go next</h2>
+        <ul>
+          <li><a href='/how-long-do-solar-batteries-last'>How long solar batteries last</a> &mdash; lifespan by chemistry, sizing from your bill, and cost per usable kWh.</li>
+          <li><a href='/lifepo4-cold-weather-charging'>LiFePO4 cold weather charging</a> &mdash; the 0 °C limit, self-heating packs and what winter really costs.</li>
+          <li><a href='/how-many-batteries-for-a-48v-inverter'>How many batteries for a 48 V inverter</a> &mdash; series, parallel and the amp-hour arithmetic.</li>
+          <li><a href='/best-battery-for-off-grid-cabin'>Best battery for an off-grid cabin</a> &mdash; sizing by days of autonomy rather than averages.</li>
+          <li><a href='/lithium-battery-shelf-life'>Lithium battery shelf life</a> &mdash; storing a pack without wrecking it.</li>
+          <li><a href='/product-battery-5kwh'>The 5 kWh LFP module</a> &mdash; what we stock and what it pairs with.</li>
+        </ul>
+      </article>
+
+      <aside class="article-aside">
+        <div class="aside-card">
+          <h3>On this page</h3>
+          <ul class="aside-toc">
+            <li><a href="#what">What each one is</a></li>
+            <li><a href="#cycles">Cycle life and usable capacity</a></li>
+            <li><a href="#cost">Cost to own</a></li>
+            <li><a href="#charging">Charging differences</a></li>
+            <li><a href="#cold">Cold weather</a></li>
+            <li><a href="#weight">Weight and upkeep</a></li>
+            <li><a href="#when-agm">When AGM wins</a></li>
+            <li><a href="#sizing">What changes on a switch</a></li>
+            <li><a href="#profiles">Charging profiles</a></li>
+            <li><a href="#retrofit">Converting a system</a></li>
+            <li><a href="#tenyear">Ten-year costs</a></li>
+            <li><a href="#warranty">Warranties</a></li>
+            <li><a href="#specsheet">Reading a spec sheet</a></li>
+            <li><a href="#myths">Five claims</a></li>
+            <li><a href="#choose">Quote checklist</a></li>
+            <li><a href="#faq">FAQ</a></li>
+          </ul>
+        </div>
+        <div class="aside-card aside-card--accent">
+          <h3>Compare on usable kWh</h3>
+          <p>Enter your daily use and get the nameplate capacity you need in either chemistry.</p>
+          <a class='btn btn-primary btn-block' href='/solar-calculator'>Open the calculator</a>
+        </div>
+        <div class="aside-card">
+          <h3>Not sure which fits?</h3>
+          <p>Tell us the load, the climate and the inverter, and we will say which chemistry and what size.</p>
+          <a class='btn btn-secondary btn-block' href='/contact'>Ask a designer</a>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <section class="section section-alt">
+    <div class="container">
+      <div class="section-head">
+        <span class="section-subtitle">Keep reading</span>
+        <h2 class="section-title">More guides</h2>
+      </div>
+      <div class="article-grid">
+        <article class="article-card fade-in">
+          <div class="learn-image"><img src="img/photos/gallery-05.jpg?v=895bdf89" alt="Large solar array with dual battery storage system" width="1200" height="800" loading="lazy" decoding="async"></div>
+          <span class="learn-tag">Batteries</span>
+          <h3><a href='/how-long-do-solar-batteries-last'>How long do solar batteries last?</a></h3>
+          <p>Lifespan by chemistry, how to size a bank from your bill, and what a stored kilowatt-hour really costs.</p>
+          <p class="article-meta">18 min read · Updated 2026-11-22</p>
+          <a class='link-arrow' href='/how-long-do-solar-batteries-last'>Read the guide <span class="icon icon--arrow" aria-hidden="true"></span></a>
+        </article>
+        <article class="article-card fade-in">
+          <div class="learn-image"><img src="img/photos/learn-panels.jpg?v=98a80145" alt="Close-up of monocrystalline solar cells on a 450 W half-cut panel" width="1200" height="800" loading="lazy" decoding="async"></div>
+          <span class="learn-tag">Sizing</span>
+          <h3><a href='/solar-system-size-guide'>What size solar system do you need?</a></h3>
+          <p>Array size from annual kWh, roof space and climate — and the storage that goes with it.</p>
+          <p class="article-meta">10 min read · Updated 2026-11-15</p>
+          <a class='link-arrow' href='/solar-system-size-guide'>Read the guide <span class="icon icon--arrow" aria-hidden="true"></span></a>
+        </article>
+        <article class="article-card fade-in">
+          <div class="learn-image"><img src="img/photos/learn-cost.jpg?v=564a3d64" alt="Rooftop solar array with decorative screen at a residential property" width="1200" height="800" loading="lazy" decoding="async"></div>
+          <span class="learn-tag">Costs</span>
+          <h3><a href='/off-grid-solar-cost'>What off-grid solar really costs</a></h3>
+          <p>Where the money goes when there is no grid to fall back on, and why storage dominates the budget.</p>
+          <p class="article-meta">9 min read · Updated 2026-11-15</p>
+          <a class='link-arrow' href='/off-grid-solar-cost'>Read the guide <span class="icon icon--arrow" aria-hidden="true"></span></a>
+        </article>
+        <article class="article-card fade-in">
+          <div class="learn-image"><img src="img/photos/learn-net-metering.jpg?v=5dcc8be5" alt="Three-phase bi-directional energy meter used for net metering" width="1200" height="800" loading="lazy" decoding="async"></div>
+          <span class="learn-tag">System design</span>
+          <h3><a href='/solar-inverter-types'>Inverter types explained</a></h3>
+          <p>String, hybrid and off-grid inverters, continuous versus surge ratings, and which accept a lithium profile.</p>
+          <p class="article-meta">9 min read · Updated 2026-11-15</p>
+          <a class='link-arrow' href='/solar-inverter-types'>Read the guide <span class="icon icon--arrow" aria-hidden="true"></span></a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="footer-logo">
+            <span class="logo-icon"><span class="icon icon--sun" aria-hidden="true"></span></span>
+            SolarKit Central
+          </div>
+          <p>Complete residential and commercial solar kits with manufacturer-backed warranties. Equipment delivered across the USA; freight, duties and sales tax are itemized before you approve an order.</p>
+        </div>
+        <div>
+          <h4>Explore</h4>
+          <ul>
+            <li><a href="/">Home</a></li>
+            <li><a href='/products'>Solar kits</a></li>
+            <li><a href='/shop'>Components</a></li>
+            <li><a href='/compare'>Compare kits</a></li>
+            <li><a href='/learning-center'>Learning centre</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Company</h4>
+          <ul>
+            <li><a href='/about'>About us</a></li>
+            <li><a href='/installation'>Installation</a></li>
+            <li><a href='/commercial'>Commercial solar</a></li>
+            <li><a href='/financing'>Financing &amp; incentives</a></li>
+            <li><a href='/solar-calculator'>Savings calculator</a></li>
+            <li><a href='/testimonials'>Reviews</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Support</h4>
+          <ul>
+            <li><a href='/contact'>Contact us</a></li>
+            <li><a href='/faq'>FAQ</a></li>
+            <li><a href='/track-order'>Track your order</a></li>
+            <li><a href='/service-areas'>Service areas</a></li>
+            <li><a href='/brands'>Brands we stock</a></li>
+            <li><a href='/warranty'>Warranty</a></li>
+            <li><a href='/shipping-returns'>Shipping &amp; returns</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Contact us</h4>
+          <ul class="footer-contact">
+            <li>
+              <span class="contact-icon"><span class="icon icon--pin" aria-hidden="true"></span></span>
+              <span>4700 W Braker Lane, Suite 210<br>Austin, TX 78759</span>
+            </li>
+            <li>
+              <span class="contact-icon"><span class="icon icon--phone" aria-hidden="true"></span></span>
+              <span>Coming soon</span>
+            </li>
+            <li>
+              <span class="contact-icon"><span class="icon icon--mail" aria-hidden="true"></span></span>
+              <span>sales@solarkitcentral.com</span>
+            </li>
+            <li>
+              <span class="contact-icon"><span class="icon icon--clock" aria-hidden="true"></span></span>
+              <span>Mon–Fri: 8am–6pm CST<br>Sat: 9am–1pm CST</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 SolarKit Central LLC. All rights reserved.</p>
+        <div class="footer-bottom-links">
+          <a href='/privacy'>Privacy policy</a>
+          <a href='/terms'>Terms of sale</a>
+          <a href="sitemap.xml">Sitemap</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/analytics.js?v=2026-11-21" defer></script>
+  <script src="js/main.js?v=2026-11-21" defer></script>
+  <script src="js/quote-basket.js?v=2026-11-21" defer></script>
+
+</body>
+</html>

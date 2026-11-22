@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 420" width="760" height="420" role="img" aria-labelledby="title desc">
+  <title id="title">Sizing an off-grid cabin bank around the worst week</title>
+  <desc id="desc">Bar chart comparing daily energy use in a cabin across seasons, at 3 kilowatt-hours a day in summer rising to 6 in winter, against array production that falls in winter. The bank must cover the winter shortfall.</desc>
+  <rect width="760" height="420" fill="#FFFFFF"/>
+  <text x="40" y="36" font-family="Inter, Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#0C1A15">Size the cabin bank on its worst week, not its average</text>
+  <text x="40" y="58" font-family="Inter, Helvetica, Arial, sans-serif" font-size="12" fill="#8CA394">Daily energy used versus daily energy produced, by season</text>
+
+  <g font-family="Inter, Helvetica, Arial, sans-serif" font-size="11" fill="#8CA394">
+    <text x="40" y="88">kWh per day</text>
+  </g>
+
+  <g stroke="#E1DACB" stroke-width="1">
+    <line x1="80" y1="110" x2="700" y2="110"/>
+    <line x1="80" y1="170" x2="700" y2="170"/>
+    <line x1="80" y1="230" x2="700" y2="230"/>
+    <line x1="80" y1="290" x2="700" y2="290"/>
+  </g>
+  <g font-family="Inter, Helvetica, Arial, sans-serif" font-size="11" fill="#8CA394">
+    <text x="52" y="114">8</text>
+    <text x="52" y="174">6</text>
+    <text x="52" y="234">4</text>
+    <text x="52" y="294">2</text>
+  </g>
+
+  <g>
+    <rect x="110" y="230" width="52" height="80" fill="#F0B23C"/>
+    <rect x="170" y="200" width="52" height="110" fill="#2F6B52"/>
+    <text x="136" y="222" text-anchor="middle" font-family="Inter, Helvetica, Arial, sans-serif" font-size="10" fill="#8CA394">3.0</text>
+    <text x="196" y="192" text-anchor="middle" font-family="Inter, Helvetica, Arial, sans-serif" font-size="10" fill="#8CA394">4.5</text>
+
+    <rect x="270" y="230" width="52" height="80" fill="#F0B23C"/>
+    <rect x="330" y="170" width="52" height="140" fill="#2F6B52"/>
+    <text x="296" y="222" text-anchor="middle" font-family="Inter, Helvetica, Arial, sans-serif" font-size="10" fill="#8CA394">3.0</text>
+    <text x="356" y="162" text-anchor="middle" font-family="Inter, Helvetica, Arial, sans-serif" font-size="10" fill="#8CA394">5.4</text>
+
+    <rect x="430" y="200" width="52" height="110" fill="#F0B23C"/>
+    <rect x="490" y="230" width="52" height="80" fill="#2F6B52"/>
+    <text x="456" y="192" text-anchor="middle" font-family="Inter, Helvetica, Arial, sans-serif" font-size="10" fill="#8CA394">4.8</text>
+    <text x="516" y="222" text-anchor="middle" font-family="Inter, Helvetica, Arial, sans-serif" font-size="10" fill="#8CA394">2.6</text>
+
+    <rect x="590" y="170" width="52" height="140" fill="#F0B23C"/>
+    <rect x="650" y="270" width="52" height="40" fill="#2F6B52"/>
+    <text x="616" y="162" text-anchor="middle" font-family="Inter, Helvetica, Arial, sans-serif" font-size="10" fill="#8CA394">6.0</text>
+    <text x="676" y="262" text-anchor="middle" font-family="Inter, Helvetica, Arial, sans-serif" font-size="10" fill="#8CA394">1.4</text>
+  </g>
+
+  <g font-family="Inter, Helvetica, Arial, sans-serif" font-size="11" font-weight="600" fill="#0C1A15">
+    <text x="136" y="330" text-anchor="middle">Summer</text>
+    <text x="296" y="330" text-anchor="middle">Shoulder</text>
+    <text x="456" y="330" text-anchor="middle">Autumn</text>
+    <text x="616" y="330" text-anchor="middle">Deep winter</text>
+  </g>
+
+  <g font-family="Inter, Helvetica, Arial, sans-serif" font-size="11" fill="#8CA394">
+    <rect x="40" y="352" width="12" height="12" fill="#F0B23C"/>
+    <text x="60" y="363">Energy used</text>
+    <rect x="180" y="352" width="12" height="12" fill="#2F6B52"/>
+    <text x="200" y="363">Energy produced</text>
+  </g>
+
+  <text x="40" y="396" font-family="Inter, Helvetica, Arial, sans-serif" font-size="11" fill="#8CA394">Deep winter runs a 4.6 kWh daily deficit. Three days of autonomy needs roughly 14 kWh usable, or about 16 kWh nameplate at 90% depth.</text>
+</svg>

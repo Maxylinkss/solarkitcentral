@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 420" width="760" height="420" role="img" aria-labelledby="title desc">
+  <title id="title">Weight and volume for the same usable capacity</title>
+  <desc id="desc">Comparison showing that ten kilowatt-hours of usable capacity weighs about fifty kilograms in lithium iron phosphate and about five hundred kilograms in AGM lead-acid, using roughly a third of the volume.</desc>
+  <rect width="760" height="420" fill="#FFFFFF"/>
+  <text x="40" y="36" font-family="Inter, Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#0C1A15">Same 10 kWh usable — very different installation</text>
+  <text x="40" y="58" font-family="Inter, Helvetica, Arial, sans-serif" font-size="12" fill="#8CA394">Weight and volume of the battery bank alone, excluding racking</text>
+
+  <g font-family="Inter, Helvetica, Arial, sans-serif">
+    <text x="40" y="112" font-size="12" font-weight="600" fill="#0C1A15">LiFePO4</text>
+    <rect x="40" y="124" width="120" height="80" rx="3" fill="#F0B23C" fill-opacity="0.85"/>
+    <text x="100" y="170" text-anchor="middle" font-size="13" font-weight="600" fill="#0C1A15">≈110 kg</text>
+    <text x="180" y="150" font-size="11" fill="#8CA394">About a third of the volume.</text>
+    <text x="180" y="168" font-size="11" fill="#8CA394">Two people can hang it on a wall.</text>
+
+    <text x="40" y="252" font-size="12" font-weight="600" fill="#0C1A15">AGM</text>
+    <rect x="40" y="264" width="360" height="80" rx="3" fill="#2F6B52"/>
+    <text x="220" y="310" text-anchor="middle" font-size="13" font-weight="600" fill="#FFFFFF">≈500 kg</text>
+    <text x="420" y="292" font-size="11" fill="#8CA394">Needs a floor that takes the load,</text>
+    <text x="420" y="310" font-size="11" fill="#8CA394">plus access for lifting.</text>
+
+    <text x="40" y="378" font-size="11" fill="#8CA394">Half a tonne of lead is a structural question, not a shopping decision. Weight is often the factor that decides a cabin or van build.</text>
+    <text x="40" y="398" font-size="11" fill="#8CA394">Figures are approximate for the battery blocks; racking and enclosure add to both.</text>
+  </g>
+</svg>
