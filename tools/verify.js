@@ -7,6 +7,7 @@ const fs = require('fs');
 const path = require('path');
 
 const PUB = path.join(__dirname, '..', 'public');
+const ORIGIN = 'https://solarkitcentral.com';
 const missing = new Map();
 let refs = 0;
 let pages = 0;
@@ -33,8 +34,8 @@ for (const file of walk(PUB)) {
   pages++;
   const html = fs.readFileSync(file, 'utf8');
   const dir = path.dirname(path.relative(PUB, file));
-  for (const m of html.matchAll(/(?:src|href)="([^"]+)"/g)) {
-    const raw = m[1];
+  for (const m of html.matchAll(/(?:src|href)\s*=\s*["']([^"']+)["']/g)) {
+    const raw = m[1].startsWith(ORIGIN) ? (m[1].slice(ORIGIN.length) || '/') : m[1];
     if (!raw || /^(https?:|mailto:|tel:|data:|javascript:|\/\/|#)/.test(raw)) continue;
     refs++;
     const local = resolveLocal(raw);
@@ -67,9 +68,35 @@ for (const [ref, from] of [...missing].slice(0, 15)) console.log('  ' + ref + ' 
 const ver = new Map();
 for (const file of walk(PUB)) {
   const html = fs.readFileSync(file, 'utf8');
-  for (const m of html.matchAll(/(?:href|src)="([^"]+\?v=[^"]*)"/g)) ver.set(m[1], (ver.get(m[1]) || 0) + 1);
+  for (const m of html.matchAll(/(?:href|src)\s*=\s*["']([^"']+\?v=[^"']*)["']/g)) ver.set(m[1], (ver.get(m[1]) || 0) + 1);
 }
 console.log('asset versions: ' + [...ver.keys()].join(', '));
 
 const t404 = fs.readFileSync(path.join(PUB, '404.html'), 'utf8');
 console.log('404 title     : ' + ((t404.match(/<title>([^<]*)<\/title>/) || [])[1] || '(none)'));
+
+// ---- orphan check: every page must be reachable from at least one other page ----
+const allPages = walk(PUB).map((f) => path.relative(PUB, f).split(path.sep).join('/'));
+const inbound = new Map(allPages.map((p) => [p, 0]));
+const noindex = new Set();
+for (const file of walk(PUB)) {
+  const rel = path.relative(PUB, file).split(path.sep).join('/');
+  const dir = path.posix.dirname(rel);
+  const html = fs.readFileSync(file, 'utf8');
+  if (/<meta[^>]+name=["']robots["'][^>]*noindex/i.test(html)) noindex.add(rel);
+  const seen = new Set();
+  for (const m of html.matchAll(/(?:href|src)\s*=\s*["']([^"']+)["']/g)) {
+    const raw = m[1].startsWith(ORIGIN) ? (m[1].slice(ORIGIN.length) || '/') : m[1];
+    if (!raw || /^(https?:|mailto:|tel:|data:|javascript:|\/\/|#)/.test(raw)) continue;
+    const local = resolveLocal(raw);
+    if (!local) continue;
+    const abs = raw.startsWith('/') ? local : path.posix.normalize(path.posix.join(dir, local));
+    const page = abs.endsWith('.html') ? abs : abs + '.html';
+    if (!inbound.has(page) || page === rel || seen.has(page)) continue;
+    seen.add(page);
+    inbound.set(page, inbound.get(page) + 1);
+  }
+}
+const orphans = allPages.filter((p) => inbound.get(p) === 0 && p !== 'index.html' && p !== '404.html' && !noindex.has(p));
+console.log('orphan pages  : ' + orphans.length + (noindex.size ? '  (' + noindex.size + ' noindex page excluded: ' + [...noindex].join(', ') + ')' : ''));
+for (const p of orphans) console.log('  no inbound links: ' + p);
