@@ -237,6 +237,7 @@ document.addEventListener('DOMContentLoaded', function () {
           if (button) button.textContent = 'Request received';
           setNote('Thank you \u2014 a solar advisor will reply within 2 business hours.', 'is-success');
           form.reset();
+          document.dispatchEvent(new CustomEvent('sk:quote-sent'));
           window.setTimeout(function () {
             if (button) {
               button.innerHTML = originalLabel;
@@ -248,7 +249,7 @@ document.addEventListener('DOMContentLoaded', function () {
             button.innerHTML = originalLabel;
             button.disabled = false;
           }
-          setNote('We could not send that automatically. Please email info@solarkitcentral.com or call (512) 847-3290.', 'is-error');
+          setNote('We could not send that automatically. Please email sales@solarkitcentral.com and we will pick it up from there.', 'is-error');
         }
       };
 

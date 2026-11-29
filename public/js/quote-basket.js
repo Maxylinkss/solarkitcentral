@@ -76,11 +76,13 @@
     }, 3200);
   }
 
-  function add(item) {
+  function add(item, options) {
+    options = options || {};
     var items = read();
     var match = items.filter(function (entry) { return entry.id === item.id; })[0];
 
     if (match) {
+      if (options.once) return;
       match.qty = Math.min(MAX_QTY, Number(match.qty || 1) + 1);
     } else {
       items.push({
@@ -94,7 +96,17 @@
     }
 
     write(items);
-    toast(item.name + ' added to your quote list.');
+    if (!options.silent) toast(item.name + ' added to your quote list.');
+  }
+
+  function itemFrom(button) {
+    return {
+      id: button.getAttribute('data-id'),
+      name: button.getAttribute('data-name'),
+      price: button.getAttribute('data-price'),
+      meta: button.getAttribute('data-meta'),
+      url: button.getAttribute('data-url')
+    };
   }
 
   function remove(id) {
@@ -205,22 +217,46 @@
 
   /* -------------------------------------------------------- wiring */
   document.addEventListener('click', function (event) {
+    /* "Request a quote" on a product page: put that page's product on the
+       list, then open the quote form so it is already attached. Re-clicking
+       must not bump the quantity, hence once + silent. */
+    var goButton = event.target.closest('[data-quote-go]');
+    if (goButton) {
+      event.preventDefault();
+      var sku = goButton.getAttribute('data-quote-go');
+      var source = sku
+        ? document.querySelector('[data-quote-add][data-id="' + sku + '"]')
+        : null;
+      if (source) add(itemFrom(source), { once: true, silent: true });
+      window.location.href = goButton.getAttribute('href') || 'contact.html';
+      return;
+    }
+
     var addButton = event.target.closest('[data-quote-add]');
     if (addButton) {
       event.preventDefault();
-      add({
-        id: addButton.getAttribute('data-id'),
-        name: addButton.getAttribute('data-name'),
-        price: addButton.getAttribute('data-price'),
-        meta: addButton.getAttribute('data-meta'),
-        url: addButton.getAttribute('data-url')
-      });
+      add(itemFrom(addButton));
       return;
     }
 
     if (event.target.closest('[data-basket-clear]')) {
       write([]);
       renderCart();
+    }
+  });
+
+  /* The quote form fires this once a request has actually been sent, so the
+     badge and the form preview stop showing a list that was already sent. */
+  document.addEventListener('sk:quote-sent', function () {
+    write([]);
+
+    var field = document.getElementById('quoteItems');
+    if (field) field.value = '';
+
+    var preview = document.querySelector('[data-quote-summary]');
+    if (preview) {
+      preview.hidden = true;
+      preview.innerHTML = '';
     }
   });
 
