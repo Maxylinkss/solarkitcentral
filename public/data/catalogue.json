@@ -189,7 +189,7 @@
       "warranty": "5-year product (extendable to 10)",
       "specs": [
         "12 kW AC",
-        "208/480V three-phase",
+        "400V three-phase",
         "Commercial monitoring"
       ],
       "blurb": "Commercial-grade three-phase inverter for workshops, farms and small offices.",
@@ -205,62 +205,66 @@
       "stock": "in-stock",
       "warranty": "5-year product / 6,000 cycles",
       "specs": [
-        "5 kWh usable",
+        "4.8 kWh nominal",
+        "4.32 kWh usable",
         "LiFePO4",
         "Wall mount"
       ],
-      "blurb": "Pylontech US5000 — the industry-standard 5kWh wall-mounted battery. 6,000 cycles at 90% DoD, expandable to 40kWh.",
+      "blurb": "Pylontech US5000 — the industry-standard 4.8kWh wall-mounted battery. 6,000 cycles at 90% DoD, expandable to 40kWh.",
       "photo": "shop-battery-5"
     },
     {
       "category": "Batteries",
-      "name": "13.5kWh LFP Battery",
-      "brand": "Pylontech US3000C (3-pack)",
+      "name": "14.4kWh LFP Battery",
+      "brand": "Pylontech US5000 (3-pack)",
       "sku": "BT-135LFP-PYT",
       "price": 5999,
       "unit": "each",
       "stock": "in-stock",
       "warranty": "5-year product / 6,000 cycles",
       "specs": [
-        "13.5 kWh usable",
+        "14.4 kWh nominal",
+        "12.96 kWh usable",
         "LiFePO4",
         "Indoor or outdoor rated"
       ],
-      "blurb": "Three Pylontech US3000C modules for 13.5kWh. The standard battery in our off-grid and luxury kits.",
+      "blurb": "Three Pylontech US5000 modules for 14.4kWh. The standard battery in our off-grid and luxury kits.",
       "photo": "shop-battery-13"
     },
     {
       "category": "Batteries",
-      "name": "20kWh LFP Battery",
-      "brand": "Pylontech US2000C (4-pack)",
+      "name": "19.2kWh LFP Battery",
+      "brand": "Pylontech US5000 (4-pack)",
       "sku": "BT-20LFP-PYT",
       "price": 8499,
       "unit": "each",
       "stock": "low-stock",
       "warranty": "5-year product / 6,000 cycles",
       "specs": [
-        "20 kWh usable",
+        "19.2 kWh nominal",
+        "17.28 kWh usable",
         "LiFePO4",
         "Stackable"
       ],
-      "blurb": "Four Pylontech US2000C modules for 20kWh. For homes with heat pumps or EVs that need full evening coverage.",
+      "blurb": "Four Pylontech US5000 modules for 19.2kWh. For homes with heat pumps or EVs that need full evening coverage.",
       "photo": "shop-battery-20"
     },
     {
       "category": "Batteries",
-      "name": "27kWh Battery Rack",
-      "brand": "Pylontech US3000C (6-pack)",
+      "name": "28.8kWh Battery Rack",
+      "brand": "Pylontech US5000 (6-pack)",
       "sku": "BT-27RACK-PYT",
       "price": 10999,
       "unit": "each",
       "stock": "special-order",
       "warranty": "5-year product / 6,000 cycles",
       "specs": [
-        "27 kWh usable",
+        "28.8 kWh nominal",
+        "25.92 kWh usable",
         "Rack-mounted",
-        "Expandable to 40kWh"
+        "Expandable to 38.4kWh"
       ],
-      "blurb": "Six Pylontech US3000C modules in a rack cabinet. Expandable as your loads grow.",
+      "blurb": "Six Pylontech US5000 modules in a rack cabinet. Expandable as your loads grow.",
       "photo": "shop-battery-27"
     },
     {
@@ -623,18 +627,18 @@
     {
       "category": "Inverters",
       "name": "15kW Hybrid Inverter",
-      "brand": "Sunsynk 15kW Hybrid",
-      "sku": "IN-15KH-SNK",
+      "brand": "Felicity Solar IVGM15KLP3G1",
+      "sku": "IN-15KH-FLC",
       "price": 4299,
       "unit": "each",
       "stock": "special-order",
       "warranty": "5-year product (extendable to 10)",
       "specs": [
-        "15 kW AC",
+        "16 kW AC",
         "Dual battery input",
         "Whole-home backup"
       ],
-      "blurb": "Sunsynk 15kW hybrid for luxury residential. Powers large homes and charges multiple battery banks.",
+      "blurb": "Felicity Solar 15kW hybrid for luxury residential. Powers large homes and charges multiple battery banks.",
       "photo": "shop-inverter-15kw"
     },
     {
@@ -681,7 +685,8 @@
       "stock": "in-stock",
       "warranty": "5-year product / 6,000 cycles",
       "specs": [
-        "10 kWh usable",
+        "9.6 kWh nominal",
+        "8.64 kWh usable",
         "LiFePO4",
         "Wall mount"
       ],
@@ -690,7 +695,7 @@
     },
     {
       "category": "Batteries",
-      "name": "40kWh Battery Bank",
+      "name": "38.4kWh Battery Bank",
       "brand": "Pylontech US5000 (8-pack)",
       "sku": "BT-40LFP-PYT",
       "price": 16999,
@@ -698,7 +703,8 @@
       "stock": "special-order",
       "warranty": "5-year product / 6,000 cycles",
       "specs": [
-        "40 kWh usable",
+        "38.4 kWh nominal",
+        "34.56 kWh usable",
         "LiFePO4",
         "Rack-mounted"
       ],
@@ -715,7 +721,8 @@
       "stock": "in-stock",
       "warranty": "5-year product / 6,000 cycles",
       "specs": [
-        "5.1 kWh usable",
+        "5.12 kWh nominal",
+        "4.6 kWh usable",
         "LiFePO4",
         "Wall mount"
       ],
@@ -732,7 +739,8 @@
       "stock": "in-stock",
       "warranty": "5-year product / 6,000 cycles",
       "specs": [
-        "10 kWh usable",
+        "10.24 kWh nominal",
+        "9.2 kWh usable",
         "LiFePO4",
         "Wall mount"
       ],
@@ -1951,7 +1959,7 @@
       "kw": 5,
       "country": "Mauritius",
       "year": 2024,
-      "scope": "Rooftop array with a 5.12 kWh lithium battery.",
+      "scope": "Rooftop array with a 4.8 kWh lithium battery.",
       "photo": "gallery-04"
     },
     {

@@ -236,7 +236,7 @@
   "shop-battery-27": {
     "slot": "shop-battery-27",
     "query": "rack mounted lifepo4 battery cabinet 48v",
-    "alt": "Pylontech battery rack, populated with US3000C modules",
+    "alt": "Pylontech battery rack, populated with US5000 modules",
     "brief": "",
     "file": "img/photos/prod-bt-27rack-pyt.jpg",
     "bytes": 62078,

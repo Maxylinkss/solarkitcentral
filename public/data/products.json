@@ -212,7 +212,7 @@
         },
         {
           "q": "Which battery do you recommend adding later?",
-          "a": "The Pylontech US5000 (5kWh) is the most popular starting point at $2,499. It pairs natively with the Sunsynk 8kW hybrid. You can stack up to 8 modules for 40kWh."
+          "a": "The Pylontech US5000 (4.8kWh) is the most popular starting point at $2,499. It pairs natively with the Sunsynk 8kW hybrid. You can stack up to 8 modules for 40kWh."
         },
         {
           "q": "Is export allowed in my area?",
@@ -336,8 +336,8 @@
       "systemKw": 10,
       "image": "img/photos/kit-10kw-off-grid.jpg",
       "imageAlt": "10kW off-grid solar system with battery storage for rural property",
-      "summary": "Complete energy independence: 20 Jinko panels, Sunsynk off-grid inverter, and 13.5kWh Pylontech battery for homes beyond the meter.",
-      "description": "The off-grid kit is designed for cabins, rural properties and anyone who cannot rely on the utility. Twenty 500W Jinko Tiger Neo panels charge a 13.5kWh Pylontech US3000C battery bank through a Sunsynk 10kW off-grid inverter that supplies a standard 120/240V panel. It is a working system, not a backup add-on, so sizing is based on your daily kWh use rather than your bill.",
+      "summary": "Complete energy independence: 20 Jinko panels, Sunsynk off-grid inverter, and 14.4kWh Pylontech battery for homes beyond the meter.",
+      "description": "The off-grid kit is designed for cabins, rural properties and anyone who cannot rely on the utility. Twenty 500W Jinko Tiger Neo panels charge a 14.4kWh Pylontech US5000 battery bank through a Sunsynk 10kW off-grid inverter that supplies a standard 120/240V panel. It is a working system, not a backup add-on, so sizing is based on your daily kWh use rather than your bill.",
       "bestFor": [
         "Cabins and rural properties",
         "Sites where grid connection is costly or unavailable",
@@ -347,7 +347,7 @@
       "includes": [
         "20 × Jinko Solar Tiger Neo 500W panels",
         "Sunsynk 10kW off-grid inverter/charger",
-        "3 × Pylontech US3000C batteries (13.5kWh total)",
+        "3 × Pylontech US5000 batteries (14.4kWh total)",
         "Unirac ground-mount rails and clamps",
         "Stäubli MC4 connectors and battery cabling",
         "Square D DC and AC disconnects",
@@ -358,7 +358,7 @@
         "Rated output": "10,000 W DC",
         "Panel count": "20 × Jinko 500W Tiger Neo",
         "Inverter": "Sunsynk 10kW off-grid inverter/charger",
-        "Battery": "13.5 kWh Pylontech US3000C (3 modules, included)",
+        "Battery": "14.4 kWh Pylontech US5000 (3 modules, included)",
         "Estimated production": "14,000 kWh per year",
         "Roof space": "≈600 sq ft (or ground mount)",
         "Backup": "Whole-home, battery supplied",
@@ -369,7 +369,7 @@
       "faqs": [
         {
           "q": "Will it run air conditioning overnight?",
-          "a": "A 13.5kWh battery will run an efficient mini-split for several hours, but continuous central air overnight usually needs a second battery bank. We size storage from your evening load."
+          "a": "A 14.4kWh battery will run an efficient mini-split for several hours, but continuous central air overnight usually needs a second battery bank. We size storage from your evening load."
         },
         {
           "q": "Can I connect it to the grid later?",
@@ -387,8 +387,8 @@
       "systemKw": 15,
       "image": "img/photos/kit-15kw-luxury.jpg",
       "imageAlt": "15kW luxury solar system with dual battery storage",
-      "summary": "The flagship residential package: 30 Jinko panels, Sunsynk 15kW hybrid inverter, and 27kWh Pylontech storage for large homes with pools and multiple EVs.",
-      "description": "The 15kW Luxury pairs thirty 500W Jinko Tiger Neo panels with dual 13.5kWh Pylontech batteries (27kWh total) and a Sunsynk 15kW premium hybrid inverter. It produces around 21,000 kWh a year and keeps the house running through an outage. This is the package for a large, all-electric home that wants both low bills and genuine resilience.",
+      "summary": "The flagship residential package: 30 Jinko panels, Felicity Solar 15kW hybrid inverter, and 28.8kWh Pylontech storage for large homes with pools and multiple EVs.",
+      "description": "The 15kW Luxury pairs thirty 500W Jinko Tiger Neo panels with dual 14.4kWh Pylontech batteries (28.8kWh total) and a Felicity Solar 15kW hybrid inverter. It produces around 21,000 kWh a year and keeps the house running through an outage. This is the package for a large, all-electric home that wants both low bills and genuine resilience.",
       "bestFor": [
         "Homes over 3,500 sq ft",
         "Households using 1,600–2,200 kWh per month",
@@ -397,8 +397,8 @@
       ],
       "includes": [
         "30 × Jinko Solar Tiger Neo 500W panels",
-        "Sunsynk 15kW premium hybrid inverter",
-        "6 × Pylontech US3000C batteries (27kWh total)",
+        "Felicity Solar 15kW hybrid inverter",
+        "6 × Pylontech US5000 batteries (28.8kWh total)",
         "Unirac SRP4 roof-mount rails and clamps",
         "Stäubli MC4 connectors and DC wiring",
         "Square D whole-home transfer switch and disconnects",
@@ -408,8 +408,8 @@
       "specs": {
         "Rated output": "15,000 W DC",
         "Panel count": "30 × Jinko 500W Tiger Neo",
-        "Inverter": "Sunsynk 15kW hybrid",
-        "Battery": "27 kWh Pylontech US3000C (6 modules)",
+        "Inverter": "Felicity Solar 15kW hybrid",
+        "Battery": "28.8 kWh Pylontech US5000 (6 modules)",
         "Estimated production": "21,000 kWh per year",
         "Roof space": "≈900 sq ft",
         "Backup": "Whole-home",
@@ -419,7 +419,7 @@
       },
       "faqs": [
         {
-          "q": "How long will 27kWh last in an outage?",
+          "q": "How long will 28.8kWh last in an outage?",
           "a": "An efficient home using 25–30kWh a day can run essential and most normal loads for a day, longer if you avoid heavy appliances and the sun returns each morning to recharge."
         },
         {
