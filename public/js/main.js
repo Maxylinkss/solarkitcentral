@@ -45,8 +45,8 @@ document.addEventListener('DOMContentLoaded', function () {
     const bar = document.createElement('div');
     bar.className = 'sticky-cta';
     bar.innerHTML =
-      '<a class="btn btn-secondary" href="tel:+15128473290">' +
-        '<span class="icon icon--phone" aria-hidden="true"></span>Call us' +
+      '<a class="btn btn-secondary" href="mailto:sales@solarkitcentral.com">' +
+        '<span class="icon icon--mail" aria-hidden="true"></span>Email us' +
       '</a>' +
       '<a class="btn btn-primary" href="contact.html">Get a quote</a>';
     document.body.appendChild(bar);
