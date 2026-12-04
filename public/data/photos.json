@@ -110,144 +110,144 @@
   "shop-inverter-5kw-hybrid": {
     "slot": "shop-inverter-5kw-hybrid",
     "query": "5kw hybrid solar inverter",
-    "alt": "5kW Hybrid Inverter — supplier product photo",
+    "alt": "Sunsynk 5kW hybrid inverter",
     "brief": "",
     "file": "img/photos/prod-in-5kh-snk.jpg",
-    "bytes": 13967,
-    "width": 800,
+    "bytes": 27261,
+    "width": 1200,
     "height": 800,
     "credit": {
-      "author": "Made-in-China supplier",
-      "licence": "Supplier product photo — confirm written permission before launch",
-      "licenceUrl": "https://www.made-in-china.com/",
-      "source": "https://www.made-in-china.com/",
-      "title": "High Quality Home Energy Storage Systems Hybrid Solar System 5kw 3 Phase Wall Mounted Type"
+      "author": "Sunsynk",
+      "licence": "Manufacturer product image",
+      "licenceUrl": "https://www.sunsynk.org/",
+      "source": "https://www.sunsynk.org/products/inverters",
+      "title": "Sunsynk Classic Ecco 3.6-5kW hybrid inverter"
     },
     "downloaded": "2026-11-19"
   },
   "shop-inverter-8kw": {
     "slot": "shop-inverter-8kw",
     "query": "8kw hybrid solar inverter",
-    "alt": "8kW Hybrid Inverter — supplier product photo",
+    "alt": "Sunsynk 8kW hybrid inverter",
     "brief": "",
     "file": "img/photos/prod-in-8kh-snk.jpg",
-    "bytes": 38844,
+    "bytes": 24160,
     "width": 1200,
-    "height": 1200,
+    "height": 800,
     "credit": {
-      "author": "wonvolt · Made-in-China supplier",
-      "licence": "Supplier product photo — confirm written permission before launch",
-      "licenceUrl": "https://wonvolt.en.made-in-china.com/product/TAjUPMODENhc/China-5kw-6kw-8kw-10kw-12kw-Hybrid-off-Grid-Bidirectional-Inverter-with-Lithium-Ion-Battery-Solar-Energy-System.html",
-      "source": "https://wonvolt.en.made-in-china.com/product/TAjUPMODENhc/China-5kw-6kw-8kw-10kw-12kw-Hybrid-off-Grid-Bidirectional-Inverter-with-Lithium-Ion-Battery-Solar-Energy-System.html",
-      "title": "5kw 6kw 8kw 10kw 12kw Hybrid off Grid Bidirectional Inverter with Lithium Ion Battery Solar Energy System"
+      "author": "Sunsynk",
+      "licence": "Manufacturer product image",
+      "licenceUrl": "https://www.sunsynk.org/",
+      "source": "https://www.sunsynk.org/products/inverters",
+      "title": "Sunsynk Classic Ecco 7-8kW hybrid inverter"
     },
     "downloaded": "2026-11-19"
   },
   "shop-inverter-10kw": {
     "slot": "shop-inverter-10kw",
     "query": "10kw hybrid solar inverter",
-    "alt": "10kW Hybrid Inverter — supplier product photo",
+    "alt": "Sunsynk 10kW hybrid inverter",
     "brief": "",
     "file": "img/photos/prod-in-10kh-snk.jpg",
-    "bytes": 41655,
+    "bytes": 26078,
     "width": 1200,
-    "height": 900,
+    "height": 800,
     "credit": {
-      "author": "wesunplus · Made-in-China supplier",
-      "licence": "Supplier product photo — confirm written permission before launch",
-      "licenceUrl": "https://wesunplus.en.made-in-china.com/product/vwtfoHMXksGS/China-Sunplus-10kw-Pure-Sine-Wave-Solar-PV-Inverter-for-Hybrid-Solar-System-with-CSA.html",
-      "source": "https://wesunplus.en.made-in-china.com/product/vwtfoHMXksGS/China-Sunplus-10kw-Pure-Sine-Wave-Solar-PV-Inverter-for-Hybrid-Solar-System-with-CSA.html",
-      "title": "Sunplus 10kw Pure Sine Wave Solar PV Inverter for Hybrid Solar System with CSA"
+      "author": "Sunsynk",
+      "licence": "Manufacturer product image",
+      "licenceUrl": "https://www.sunsynk.org/",
+      "source": "https://www.sunsynk.org/products/inverters",
+      "title": "Sunsynk Classic 10-12kW hybrid inverter"
     },
     "downloaded": "2026-11-19"
   },
   "shop-inverter-12kw": {
     "slot": "shop-inverter-12kw",
     "query": "12kw three phase hybrid solar inverter",
-    "alt": "12kW Three-Phase Inverter — supplier product photo",
+    "alt": "Sunsynk 12kW three-phase hybrid inverter",
     "brief": "",
     "file": "img/photos/prod-in-12k3p-snk.jpg",
-    "bytes": 38129,
+    "bytes": 28745,
     "width": 1200,
-    "height": 1200,
+    "height": 800,
     "credit": {
-      "author": "powerwall · Made-in-China supplier",
-      "licence": "Supplier product photo — confirm written permission before launch",
-      "licenceUrl": "https://powerwall.en.made-in-china.com/product/WZoTSJGchqhm/China-Uninterruptible-Power-Supply-12kw-Hybrid-Solar-Air-Conditioner-Inverter-off-Grid-on-Grid-High-Voltage-3-Phase-Solar-Power-Inverter.html",
-      "source": "https://powerwall.en.made-in-china.com/product/WZoTSJGchqhm/China-Uninterruptible-Power-Supply-12kw-Hybrid-Solar-Air-Conditioner-Inverter-off-Grid-on-Grid-High-Voltage-3-Phase-Solar-Power-Inverter.html",
-      "title": "Uninterruptible Power Supply 12kw Hybrid Solar Air Conditioner Inverter off Grid on Grid High Voltage 3 Phase Solar Power Inverter"
+      "author": "Sunsynk",
+      "licence": "Manufacturer product image",
+      "licenceUrl": "https://www.sunsynk.org/",
+      "source": "https://www.sunsynk.org/products/inverters",
+      "title": "Sunsynk Classic 8-12kW three-phase hybrid inverter"
     },
     "downloaded": "2026-11-19"
   },
   "shop-battery-5": {
     "slot": "shop-battery-5",
     "query": "5kwh 51.2v wall mounted lifepo4 battery",
-    "alt": "5kWh LFP Battery — supplier product photo",
+    "alt": "Pylontech US5000 4.8kWh lithium battery",
     "brief": "",
     "file": "img/photos/prod-bt-5lfp-pyt.jpg",
-    "bytes": 59490,
+    "bytes": 23534,
     "width": 1200,
-    "height": 1200,
+    "height": 800,
     "credit": {
-      "author": "xinbenenergy · Made-in-China supplier",
-      "licence": "Supplier product photo — confirm written permission before launch",
-      "licenceUrl": "https://xinbenenergy.en.made-in-china.com/product/UplYhdRCLZVS/China-5kwh-51-2V-314ah-LiFePO4-Wall-Mounted-Home-Solar-Battery-for-Home-Solar-Energy-Storage-Hybrid-System-Kit.html",
-      "source": "https://xinbenenergy.en.made-in-china.com/product/UplYhdRCLZVS/China-5kwh-51-2V-314ah-LiFePO4-Wall-Mounted-Home-Solar-Battery-for-Home-Solar-Energy-Storage-Hybrid-System-Kit.html",
-      "title": "5kwh 51.2V 314ah LiFePO4 Wall Mounted Home Solar Battery for Home Solar Energy Storage Hybrid System Kit"
+      "author": "Pylontech",
+      "licence": "Distributor product image",
+      "licenceUrl": "https://www.pylontech.us/products/us5000",
+      "source": "https://shop.frankensolar.ca/pylontech-us5000/",
+      "title": "Pylontech US5000 48V 100Ah LFP battery"
     },
     "downloaded": "2026-11-19"
   },
   "shop-battery-13": {
     "slot": "shop-battery-13",
     "query": "15kwh lifepo4 solar battery",
-    "alt": "13.5kWh LFP Battery — supplier product photo",
+    "alt": "Pylontech US5000 battery stack",
     "brief": "",
     "file": "img/photos/prod-bt-135lfp-pyt.jpg",
-    "bytes": 41610,
+    "bytes": 43046,
     "width": 1200,
-    "height": 1200,
+    "height": 800,
     "credit": {
-      "author": "powerwall · Made-in-China supplier",
-      "licence": "Supplier product photo — confirm written permission before launch",
-      "licenceUrl": "https://powerwall.en.made-in-china.com/product/fZTGMeJKYrAN/China-Solar-Panel-System-Powerwall-Byd-LiFePO4-Batterie-51-2V-LiFePO4-48V-280ah-300ah-Lithium-Solar-Battery-14-34kwh-15kwh-Lithium-Ion-Batteries.html",
-      "source": "https://powerwall.en.made-in-china.com/product/fZTGMeJKYrAN/China-Solar-Panel-System-Powerwall-Byd-LiFePO4-Batterie-51-2V-LiFePO4-48V-280ah-300ah-Lithium-Solar-Battery-14-34kwh-15kwh-Lithium-Ion-Batteries.html",
-      "title": "Solar Panel System Powerwall Byd LiFePO4 Batterie 51.2V LiFePO4 48V 280ah 300ah Lithium Solar Battery 14.34kwh 15kwh Lithium Ion Batteries"
+      "author": "Pylontech",
+      "licence": "Distributor product image",
+      "licenceUrl": "https://www.pylontech.us/products/us5000",
+      "source": "https://shop.frankensolar.ca/pylontech-us5000/",
+      "title": "Pylontech US5000 stacked modules"
     },
     "downloaded": "2026-11-19"
   },
   "shop-battery-20": {
     "slot": "shop-battery-20",
     "query": "20kwh lifepo4 battery pack",
-    "alt": "20kWh LFP Battery — supplier product photo",
+    "alt": "Pylontech battery stack",
     "brief": "",
     "file": "img/photos/prod-bt-20lfp-pyt.jpg",
-    "bytes": 57642,
+    "bytes": 43046,
     "width": 1200,
-    "height": 1200,
+    "height": 800,
     "credit": {
-      "author": "yisonbattery · Made-in-China supplier",
-      "licence": "Supplier product photo — confirm written permission before launch",
-      "licenceUrl": "https://yisonbattery.en.made-in-china.com/product/VdufOoEbEFAL/China-Modular-Stacked-Home-Solar-Battery-LiFePO4-51-2V-48V-100ah-200ah-300ah-5kwh-10kwh-20kwh-50kwh-Lithium-Ion-Battery-Pack-for-Home-Energy-Storage.html",
-      "source": "https://yisonbattery.en.made-in-china.com/product/VdufOoEbEFAL/China-Modular-Stacked-Home-Solar-Battery-LiFePO4-51-2V-48V-100ah-200ah-300ah-5kwh-10kwh-20kwh-50kwh-Lithium-Ion-Battery-Pack-for-Home-Energy-Storage.html",
-      "title": "Modular Stacked Home Solar Battery LiFePO4 51.2V 48V 100ah 200ah 300ah 5kwh 10kwh 20kwh 50kwh Lithium Ion Battery Pack for Home Energy Storage"
+      "author": "Pylontech",
+      "licence": "Distributor product image",
+      "licenceUrl": "https://www.pylontech.us/products/us5000",
+      "source": "https://shop.frankensolar.ca/pylontech-us5000/",
+      "title": "Pylontech US5000 stacked modules"
     },
     "downloaded": "2026-11-19"
   },
   "shop-battery-27": {
     "slot": "shop-battery-27",
     "query": "rack mounted lifepo4 battery cabinet 48v",
-    "alt": "27kWh Battery Rack — supplier product photo",
+    "alt": "Pylontech battery rack, populated with US3000C modules",
     "brief": "",
     "file": "img/photos/prod-bt-27rack-pyt.jpg",
-    "bytes": 37541,
-    "width": 800,
+    "bytes": 62078,
+    "width": 1200,
     "height": 800,
     "credit": {
-      "author": "networkcabient · Made-in-China supplier",
-      "licence": "Supplier product photo — confirm written permission before launch",
-      "licenceUrl": "https://networkcabient.en.made-in-china.com/product/oEURFfPYgkcj/China-Cabinet-160-48V-24V-Lithium-200ah-12V-400ah-3-2V-100ah-LiFePO4-Cell-Battery-Home-Solar-Energy-Storage-System-Container.html",
-      "source": "https://networkcabient.en.made-in-china.com/product/oEURFfPYgkcj/China-Cabinet-160-48V-24V-Lithium-200ah-12V-400ah-3-2V-100ah-LiFePO4-Cell-Battery-Home-Solar-Energy-Storage-System-Container.html",
-      "title": "Cabinet 160 48V 24V Lithium 200ah 12V 400ah 3.2V 100ah LiFePO4 Cell Battery Home Solar Energy Storage System Container"
+      "author": "Pylontech",
+      "licence": "Distributor product image",
+      "licenceUrl": "https://www.pylontech.us/products/us5000",
+      "source": "https://shop.frankensolar.ca/pylontech-us5000/",
+      "title": "Pylontech battery rack, populated"
     },
     "downloaded": "2026-11-19"
   },
@@ -974,36 +974,36 @@
   "shop-battery-10": {
     "slot": "shop-battery-10",
     "query": "10kwh 51.2v lifepo4 solar battery",
-    "alt": "10kWh LFP Battery — supplier product photo",
+    "alt": "Pylontech US5000 battery pair",
     "brief": "",
     "file": "img/photos/prod-bt-10lfp-pyt.jpg",
-    "bytes": 53645,
+    "bytes": 29326,
     "width": 1200,
-    "height": 1200,
+    "height": 800,
     "credit": {
-      "author": "powerwall · Made-in-China supplier",
-      "licence": "Supplier product photo — confirm written permission before launch",
-      "licenceUrl": "https://powerwall.en.made-in-china.com/product/BtwYalZvAbkx/China-Gsl-Energy-High-Voltage-51-2V-10kwh-Lithium-Ion-Battery-Stackable-All-in-One-LiFePO4-Solar-Energy-Storage-System-BMS-Home-Use.html",
-      "source": "https://powerwall.en.made-in-china.com/product/BtwYalZvAbkx/China-Gsl-Energy-High-Voltage-51-2V-10kwh-Lithium-Ion-Battery-Stackable-All-in-One-LiFePO4-Solar-Energy-Storage-System-BMS-Home-Use.html",
-      "title": "Gsl Energy High Voltage 51.2V 10kwh Lithium Ion Battery Stackable All-in-One LiFePO4 Solar Energy Storage System BMS Home Use"
+      "author": "Pylontech",
+      "licence": "Distributor product image",
+      "licenceUrl": "https://www.pylontech.us/products/us5000",
+      "source": "https://shop.frankensolar.ca/pylontech-us5000/",
+      "title": "Pylontech US5000 48V battery, angled"
     },
     "downloaded": "2026-11-19"
   },
   "shop-battery-40": {
     "slot": "shop-battery-40",
     "query": "40kwh battery bank solar energy storage",
-    "alt": "40kWh Battery Bank — supplier product photo",
+    "alt": "Pylontech battery rack bank",
     "brief": "",
     "file": "img/photos/prod-bt-40lfp-pyt.jpg",
-    "bytes": 34242,
+    "bytes": 62078,
     "width": 1200,
-    "height": 1200,
+    "height": 800,
     "credit": {
-      "author": "hanxing · Made-in-China supplier",
-      "licence": "Supplier product photo — confirm written permission before launch",
-      "licenceUrl": "https://hanxing.en.made-in-china.com/product/kYxrNzyoZVWh/China-Home-Storage-Battery-for-Solar-System-30kwh-40kwh-Stackable-Wall-Mounted-Lithium-Batteries.html",
-      "source": "https://hanxing.en.made-in-china.com/product/kYxrNzyoZVWh/China-Home-Storage-Battery-for-Solar-System-30kwh-40kwh-Stackable-Wall-Mounted-Lithium-Batteries.html",
-      "title": "Home Storage Battery for Solar System 30kwh 40kwh Stackable Wall Mounted Lithium Batteries"
+      "author": "Pylontech",
+      "licence": "Distributor product image",
+      "licenceUrl": "https://www.pylontech.us/products/us5000",
+      "source": "https://shop.frankensolar.ca/pylontech-us5000/",
+      "title": "Pylontech battery rack, populated"
     },
     "downloaded": "2026-11-19"
   },
