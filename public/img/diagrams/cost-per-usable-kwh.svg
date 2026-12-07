@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 400" width="760" height="400" role="img" aria-labelledby="title desc">
   <title id="title">Equipment cost per usable kilowatt-hour</title>
-  <desc id="desc">Range chart showing typical 2026 US equipment cost per usable kilowatt-hour: lead-acid about 350 to 500 dollars, NMC about 600 to 800 dollars, and LFP about 280 to 400 dollars.</desc>
+  <desc id="desc">Range chart showing typical 2026 US equipment cost per usable kilowatt-hour: lead-acid about 175 to 250 dollars, NMC about 300 to 400 dollars, and LFP about 140 to 200 dollars.</desc>
   <rect width="760" height="400" fill="#FFFFFF"/>
   <text x="30" y="34" font-family="Inter, Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#0C1A15">Equipment cost per usable kWh (typical 2026 US range)</text>
   <g font-family="Inter, Helvetica, Arial, sans-serif" font-size="13" fill="#0C1A15">
@@ -14,16 +14,16 @@
     <line x1="355" y1="243" x2="422" y2="243" stroke="#2F6B52"/>
   </g>
   <g font-family="Inter, Helvetica, Arial, sans-serif" font-size="12" font-weight="600">
-    <text x="492" y="108" fill="#55655D">$350 to $500</text>
-    <text x="658" y="178" fill="#D69A29">$600 to $800</text>
-    <text x="436" y="248" fill="#2F6B52">$280 to $400</text>
+    <text x="492" y="108" fill="#55655D">$175 to $250</text>
+    <text x="658" y="178" fill="#D69A29">$300 to $400</text>
+    <text x="436" y="248" fill="#2F6B52">$140 to $200</text>
   </g>
   <line x1="200" y1="290" x2="700" y2="290" stroke="#0C1A15" stroke-width="1.5"/>
   <g font-family="Inter, Helvetica, Arial, sans-serif" font-size="11" fill="#8CA394">
     <text x="200" y="308" text-anchor="middle">$0</text>
-    <text x="367" y="308" text-anchor="middle">$300</text>
-    <text x="533" y="308" text-anchor="middle">$600</text>
-    <text x="700" y="308" text-anchor="middle">$900</text>
+    <text x="367" y="308" text-anchor="middle">$150</text>
+    <text x="533" y="308" text-anchor="middle">$300</text>
+    <text x="700" y="308" text-anchor="middle">$450</text>
   </g>
-  <text x="30" y="346" font-family="Inter, Helvetica, Arial, sans-serif" font-size="11" fill="#8CA394">Equipment only, per usable not nameplate kWh. A turnkey installed home battery usually adds $300 to $600 per usable kWh.</text>
+  <text x="30" y="346" font-family="Inter, Helvetica, Arial, sans-serif" font-size="11" fill="#8CA394">Equipment only, per usable not nameplate kWh. A turnkey installed home battery usually adds $150 to $300 per usable kWh.</text>
 </svg>
