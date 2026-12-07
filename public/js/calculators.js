@@ -8,7 +8,7 @@
 (function () {
   'use strict';
 
-  var RATE_DEFAULT = 18.3;          // cents / kWh, US average
+  var RATE_DEFAULT = 9.15;          // cents / kWh, US average
   var PRODUCTION_PER_KW = 1400;     // kWh per kW per year, moderate sun
   var DEGRADATION = 0.005;          // 0.5% per year
   var ESCALATION = 0.025;           // 2.5% utility rate growth
@@ -25,14 +25,14 @@
   };
 
   var KITS = [
-    { slug: '3kw-starter', name: '3kW Starter Solar Kit', kw: 3, price: 8999 },
-    { slug: '5kw-basic', name: '5kW Basic Home Solar', kw: 5, price: 12499 },
-    { slug: '7kw-standard', name: '7kW Standard Home Solar', kw: 7, price: 15999 },
-    { slug: '8kw-complete', name: '8kW Complete Home Solar', kw: 8, price: 18499 },
-    { slug: '10kw-premium', name: '10kW Premium Home Solar', kw: 10, price: 22999 },
-    { slug: '12kw-whole-home', name: '12kW Whole Home Solar', kw: 12, price: 26999 },
-    { slug: '15kw-luxury', name: '15kW Luxury Solar + 2 Batteries', kw: 15, price: 38999 },
-    { slug: '20kw-commercial', name: '20kW Commercial Solar', kw: 20, price: 42999 }
+    { slug: '3kw-starter', name: '3kW Starter Solar Kit', kw: 3, price: 4500 },
+    { slug: '5kw-basic', name: '5kW Basic Home Solar', kw: 5, price: 6250 },
+    { slug: '7kw-standard', name: '7kW Standard Home Solar', kw: 7, price: 8000 },
+    { slug: '8kw-complete', name: '8kW Complete Home Solar', kw: 8, price: 9250 },
+    { slug: '10kw-premium', name: '10kW Premium Home Solar', kw: 10, price: 11500 },
+    { slug: '12kw-whole-home', name: '12kW Whole Home Solar', kw: 12, price: 13500 },
+    { slug: '15kw-luxury', name: '15kW Luxury Solar + 2 Batteries', kw: 15, price: 19500 },
+    { slug: '20kw-commercial', name: '20kW Commercial Solar', kw: 20, price: 21500 }
   ];
 
   function nearestKit(sizeKw) {
@@ -125,7 +125,7 @@
       var note = document.getElementById('calcNote');
       if (note) {
         note.textContent = sizeKw > 20
-          ? 'Your usage is larger than our 20kW catalogue kit. The estimate uses a custom design at $2.60/W; request a design for an itemised quote.'
+          ? 'Your usage is larger than our 20kW catalogue kit. The estimate uses a custom design at $1.30/W; request a design for an itemised quote.'
           : 'Estimate uses ' + number(PRODUCTION_PER_KW) + ' kWh per kW per year, ' + number(rateCents, 1) + '¢/kWh and ' +
             Math.round(sunFactor * 100) + '% sun exposure. Your utility’s export rules and fixed charges will change the result.';
       }
