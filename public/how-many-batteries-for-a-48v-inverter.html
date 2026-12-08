@@ -56,21 +56,21 @@
         <span class="logo-word">SolarKit<small>Central</small></span>
       </a>
       <div class="nav-links" id="navLinks">
-        <a href='/products'>Solar kits</a>
-        <a href='/shop'>Components</a>
-        <a href='/learning-center'>Learn</a>
-        <a href='/installation'>Installation</a>
-        <a href='/testimonials'>Reviews</a>
-        <a href='/about'>About</a>
-        <a href='/contact'>Contact</a>
+        <a href='/products.html'>Solar kits</a>
+        <a href='/shop.html'>Components</a>
+        <a href='/learning-center.html'>Learn</a>
+        <a href='/installation.html'>Installation</a>
+        <a href='/testimonials.html'>Reviews</a>
+        <a href='/about.html'>About</a>
+        <a href='/contact.html'>Contact</a>
       </div>
       <div class="nav-cta">
-        <a aria-label='Quote list' class='nav-cart' href='/cart'>
+        <a aria-label='Quote list' class='nav-cart' href='/cart.html'>
           <span class="icon icon--box" aria-hidden="true"></span>
           <span class="nav-cart-text">Quote list</span>
           <span class="quote-count" data-quote-count>0</span>
         </a>
-        <a class='btn btn-primary' href='/contact'>Get a quote</a>
+        <a class='btn btn-primary' href='/contact.html'>Get a quote</a>
         <button class="mobile-toggle" type="button" aria-label="Toggle navigation" aria-expanded="false" aria-controls="navLinks">
           <span></span>
           <span></span>
@@ -85,7 +85,7 @@
   <section class="page-header">
     <div class="container">
       <div class="breadcrumb">
-        <a href="/">Home</a> / <a href='/learning-center'>Learning centre</a> / <span>Battery wiring</span>
+        <a href="/">Home</a> / <a href='/learning-center.html'>Learning centre</a> / <span>Battery wiring</span>
       </div>
       <span class="section-subtitle">Learning centre</span>
       <h1>How many batteries do you need for a 48V inverter?</h1>
@@ -132,7 +132,7 @@
           </table>
         </div>
 
-        <p>48 V dominates home systems for a practical reason: at the same power, current is a quarter of what it would be at 12 V. A 5 kW inverter pulls about 105 A from a 48 V bank and over 400 A from a 12 V one. That difference decides cable gauge, fuse size, heat and voltage drop. It is why nearly every residential hybrid inverter is built for 48 V. Our <a href='/solar-inverter-types'>inverter guide</a> covers the types and their battery requirements.</p>
+        <p>48 V dominates home systems for a practical reason: at the same power, current is a quarter of what it would be at 12 V. A 5 kW inverter pulls about 105 A from a 48 V bank and over 400 A from a 12 V one. That difference decides cable gauge, fuse size, heat and voltage drop. It is why nearly every residential hybrid inverter is built for 48 V. Our <a href='/solar-inverter-types.html'>inverter guide</a> covers the types and their battery requirements.</p>
 
         <h2 id="capacity">Step two: capacity comes from usable kWh</h2>
         <p>Now the part that actually costs money. Amp-hours only mean something alongside a voltage, so convert to kilowatt-hours first.</p>
@@ -142,7 +142,7 @@
           <figcaption><strong>The same 100 Ah, three different batteries.</strong> This is why a quote in amp-hours tells you nothing until you know the voltage, and why "100 Ah" marketing on a 12 V block is a quarter of the storage of a 48 V string.</figcaption>
         </figure>
 
-        <p>The arithmetic is one line: <strong>kWh = Ah &times; V &divide; 1,000</strong>. At 48 V, 100 Ah is 4.8 kWh of nameplate capacity. Because LiFePO4 gives up about 90% of that in practice, plan on roughly 4.3 kWh usable. If you are using AGM, halve it &mdash; see <a href='/agm-vs-lifepo4-batteries'>AGM vs LiFePO4</a> for why.</p>
+        <p>The arithmetic is one line: <strong>kWh = Ah &times; V &divide; 1,000</strong>. At 48 V, 100 Ah is 4.8 kWh of nameplate capacity. Because LiFePO4 gives up about 90% of that in practice, plan on roughly 4.3 kWh usable. If you are using AGM, halve it &mdash; see <a href='/agm-vs-lifepo4-batteries.html'>AGM vs LiFePO4</a> for why.</p>
 
         <div class="table-wrap">
           <table class="data-table">
@@ -160,12 +160,12 @@
           </table>
         </div>
 
-        <p>Most quotes land between 8 and 16 kWh usable for a home, which is two to four strings of four. Beyond about four parallel strings the wiring gets hard to keep balanced, and rack-mounted 48 V modules become the better answer &mdash; they are already 48 V internally, they communicate with the inverter, and they avoid a pile of interconnects. Our <a href='/product-battery-5kwh'>5 kWh module</a> is one of those; four of them give 20 kWh in a single rack.</p>
+        <p>Most quotes land between 8 and 16 kWh usable for a home, which is two to four strings of four. Beyond about four parallel strings the wiring gets hard to keep balanced, and rack-mounted 48 V modules become the better answer &mdash; they are already 48 V internally, they communicate with the inverter, and they avoid a pile of interconnects. Our <a href='/product-battery-5kwh.html'>5 kWh module</a> is one of those; four of them give 20 kWh in a single rack.</p>
 
         <h2 id="not-inverter">Why the inverter size does not set the count</h2>
         <p>This is the most common misunderstanding. A 6 kW inverter does not need a 6 kWh battery, and a small inverter does not limit the bank. What connects them is the discharge rate, expressed as a C-rate.</p>
         <p>A 4.8 kWh LiFePO4 bank rated at 1C can deliver 4.8 kW continuously for an hour. Run a 6 kW inverter at full load from it and you are asking for 1.25C, which many BMS units will refuse. The practical consequence: a large inverter wants either a larger bank or a BMS rated for a higher continuous current, and the two decisions should be made together.</p>
-        <p>The other side of the same coin is runtime. A 6 kW load on an 8 kWh usable bank runs for about 75 minutes, minus inverter losses. If the goal is overnight backup, the number that matters is the average load, not the peak the inverter can survive. Our <a href='/how-long-do-solar-batteries-last#runtime'>runtime section</a> works through realistic household loads.</p>
+        <p>The other side of the same coin is runtime. A 6 kW load on an 8 kWh usable bank runs for about 75 minutes, minus inverter losses. If the goal is overnight backup, the number that matters is the average load, not the peak the inverter can survive. Our <a href='/how-long-do-solar-batteries-last.html#runtime'>runtime section</a> works through realistic household loads.</p>
 
         <h2 id="strings">Series and parallel in practice</h2>
         <p>Once you know the block count, the arrangement still matters. Two banks with identical cell counts can behave very differently depending on how they are connected, and the difference shows up as one string doing more work than the other.</p>
@@ -211,11 +211,11 @@
           <li><strong>Use equal cable lengths.</strong> Take the positive from one end of the busbar and the negative from the other, with matched lengths per string, so resistance is balanced.</li>
           <li><strong>Torque to spec and re-check.</strong> Loose terminals are the leading cause of failure in DIY banks. Re-torque after the first month and annually.</li>
         </ul>
-        <p>Wiring detail for larger banks, including busbar sizing, is in the <a href='/how-long-do-solar-batteries-last#wiring'>wiring section of the battery guide</a>. Fuses, busbars and interconnects are listed together in the <a href='/shop'>components shop</a> so nothing gets missed, and our <a href='/installation'>installation guide</a> covers clearances and enclosure rules.</p>
+        <p>Wiring detail for larger banks, including busbar sizing, is in the <a href='/how-long-do-solar-batteries-last.html#wiring'>wiring section of the battery guide</a>. Fuses, busbars and interconnects are listed together in the <a href='/shop.html'>components shop</a> so nothing gets missed, and our <a href='/installation.html'>installation guide</a> covers clearances and enclosure rules.</p>
 
         <h2 id="charging">The charger has to match the new bank too</h2>
         <p>Doubling the bank does not double the charging current. If the array and controller were sized for 4.8 kWh, they will now take twice as long to refill 9.6 kWh, which in winter may mean never reaching full charge.</p>
-        <p>Check three things when you add batteries: the controller's maximum output current against the bank's recommended charge rate, the inverter's charge current setting, and whether the array can realistically replace what you draw. A 5 kWh bank typically wants 0.2&ndash;0.5C, so 1,000&ndash;2,500 W of charging. <a href='/solar-system-size-guide'>System sizing</a> covers the array side, and <a href='/solar-system-output-guide'>panel output in real conditions</a> explains why a 3 kW array rarely makes 3 kW.</p>
+        <p>Check three things when you add batteries: the controller's maximum output current against the bank's recommended charge rate, the inverter's charge current setting, and whether the array can realistically replace what you draw. A 5 kWh bank typically wants 0.2&ndash;0.5C, so 1,000&ndash;2,500 W of charging. <a href='/solar-system-size-guide.html'>System sizing</a> covers the array side, and <a href='/solar-system-output-guide.html'>panel output in real conditions</a> explains why a 3 kW array rarely makes 3 kW.</p>
 
         <h2 id="runtime">Runtime from a 48 V bank, by load</h2>
         <p>Capacity in kilowatt-hours converts to runtime by division, and the answer surprises people in both directions.</p>
@@ -232,7 +232,7 @@
           <li><strong>Reduce the load.</strong> Cheapest and always effective. An essentials panel instead of a whole house can quadruple runtime from the same bank.</li>
           <li><strong>Add capacity.</strong> Another string, or another rack module. Linear, and the only lever that works while the load stays the same.</li>
           <li><strong>Raise the usable depth.</strong> Going from 80% to 90% depth adds a tenth of the runtime &mdash; small, but free if the chemistry allows it.</li>
-          <li><strong>Keep the bank warm.</strong> A cold pack loses roughly a quarter of its capacity at &minus;20 °C, which is a runtime problem dressed as a capacity problem. The detail is in <a href='/lifepo4-cold-weather-charging'>cold weather charging</a>.</li>
+          <li><strong>Keep the bank warm.</strong> A cold pack loses roughly a quarter of its capacity at &minus;20 °C, which is a runtime problem dressed as a capacity problem. The detail is in <a href='/lifepo4-cold-weather-charging.html'>cold weather charging</a>.</li>
         </ol>
 
         <h2 id="cells">Prismatic cells and DIY 48 V packs</h2>
@@ -264,7 +264,7 @@
           <li>Run a load test at a realistic draw and log voltage sag against the BMS reading.</li>
           <li>Record firmware versions and save the BMS configuration.</li>
         </ol>
-        <p>That file is worth more than it looks. It is the evidence a warranty claim needs, and it is the baseline that tells you whether a behaviour two years later is new or was always there. Our <a href='/warranty'>warranty page</a> sets out what the coverage expects to see.</p>
+        <p>That file is worth more than it looks. It is the evidence a warranty claim needs, and it is the baseline that tells you whether a behaviour two years later is new or was always there. Our <a href='/warranty.html'>warranty page</a> sets out what the coverage expects to see.</p>
 
         <h2 id="expand">Adding capacity later</h2>
         <p>Most people underestimate their bank on the first build, then want more storage a year later. Whether that is straightforward or expensive depends on decisions made at the start.</p>
@@ -376,12 +376,12 @@
 
         <h2 id="next" data-related-guides>Where to go next</h2>
         <ul>
-          <li><a href='/how-long-do-solar-batteries-last'>How long solar batteries last</a> &mdash; sizing from your bill and cost per usable kWh.</li>
-          <li><a href='/how-long-do-solar-batteries-last#wiring'>Series vs parallel wiring</a> &mdash; the fuller treatment, including cable sizing.</li>
-          <li><a href='/agm-vs-lifepo4-batteries'>AGM vs LiFePO4</a> &mdash; why the same amp-hour count stores different energy.</li>
-          <li><a href='/lifepo4-cold-weather-charging'>LiFePO4 cold weather charging</a> &mdash; winter behaviour of a 48 V bank.</li>
-          <li><a href='/best-battery-for-off-grid-cabin'>Best battery for an off-grid cabin</a> &mdash; putting this arithmetic to work.</li>
-          <li><a href='/product-battery-5kwh'>The 5 kWh LFP module</a> &mdash; the rack alternative to a pile of 12 V blocks.</li>
+          <li><a href='/how-long-do-solar-batteries-last.html'>How long solar batteries last</a> &mdash; sizing from your bill and cost per usable kWh.</li>
+          <li><a href='/how-long-do-solar-batteries-last.html#wiring'>Series vs parallel wiring</a> &mdash; the fuller treatment, including cable sizing.</li>
+          <li><a href='/agm-vs-lifepo4-batteries.html'>AGM vs LiFePO4</a> &mdash; why the same amp-hour count stores different energy.</li>
+          <li><a href='/lifepo4-cold-weather-charging.html'>LiFePO4 cold weather charging</a> &mdash; winter behaviour of a 48 V bank.</li>
+          <li><a href='/best-battery-for-off-grid-cabin.html'>Best battery for an off-grid cabin</a> &mdash; putting this arithmetic to work.</li>
+          <li><a href='/product-battery-5kwh.html'>The 5 kWh LFP module</a> &mdash; the rack alternative to a pile of 12 V blocks.</li>
         </ul>
       </article>
 
@@ -411,12 +411,12 @@
         <div class="aside-card aside-card--accent">
           <h3>Convert your own numbers</h3>
           <p>Enter daily kWh use and get a bank size in kWh, amp-hours and block count.</p>
-          <a class='btn btn-primary btn-block' href='/solar-calculator'>Open the calculator</a>
+          <a class='btn btn-primary btn-block' href='/solar-calculator.html'>Open the calculator</a>
         </div>
         <div class="aside-card">
           <h3>Buy the interconnects once</h3>
           <p>Busbars, class T fuses and matched cables as a set, so the bank is wired the same way twice.</p>
-          <a class='btn btn-secondary btn-block' href='/shop'>See components</a>
+          <a class='btn btn-secondary btn-block' href='/shop.html'>See components</a>
         </div>
       </aside>
     </div>
@@ -432,34 +432,34 @@
         <article class="article-card fade-in">
           <div class="learn-image"><img src="img/photos/gallery-05.jpg?v=895bdf89" alt="Large solar array with dual battery storage system" width="1200" height="800" loading="lazy" decoding="async"></div>
           <span class="learn-tag">Batteries</span>
-          <h3><a href='/how-long-do-solar-batteries-last'>How long do solar batteries last?</a></h3>
+          <h3><a href='/how-long-do-solar-batteries-last.html'>How long do solar batteries last?</a></h3>
           <p>Chemistry, lifespan, sizing and the real cost of a stored kilowatt-hour.</p>
           <p class="article-meta">18 min read · Updated 2026-11-22</p>
-          <a class='link-arrow' href='/how-long-do-solar-batteries-last'>Read the guide <span class="icon icon--arrow" aria-hidden="true"></span></a>
+          <a class='link-arrow' href='/how-long-do-solar-batteries-last.html'>Read the guide <span class="icon icon--arrow" aria-hidden="true"></span></a>
         </article>
         <article class="article-card fade-in">
           <div class="learn-image"><img src="img/photos/learn-panels.jpg?v=98a80145" alt="Close-up of monocrystalline solar cells on a 450 W half-cut panel" width="1200" height="800" loading="lazy" decoding="async"></div>
           <span class="learn-tag">Sizing</span>
-          <h3><a href='/solar-system-size-guide'>What size solar system do you need?</a></h3>
+          <h3><a href='/solar-system-size-guide.html'>What size solar system do you need?</a></h3>
           <p>How array size and bank size are decided together, from a utility bill.</p>
           <p class="article-meta">10 min read · Updated 2026-11-15</p>
-          <a class='link-arrow' href='/solar-system-size-guide'>Read the guide <span class="icon icon--arrow" aria-hidden="true"></span></a>
+          <a class='link-arrow' href='/solar-system-size-guide.html'>Read the guide <span class="icon icon--arrow" aria-hidden="true"></span></a>
         </article>
         <article class="article-card fade-in">
           <div class="learn-image"><img src="img/photos/learn-cost.jpg?v=564a3d64" alt="Rooftop solar array with decorative screen at a residential property" width="1200" height="800" loading="lazy" decoding="async"></div>
           <span class="learn-tag">Costs</span>
-          <h3><a href='/solar-kit-cost-guide'>What a solar kit costs</a></h3>
+          <h3><a href='/solar-kit-cost-guide.html'>What a solar kit costs</a></h3>
           <p>Equipment versus turnkey installation, line by line, including storage.</p>
           <p class="article-meta">11 min read · Updated 2026-11-15</p>
-          <a class='link-arrow' href='/solar-kit-cost-guide'>Read the guide <span class="icon icon--arrow" aria-hidden="true"></span></a>
+          <a class='link-arrow' href='/solar-kit-cost-guide.html'>Read the guide <span class="icon icon--arrow" aria-hidden="true"></span></a>
         </article>
         <article class="article-card fade-in">
           <div class="learn-image"><img src="img/photos/learn-net-metering.jpg?v=5dcc8be5" alt="Three-phase bi-directional energy meter used for net metering" width="1200" height="800" loading="lazy" decoding="async"></div>
           <span class="learn-tag">Batteries</span>
-          <h3><a href='/agm-vs-lifepo4-batteries'>AGM vs LiFePO4</a></h3>
+          <h3><a href='/agm-vs-lifepo4-batteries.html'>AGM vs LiFePO4</a></h3>
           <p>Six times the cycles for the same price per usable kWh — and the cases where AGM still wins.</p>
           <p class="article-meta">14 min read · Updated 2026-11-22</p>
-          <a class='link-arrow' href='/agm-vs-lifepo4-batteries'>Read the guide <span class="icon icon--arrow" aria-hidden="true"></span></a>
+          <a class='link-arrow' href='/agm-vs-lifepo4-batteries.html'>Read the guide <span class="icon icon--arrow" aria-hidden="true"></span></a>
         </article>
       </div>
     </div>
@@ -481,33 +481,33 @@
           <h4>Explore</h4>
           <ul>
             <li><a href="/">Home</a></li>
-            <li><a href='/products'>Solar kits</a></li>
-            <li><a href='/shop'>Components</a></li>
-            <li><a href='/compare'>Compare kits</a></li>
-            <li><a href='/learning-center'>Learning centre</a></li>
+            <li><a href='/products.html'>Solar kits</a></li>
+            <li><a href='/shop.html'>Components</a></li>
+            <li><a href='/compare.html'>Compare kits</a></li>
+            <li><a href='/learning-center.html'>Learning centre</a></li>
           </ul>
         </div>
         <div>
           <h4>Company</h4>
           <ul>
-            <li><a href='/about'>About us</a></li>
-            <li><a href='/installation'>Installation</a></li>
-            <li><a href='/commercial'>Commercial solar</a></li>
-            <li><a href='/financing'>Financing &amp; incentives</a></li>
-            <li><a href='/solar-calculator'>Savings calculator</a></li>
-            <li><a href='/testimonials'>Reviews</a></li>
+            <li><a href='/about.html'>About us</a></li>
+            <li><a href='/installation.html'>Installation</a></li>
+            <li><a href='/commercial.html'>Commercial solar</a></li>
+            <li><a href='/financing.html'>Financing &amp; incentives</a></li>
+            <li><a href='/solar-calculator.html'>Savings calculator</a></li>
+            <li><a href='/testimonials.html'>Reviews</a></li>
           </ul>
         </div>
         <div>
           <h4>Support</h4>
           <ul>
-            <li><a href='/contact'>Contact us</a></li>
-            <li><a href='/faq'>FAQ</a></li>
-            <li><a href='/track-order'>Track your order</a></li>
-            <li><a href='/service-areas'>Service areas</a></li>
-            <li><a href='/brands'>Brands we stock</a></li>
-            <li><a href='/warranty'>Warranty</a></li>
-            <li><a href='/shipping-returns'>Shipping &amp; returns</a></li>
+            <li><a href='/contact.html'>Contact us</a></li>
+            <li><a href='/faq.html'>FAQ</a></li>
+            <li><a href='/track-order.html'>Track your order</a></li>
+            <li><a href='/service-areas.html'>Service areas</a></li>
+            <li><a href='/brands.html'>Brands we stock</a></li>
+            <li><a href='/warranty.html'>Warranty</a></li>
+            <li><a href='/shipping-returns.html'>Shipping &amp; returns</a></li>
           </ul>
         </div>
         <div>
@@ -535,8 +535,8 @@
       <div class="footer-bottom">
         <p>&copy; 2026 SolarKit Central LLC. All rights reserved.</p>
         <div class="footer-bottom-links">
-          <a href='/privacy'>Privacy policy</a>
-          <a href='/terms'>Terms of sale</a>
+          <a href='/privacy.html'>Privacy policy</a>
+          <a href='/terms.html'>Terms of sale</a>
           <a href="sitemap.xml">Sitemap</a>
         </div>
       </div>
