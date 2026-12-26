@@ -3,6 +3,8 @@
 Source of truth for solarkitcentral.com. Every push to `main` deploys to Netlify
 from GitHub, the same way elitepropx.com does.
 
+Live site: https://solarkitcentral.com/
+
 ## Layout
 
 - `public/` — the published site. Netlify serves this folder directly.
